@@ -20,6 +20,102 @@ CHUNK = 8 * 1024 * 1024            # must be a multiple of 256 KiB
 TAGS = ["learn japanese", "japanese lesson", "japanese story", "JLPT", "beginner japanese", "tiny japanese"]
 
 
+# ---------------------------------------------------------------- search optimizer (added)
+# Turns the generic generated title / description / tags into search-optimized ones.
+# Every upload (stories, lessons, Shorts, cross-posted Reels) goes through enhance(). If anything goes wrong
+# it returns the original values, so an upload is never blocked by it.
+LANG_NAME = "Japanese"
+CHANNEL_NAME = "Tiny Japanese"
+SUB_URL = "https://www.youtube.com/@tinyjapanese?sub_confirmation=1"
+OTHER_LINE = "\U0001F1EB\U0001F1F7 Also learning French? Check out Tiny French: https://www.youtube.com/@tinyfrench9"
+OLD_STORY = " | Learn Japanese with a story, vocabulary, grammar & quiz"
+OLD_SHORT = " | Learn Japanese in 1 minute"
+BASE_TAGS = ['learn Japanese', 'Japanese for beginners', 'JLPT N5', 'beginner Japanese', 'Japanese lessons', 'Japanese phrases for beginners', 'Tiny Japanese', 'learn Japanese for beginners', 'Japanese vocabulary', 'JLPT N5 vocabulary', 'Japanese language']
+SHORT_TAGS = ['Japanese shorts', 'learn Japanese shorts', 'Japanese in 1 minute', 'Japanese phrases for travel', 'shorts']
+STORY_TAGS = ['Japanese story', 'learn Japanese with stories', 'Japanese listening practice', 'Mika and Alex', 'Japanese subtitles']
+STORY_SUFFIXES = [' | Japanese for Beginners (JLPT N5 Story, Vocab & Quiz)', ' | JLPT N5 Story, Vocab & Quiz', ' | JLPT N5 Story & Quiz']
+SHORT_HASHTAGS = "#LearnJapanese #JapaneseForBeginners #Shorts #JLPTN5 #Nihongo"
+STORY_HASHTAGS = "#LearnJapanese #JLPTN5 #JapaneseForBeginners #JapaneseStory #Nihongo"
+SEO_SHORT = "Japanese for beginners (JLPT N5) in under a minute."
+GENERIC_SHORT_INTRO = "A tiny Japanese story and a quick quiz with Mika and Alex. Follow for a new lesson every day!"
+VOCAB_MODE = "romaji"
+_DROP_LINE = re.compile(r"^(Follow @|Also learning (French|Japanese)\?|Send this to a friend|Subscribe for a new phrase)", re.I)
+
+
+def _fit_tags(items, limit=470):
+    """Keep tags unique and under YouTube's 500-character limit (spaces count double)."""
+    out, used, seen = [], 0, set()
+    for x in items:
+        x = re.sub(r"[<>]", "", str(x)).strip()
+        if not x or x.lower() in seen:
+            continue
+        cost = len(x) + (2 if " " in x else 0) + 1
+        if used + cost > limit:
+            continue
+        seen.add(x.lower()); out.append(x); used += cost
+    return out
+
+
+def _vocab_tags(description):
+    tags = []
+    for line in description.splitlines():
+        m = re.match(r"^(.{1,40}?) \(([^()]{1,40})\) - (.{1,40})$", line.strip())
+        if not m:
+            continue
+        word, reading, meaning = m.groups()
+        tags.append(reading if VOCAB_MODE == "romaji" else word)
+        if re.fullmatch(r"[A-Za-z' ]{2,24}", meaning) and not meaning.lower().startswith("to ") and len(meaning.split()) <= 3:
+            tags.append(f"{meaning} in {LANG_NAME}")
+        if len(tags) >= 8:
+            break
+    return tags
+
+
+def enhance(title, description, is_short=None):
+    """Return (title, description, tags). Safe to call twice; never raises."""
+    try:
+        t, d = title.strip(), description.strip()
+        done = "sub_confirmation" in d
+        is_story = OLD_STORY.lower() in t.lower() or "\nchapters\n" in ("\n" + d.lower() + "\n")
+        if is_short is None:
+            is_short = (not is_story) and ("#shorts" in (t + "\n" + d).lower() or OLD_SHORT.lower() in t.lower())
+        if not done:
+            t = re.sub(r"\s*#shorts\s*$", "", t, flags=re.I).strip()
+            if is_story:
+                base = re.sub(re.escape(OLD_STORY), "", t, flags=re.I).strip()
+                for suf in STORY_SUFFIXES:
+                    if len(base + suf) <= 100:
+                        t = base + suf
+                        break
+            elif LANG_NAME.lower() not in t.lower() and len(t + " | Learn " + LANG_NAME) <= 100:
+                t = t + " | Learn " + LANG_NAME
+            base = t.split(" | ")[0].strip()
+            lines = [l for l in d.splitlines() if not _DROP_LINE.match(l.strip())]
+            while lines and (not lines[-1].strip() or re.fullmatch(r"(#\w+\s*)+", lines[-1].strip())):
+                lines.pop()
+            if is_short and lines and lines[0].strip() == GENERIC_SHORT_INTRO:
+                lines[0] = f"{base} \U0001F338 {SEO_SHORT}"
+            elif is_short and "for beginners" not in " ".join(lines).lower():
+                lines[1:1] = ["", SEO_SHORT]
+            q = (f"Which {LANG_NAME} phrase should we teach next? Tell us in the comments! \U0001F447" if is_short
+                 else "What was your favorite new word from this story? Tell us in the comments! \U0001F4AC")
+            footer = [f"\U0001F4AC {q}", f"\U0001F449 Send this to a friend who is learning {LANG_NAME}.",
+                      f"\U0001F514 Subscribe to {CHANNEL_NAME}: {SUB_URL}", OTHER_LINE, "",
+                      SHORT_HASHTAGS if is_short else STORY_HASHTAGS]
+            d2 = "\n".join(lines).rstrip() + "\n\n" + "\n".join(footer)
+            if len(d2.encode("utf-8")) <= 4900:
+                d = d2
+            else:
+                print("::warning::description too long for the footer; left as is", file=sys.stderr)
+        base = t.split(" | ")[0].strip()
+        tags = _fit_tags(_vocab_tags(d) + ([base.lower()] if 3 < len(base) <= 60 and re.fullmatch(r"[\w' ,&-]+", base) else []) + BASE_TAGS
+                         + (SHORT_TAGS if is_short else STORY_TAGS))
+        return t, d, tags
+    except Exception as e:   # never block an upload
+        print(f"::warning::metadata optimizer skipped: {e}", file=sys.stderr)
+        return title, description, list(TAGS)
+
+
 def fail(msg):
     print(f"::error::{msg}", file=sys.stderr)
     sys.exit(1)
@@ -119,11 +215,14 @@ def main():
     lines = open(desc_path, encoding="utf-8").read().splitlines() if os.path.exists(desc_path) else [stem]
     title = clean(lines[0], 100) or stem
     description = clean("\n".join(lines[1:]), 4900)
+    title, description, tags = enhance(title, description)
+    title = clean(title, 100) or stem
+    description = clean(description, 4900)
     privacy = (os.environ.get("YT_PRIVACY") or "private").strip().lower()
     if privacy not in ("private", "unlisted", "public"):
         fail(f"YT_PRIVACY must be private, unlisted or public (got '{privacy}')")
     token = access_token()
-    snippet = {"title": title, "description": description, "tags": TAGS,
+    snippet = {"title": title, "description": description, "tags": tags,
                "categoryId": os.environ.get("YT_CATEGORY") or "27",
                "defaultLanguage": "en", "defaultAudioLanguage": "en"}
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}
