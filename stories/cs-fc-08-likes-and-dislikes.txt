@@ -1,0 +1,43 @@
+title: Likes and Dislikes
+scene: stall
+
+[story]
+@scene stall
+@time sunset
+> Mika enters left
+& Alex enters right
+> Mika looks happy
+Mika: アレックスさんは なにが すきですか。 | What do you like, Alex?
+> Alex eats an egg roll
+> Alex cheers
+Alex: わたしは ラーメンが すきです。 | I like ramen.
+> Mika jumps
+Mika: ほんとうですか！わたしも だいすきです。 | Really? I love it too.
+> Mika laughs
+Mika: アニメは すきですか。 | Do you like anime?
+> Alex jumps
+Alex: はい、だいすきです！ | Yes, I love it!
+> Mika looks confused
+Mika: さかなは？ | What about fish?
+> Alex looks sad
+Alex: さかなは あまり すきじゃ ないです。 | I don't really like fish.
+> Mika nods
+Mika: そうですか。じゃあ、おにくは？ | I see. Then what about meat?
+> Alex cheers
+Alex: おにくは だいすきです！ | I love meat!
+> wait 2
+
+[vocab]
+vocab: すき | to like | suki
+example: ラーメンが すきです。 | I like ramen. | Raamen ga suki desu.
+vocab: だいすき | to love | daisuki
+example: アニメが だいすきです。 | I love anime. | Anime ga daisuki desu.
+
+[grammar]
+grammar: ～が すきです | Say what you like with が すきです
+example: おにくが すきです。 | I like meat. | Oniku ga suki desu.
+example: さかなは すきじゃ ないです。 | I do not like fish. | Sakana wa suki ja nai desu.
+
+[quiz]
+quiz: How do you say "I like ramen"? | ラーメンが すきです | ラーメンを ください | ラーメンは どこですか | A | が すきです means like.
+quiz: What does すきじゃ ないです mean? | do not like | like a lot | want | A | すきじゃ ないです is the negative of すき.
