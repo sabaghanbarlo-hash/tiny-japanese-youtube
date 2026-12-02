@@ -1,0 +1,34 @@
+1
+00:00:16,356 --> 00:00:20,456
+アレックスさん、あした ひまですか。
+Alex, are you free tomorrow?
+
+2
+00:00:21,456 --> 00:00:24,548
+はい、ひまです。
+Yes, I'm free.
+
+3
+00:00:25,548 --> 00:00:29,816
+じゃあ、いっしょに えいがを みませんか。
+Then, would you like to watch a movie together?
+
+4
+00:00:31,316 --> 00:00:35,776
+いいですね！なんじに あいますか。
+Sounds good! What time shall we meet?
+
+5
+00:00:36,776 --> 00:00:40,540
+ごご ろくじに えきで あいましょう。
+Let's meet at the station at 6 p.m.
+
+6
+00:00:41,540 --> 00:00:45,856
+わかりました。たのしみです！
+Got it. I'm looking forward to it!
+
+7
+00:00:56,661 --> 00:00:59,561
+じゃあ、また あした！
+See you tomorrow, then!
