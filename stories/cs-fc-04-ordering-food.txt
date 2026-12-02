@@ -21,7 +21,7 @@ Hana: かしこまりました。 | Certainly.
 > Hana exits right
 > Alex holds a mug
 > Mika eats curry
-> Alex eats
+> Alex eats ramen
 Alex: いただきます！ | Let's eat!
 > Mika looks happy
 Mika: おいしいですね！ | It's delicious!
