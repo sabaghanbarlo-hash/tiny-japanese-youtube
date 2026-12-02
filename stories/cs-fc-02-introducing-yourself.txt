@@ -1,0 +1,44 @@
+title: Introducing Yourself
+scene: classroom
+
+[story]
+@scene classroom
+@time day
+> Mika enters left
+& Alex enters right
+> Alex holds a bag
+> Alex looks shy
+> Mika waves
+Mika: はじめまして。ミカです。 | Nice to meet you. I'm Mika.
+> Alex bows
+Alex: はじめまして。アレックスです。アメリカから きました。 | Nice to meet you. I'm Alex. I came from America.
+> Mika looks surprised
+Mika: アメリカじんですか。 | Are you American?
+> Alex nods
+Alex: はい、アメリカじんです。 | Yes, I'm American.
+> Mika holds a book
+Mika: がくせいですか。 | Are you a student?
+> Alex nods
+Alex: はい、がくせいです。ミカさんは？ | Yes, I'm a student. And you, Mika?
+> Mika cheers
+Mika: わたしも がくせいです。 | I'm a student too.
+> Alex jumps
+Alex: よろしく おねがいします！ | Pleased to meet you!
+> Mika laughs
+Mika: こちらこそ！ | Likewise!
+> wait 2
+
+[vocab]
+vocab: はじめまして | nice to meet you | hajimemashite
+example: はじめまして。ミカです。 | Nice to meet you. I am Mika. | Hajimemashite. Mika desu.
+vocab: がくせい | student | gakusei
+example: わたしは がくせいです。 | I am a student. | Watashi wa gakusei desu.
+
+[grammar]
+grammar: ～です | Add です to say "I am ..." politely
+example: アレックスです。 | I am Alex. | Arekkusu desu.
+example: がくせいです。 | I am a student. | Gakusei desu.
+
+[quiz]
+quiz: How do you say "Nice to meet you"? | はじめまして | こんばんは | おやすみなさい | A | はじめまして is what you say when you first meet someone.
+quiz: What does がくせいです mean? | I am a student | I am a teacher | I am hungry | A | がくせい means student.
