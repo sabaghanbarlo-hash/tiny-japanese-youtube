@@ -1,0 +1,44 @@
+title: Shopping and Prices
+scene: store
+
+[story]
+@scene store
+@time day
+> Alex enters left
+& Mika enters right
+> Hana enters right
+> Alex picks up a bag
+Alex: すみません、これは いくらですか。 | Excuse me, how much is this?
+Hana: それは さんぜん ごひゃく えんです。 | That one is 3,500 yen.
+> Alex looks worried
+Alex: ちょっと たかいですね。 | It's a little expensive, isn't it?
+> Alex drops
+> Alex points right
+Alex: あれは いくらですか。 | How much is that one over there?
+Hana: あれは にせん えんです。 | That one is 2,000 yen.
+> Mika cheers
+Mika: やすいですね！ | It's cheap!
+> Alex nods
+Alex: じゃあ、あれを ください。 | Then I'll take that one.
+> Alex looks worried
+Alex: カードは つかえますか。 | Can I use a card?
+> Hana nods
+Hana: はい、つかえます。ありがとう ございます。 | Yes, you can. Thank you.
+> Alex buys a bag
+> Alex jumps
+> wait 2
+
+[vocab]
+vocab: いくら | how much | ikura
+example: これは いくらですか。 | How much is this? | Kore wa ikura desu ka.
+vocab: たかい | expensive | takai
+example: これは たかいです。 | This is expensive. | Kore wa takai desu.
+
+[grammar]
+grammar: これ / それ / あれ | Use これ for near me, それ for near you, あれ for far away
+example: これは いくらですか。 | How much is this? | Kore wa ikura desu ka.
+example: あれを ください。 | That one over there, please. | Are o kudasai.
+
+[quiz]
+quiz: How do you ask the price? | いくらですか | なんじですか | どこですか | A | いくら means how much.
+quiz: What does やすい mean? | cheap | expensive | delicious | A | やすい means cheap.
