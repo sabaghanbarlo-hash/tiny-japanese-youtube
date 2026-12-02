@@ -1,0 +1,42 @@
+title: Asking for Directions
+scene: street
+
+[story]
+@scene street
+@time day
+> Alex enters left
+& Mika enters right
+> Alex waves
+> Alex looks confused
+Alex: すみません、コンビニは どこですか。 | Excuse me, where is the convenience store?
+> Mika nods
+Mika: コンビニですか。あそこです。 | The convenience store? It's over there.
+> Mika points right
+Mika: まっすぐ いって、みぎです。 | Go straight, and it's on the right.
+> Alex nods
+Alex: まっすぐ、みぎ。わかりました。 | Straight, then right. Got it.
+> Alex looks confused
+Alex: あの、トイレは どこですか。 | Um, where is the restroom?
+> Mika points left
+Mika: トイレは えきの ちかくです。ひだりですよ。 | The restroom is near the station. It's on the left.
+> Alex bows
+Alex: ありがとう ございます！ | Thank you!
+> Mika waves
+Mika: いいえ。 | Not at all.
+> Alex exits right
+> wait 2
+
+[vocab]
+vocab: どこ | where | doko
+example: えきは どこですか。 | Where is the station? | Eki wa doko desu ka.
+vocab: まっすぐ | straight | massugu
+example: まっすぐ いって ください。 | Please go straight. | Massugu itte kudasai.
+
+[grammar]
+grammar: ～は どこですか | Ask where something is
+example: トイレは どこですか。 | Where is the restroom? | Toire wa doko desu ka.
+example: みぎです。 | It is on the right. | Migi desu.
+
+[quiz]
+quiz: How do you ask "Where is the station?" | えきは どこですか | えきは いくらですか | えきが すきです | A | どこ means where.
+quiz: What does ひだり mean? | left | right | straight | A | ひだり means left.
