@@ -1,0 +1,70 @@
+title: Greetings Through the Day
+scene: street
+
+[story]
+@scene street
+@time morning
+> Mika enters left
+& Alex enters right
+> Mika waves
+Mika: おはよう ございます！ | Good morning! | Ohayou gozaimasu!
+> Alex waves
+> Alex looks happy
+Alex: おはよう ございます！ | Good morning! | Ohayou gozaimasu!
+> both exit right
+@scene park
+@time day
+> Mika enters left
+> Mika holds a book
+> Alex enters right
+> Alex looks embarrassed
+> Mika waves
+Mika: こんにちは！ | Hello! | Konnichiwa!
+Alex: こんにちは！ ごめんなさい！ | Hello! I'm sorry! | Konnichiwa! Gomennasai!
+> Mika nods
+> Mika gives the book to Alex
+Mika: はい！ | Here you go! | Hai!
+> Alex bows
+Alex: ありがとう ございます！ | Thank you very much! | Arigatou gozaimasu!
+> Mika laughs
+Mika: どういたしまして。 | You're welcome. | Dou itashimashite.
+> both exit right
+@scene street
+@time sunset
+> Mika enters left
+& Alex enters right
+> Mika waves
+Mika: こんばんは。 | Good evening. | Konbanwa.
+> Alex nods
+Alex: じゃあ、また あした！ | Well then, see you tomorrow! | Jaa, mata ashita!
+> Mika nods
+Mika: はい、また あした！ | Yes, see you tomorrow! | Hai, mata ashita!
+@time night
+> Alex waves
+Alex: おやすみなさい。 | Good night. | Oyasuminasai.
+> Mika waves
+Mika: おやすみなさい。 | Good night. | Oyasuminasai.
+> wait 2
+
+[vocab]
+vocab: おはよう ございます | good morning (polite) | ohayou gozaimasu
+example: せんせい、おはよう ございます。 | Good morning, teacher. | Sensei, ohayou gozaimasu.
+vocab: こんにちは | hello, good afternoon | konnichiwa
+example: みなさん、こんにちは！ | Hello, everyone! | Minasan, konnichiwa!
+vocab: こんばんは | good evening | konbanwa
+example: こんばんは、たなかさん。 | Good evening, Mr. Tanaka. | Konbanwa, Tanaka-san.
+vocab: ありがとう ございます | thank you (polite) | arigatou gozaimasu
+example: ありがとう ございます！ | Thank you very much! | Arigatou gozaimasu!
+
+[grammar]
+grammar: おはよう vs おはよう ございます | Add ございます when you talk to someone you do not know well
+example: おはよう。 | Good morning. (friends) | Ohayou.
+example: おはよう ございます。 | Good morning. (polite) | Ohayou gozaimasu.
+grammar: こんにちは and こんばんは use は, read "wa" | The は is read wa in these greetings
+example: こんにちは。 | Hello. | Konnichiwa.
+example: こんばんは。 | Good evening. | Konbanwa.
+
+[quiz]
+quiz: How do you say "Good morning" politely? | おはよう ございます | こんばんは | おやすみなさい | A | おはよう ございます is the polite morning greeting.
+quiz: Which greeting do you use in the evening? | こんにちは | こんばんは | おはよう | B | こんばんは means good evening.
+quiz: How do you answer "thank you"? | どういたしまして | おやすみなさい | こんにちは | A | どういたしまして means you're welcome.
