@@ -1,0 +1,46 @@
+title: Making Plans Together
+scene: park
+
+[story]
+@scene park
+@time day
+> Mika enters left
+& Alex enters right
+> Mika looks happy
+Mika: アレックスさん、あした ひまですか。 | Alex, are you free tomorrow?
+> Alex nods
+Alex: はい、ひまです。 | Yes, I'm free.
+> Mika jumps
+Mika: じゃあ、いっしょに えいがを みませんか。 | Then, would you like to watch a movie together?
+> Alex cheers
+Alex: いいですね！なんじに あいますか。 | Sounds good! What time shall we meet?
+> Mika holds a phone
+Mika: ごご ろくじに えきで あいましょう。 | Let's meet at the station at 6 p.m.
+> Alex nods
+Alex: わかりました。たのしみです！ | Got it. I'm looking forward to it!
+> Mika drops
+> both exit right
+@scene station
+@time sunset
+> Mika enters left
+& Alex enters right
+> Alex holds a ticket
+> Mika waves
+Mika: じゃあ、また あした！ | See you tomorrow, then!
+> Alex waves
+> wait 2
+
+[vocab]
+vocab: ひま | free (not busy) | hima
+example: きょうは ひまです。 | I am free today. | Kyou wa hima desu.
+vocab: いっしょに | together | issho ni
+example: いっしょに いきませんか。 | Shall we go together? | Issho ni ikimasen ka.
+
+[grammar]
+grammar: ～ませんか | Invite someone with ～ませんか
+example: えいがを みませんか。 | Would you like to watch a movie? | Eiga o mimasen ka.
+example: あいましょう。 | Let us meet. | Aimashou.
+
+[quiz]
+quiz: How do you invite someone politely? | ～ませんか | ～ください | ～です | A | ～ませんか is a friendly invitation.
+quiz: What does いっしょに mean? | together | tomorrow | station | A | いっしょに means together.
