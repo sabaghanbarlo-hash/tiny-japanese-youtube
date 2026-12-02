@@ -1,0 +1,64 @@
+name: Render course stories in batch (no YouTube upload)
+
+on:
+  workflow_dispatch:
+    inputs:
+      pattern:
+        description: "Story files in stories/ to render (glob, e.g. cs-fc-0[2-9]*.txt)"
+        required: true
+        default: "cs-fc-0[2-9]*.txt"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-course-batch
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install system packages
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+      - name: Render every matching story (one failure does not stop the rest)
+        env:
+          STRICT_VOICE: "1"
+          PATTERN: ${{ github.event.inputs.pattern }}
+        run: |
+          mkdir -p output
+          : > failed.txt
+          for f in stories/$PATTERN; do
+            b=$(basename "$f" .txt)
+            echo "== $f"
+            if python story/lesson.py "$f" -o output && python story/make_cover.py "$f" "output/$b.thumbnail.png"; then
+              echo "ok $b"
+            else
+              echo "$b" >> failed.txt
+            fi
+          done
+          echo "Failed stories:"; cat failed.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: course-story-videos
+          path: output/
+      - name: Publish to the website
+        if: ${{ github.ref_name == 'main' }}
+        run: |
+          mkdir -p docs/videos
+          cp output/* docs/videos/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/videos
+          git commit -m "Publish course story videos" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break || sleep 15; done
+      - name: Report failures
+        run: |
+          if [ -s failed.txt ]; then echo "::error::Some stories failed:"; cat failed.txt; exit 1; fi
