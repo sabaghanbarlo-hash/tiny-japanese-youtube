@@ -1,0 +1,40 @@
+title: Numbers and Counting
+scene: street
+
+[story]
+@scene street
+@time day
+> Alex enters left
+& Mika enters right
+> Alex waves
+Alex: ミカさんは なんさいですか。 | How old are you, Mika?
+> Mika looks happy
+Mika: はたちです。アレックスさんは？ | I'm twenty. And you, Alex?
+> Alex jumps
+Alex: わたしも はたちです。 | I'm twenty too.
+> Mika laughs
+Mika: おなじですね！ | We're the same age!
+> Alex looks happy
+> Alex holds a phone
+Alex: でんわばんごうを おしえて ください。 | Please tell me your phone number.
+> Mika nods
+> Mika holds a phone
+Mika: はい。ゼロ はち ゼロ の いち に さん よん の ご ろく なな はち です。 | Sure. It's 080-1234-5678.
+> Alex bows
+Alex: ありがとう ございます！ | Thank you!
+> wait 2
+
+[vocab]
+vocab: はたち | twenty years old | hatachi
+example: わたしは はたちです。 | I am twenty. | Watashi wa hatachi desu.
+vocab: でんわばんごう | phone number | denwa bangou
+example: でんわばんごうは なんですか。 | What is your phone number? | Denwa bangou wa nan desu ka.
+
+[grammar]
+grammar: なんさいですか | Ask someone's age with なんさい
+example: なんさいですか。 | How old are you? | Nansai desu ka.
+example: はたちです。 | I am twenty. | Hatachi desu.
+
+[quiz]
+quiz: How do you ask someone's age? | なんさいですか | いくらですか | どこですか | A | なんさい asks for age.
+quiz: What does はたち mean? | twenty years old | ten years old | one hundred | A | はたち means twenty years old.
