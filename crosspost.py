@@ -72,10 +72,14 @@ def first_ok(urls):
 
 def metadata(stem, caption):
     lines = caption.splitlines() if caption else []
-    head = re.sub(r"[\s\U0001F300-\U0001FAFF\u2600-\u27BF\U0001F1E6-\U0001F1FF]+$", "", lines[0]).strip() if lines else stem.replace("-", " ")
+    head = re.sub(r"[\s\U0001F300-\U0001FAFF\u2600-\u27BF\U0001F1E6-\U0001F1FF]+$", "", lines[0]).strip() if lines else ""
+    if not head:   # no caption: build a readable title from the file name (drops a leading timestamp like 202611261710-)
+        words = re.sub(r"^(?:[a-z]{1,3}-)?\d+-", "", stem).replace("-", " ").strip()
+        head = f"How to say \u201c{words}\u201d in {upload.LANG_NAME}" if words else stem
     title = upload.clean(head, 88) + " #Shorts"
     body = (caption or head).strip()
     desc = upload.clean(body + "\n\nSubscribe for a new phrase every day!\n#Shorts", 4900)
+    title, desc, _tags = upload.enhance(title, desc, True)
     return title, desc
 
 
@@ -114,7 +118,7 @@ def main():
         status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}
         if publish_at:
             status = {"privacyStatus": "private", "publishAt": publish_at, "selfDeclaredMadeForKids": False}
-        snippet = {"title": title, "description": desc, "tags": upload.TAGS + ["shorts"], "categoryId": "27"}
+        snippet = {"title": title, "description": desc, "tags": upload.enhance(title, desc, True)[2], "categoryId": "27"}
         print(f"Uploading {stem}: '{title}' as {status['privacyStatus']}" + (f" (goes public {publish_at})" if publish_at else ""))
         try:
             vid = upload.upload_video(token, path, snippet, status)
