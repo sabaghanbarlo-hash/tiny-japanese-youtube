@@ -13,7 +13,6 @@ Mika: アレックスさん、りんご と バナナ、どちら が 好き で
 > Alex nods
 Alex: りんご が 好き です。みかん も 好き です。 | Ringo ga suki desu. Mikan mo suki desu. | I like apples. I like mandarins too.
 > Mika looks happy
-> Mika eats
 Mika: うどん と ラーメン、どちら が 好き ですか。 | Udon to raamen, dochira ga suki desu ka. | Which do you like, udon or ramen?
 Alex: ラーメン が 好き です。醤油 の 味 が 好き です。 | Raamen ga suki desu. Shouyu no aji ga suki desu. | I like ramen. I like the taste of soy sauce.
 > Mika drops
@@ -29,7 +28,6 @@ Mika: デザート は 何 が 好き ですか。 | Dezaato wa nani ga suki des
 Alex: いちご の ケーキ と チョコレート が 好き です。 | Ichigo no keeki to chokoreeto ga suki desu. | I like strawberry cake and chocolate.
 > Mika looks happy
 Mika: 味噌 の うどん も おいしい ですよ。 | Miso no udon mo oishii desu yo. | Miso udon is delicious too.
-> Alex eats
 Alex: はい、今度 味噌 の うどん を 食べます。 | Hai, kondo miso no udon o tabemasu. | Yes, I’ll try miso udon next time.
 > Alex drops
 > wait 2
