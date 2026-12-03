@@ -1,0 +1,53 @@
+title: Tiny 1000 · Lesson 1 · First 10 Words
+episode: T1-001
+scene: classroom
+
+[story]
+@scene classroom
+@time day
+> Mika enters left
+& Alex enters right
+> Mika looks confused
+Mika: これは なん ですか。 | Kore wa nan desu ka. | What is this?
+> Alex nods
+Alex: それは わたしの です。 | Sore wa watashi no desu. | That is mine.
+> Mika looks happy
+Mika: あなたは? | Anata wa? | And you?
+Alex: わたしは アレックス です。 | Watashi wa Arekkusu desu. | I'm Alex.
+> both exit right
+@scene park
+@time sunset
+> Mika enters left
+& Alex enters right
+> Mika looks surprised
+Mika: ひとが いますか。 | Hito ga imasu ka. | Is anyone there?
+> Alex nods
+Alex: はい、います。 | Hai, imasu. | Yes, there is.
+> Mika looks happy
+Mika: これは ありますか。 | Kore wa arimasu ka. | Do you have this?
+> Alex looks worried
+Alex: いいえ、ありません。 | Iie, arimasen. | No, I don't.
+> wait 2
+
+[vocab]
+vocab: わたし | I, me (私)
+vocab: あなた | you
+vocab: これ | this
+vocab: それ | that
+vocab: なに / なん | what (何)
+vocab: ひと | person (人)
+vocab: はい | yes
+vocab: いいえ | no
+vocab: いる | to be (people, animals) (居る)
+vocab: ある | to be, to have (things)
+example: これは なん ですか。 | What is this?
+
+[grammar]
+grammar: います vs あります | いる is for living things, ある is for things. ひとが います. ほんが あります.
+example: ひとが いますか。 | Is anyone there?
+example: これは ありますか。 | Do you have this?
+
+[quiz]
+quiz: What does ひと mean? | thing | person | what | B | ひと (人) = person.
+quiz: Which word is for living things? | いる | ある | これ | A | いる is for people and animals.
+quiz: How do you say "no"? | はい | いいえ | それ | B | いいえ = no.
