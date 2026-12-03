@@ -13,7 +13,6 @@ Mika: この ケーキは 甘い ですか。 | Kono kēki wa amai desu ka? | Is
 > Alex nods
 Alex: はい、甘い です。でも、コーヒーは 苦い です。 | Hai, amai desu. Demo, kōhī wa nigai desu. | Yes, it’s sweet. But the coffee is bitter.
 > Mika looks surprised
-> Mika eats
 Mika: この カレーは 辛い ですか。 | Kono karē wa karai desu ka? | Is this curry spicy?
 Alex: はい、辛い です。スープは しょっぱい です。 | Hai, karai desu. Sūpu wa shoppai desu. | Yes, it’s spicy. The soup is salty.
 > Mika drops
