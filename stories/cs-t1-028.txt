@@ -14,7 +14,6 @@ Mika: アレックスさんは 何を 作りますか。 | Arekkusu-san wa nani 
 Alex: 友だちに ケーキを 作ります。写真も 送ります。 | Tomodachi ni keeki o tsukurimasu. Shashin mo okurimasu. | I’ll make a cake for my friend. I’ll send a photo too.
 > Mika looks happy
 Mika: ケーキを あげますか。友だちは 何を くれますか。 | Keeki o agemasu ka. Tomodachi wa nani o kuremasu ka. | Will you give them the cake? What will your friend give you?
-> Alex eats
 Alex: はい。本を くれます。私も 本を もらいます。 | Hai. Hon o kuremasu. Watashi mo hon o moraimasu. | Yes. They’ll give me a book. I’ll receive a book too.
 > Alex drops
 > both exit right
