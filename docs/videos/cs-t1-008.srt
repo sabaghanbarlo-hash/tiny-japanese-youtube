@@ -1,0 +1,39 @@
+1
+00:00:18,084 --> 00:00:22,520
+アレックスさんは どこに 住んで いますか。
+Alex, where do you live?
+
+2
+00:00:23,520 --> 00:00:29,036
+東京に 住んで います。カフェで 働いて います。
+I live in Tokyo. I work at a café.
+
+3
+00:00:30,436 --> 00:00:34,440
+仕事で 日本語を 話しますか。
+Do you speak Japanese at work?
+
+4
+00:00:34,540 --> 00:00:41,856
+はい。日本語を 話します。お客さんの 話を 聞きます。
+Yes. I speak Japanese. I listen to customers.
+
+5
+00:00:51,861 --> 00:00:55,817
+休みの日に 本を 読みますか。
+Do you read books on your days off?
+
+6
+00:00:56,817 --> 00:01:03,389
+はい。本を 読みます。ノートに ことばを 書きます。
+Yes. I read books. I write words in a notebook.
+
+7
+00:01:04,789 --> 00:01:10,881
+その ペンを 使いますか。ノートを 持っていますか。
+Do you use that pen? Do you have a notebook?
+
+8
+00:01:10,981 --> 00:01:20,841
+はい、ペンを 使います。ノートを 持っています。あとで コーヒーを 買って、ここで 待ちます。
+Yes, I use a pen. I have a notebook. I’ll buy coffee later and wait here.

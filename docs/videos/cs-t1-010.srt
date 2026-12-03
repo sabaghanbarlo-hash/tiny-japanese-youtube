@@ -1,0 +1,39 @@
+1
+00:00:20,024 --> 00:00:24,028
+コーヒーは とても おいしいですか。
+Is the coffee very good?
+
+2
+00:00:25,028 --> 00:00:31,600
+はい、とても おいしいです。でも、少し あついです。
+Yes, it’s very good. But it’s a little hot.
+
+3
+00:00:33,000 --> 00:00:36,524
+ミルクを もっと 入れますか。
+Would you like more milk?
+
+4
+00:00:36,624 --> 00:00:40,868
+はい、ミルクを たくさん 入れてください。
+Yes, please add a lot of milk.
+
+5
+00:00:52,173 --> 00:00:55,217
+もう 飲みましたか。
+Have you already had a drink?
+
+6
+00:00:56,217 --> 00:01:01,301
+まだです。少し さましてから 飲みます。
+Not yet. I’ll let it cool a little, then drink it.
+
+7
+00:01:01,401 --> 00:01:05,645
+だから、ゆっくり 飲んでくださいね。
+So, please drink it slowly.
+
+8
+00:01:05,745 --> 00:01:10,997
+はい。そして、また あした 飲みます。
+Yes. And then, I’ll drink it again tomorrow.
