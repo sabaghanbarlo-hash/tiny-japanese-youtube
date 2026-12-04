@@ -1,0 +1,46 @@
+title: Tiny Conversations · Lesson 28 · Too Spicy
+episode: TC-028
+scene: cafe
+
+[story]
+@scene cafe
+@time day
+> Mika enters left
+& Alex enters right
+> Mika looks embarrassed
+Mika: すみません。この ラーメンは とても 辛いです。 | Sumimasen. Kono raamen wa totemo karai desu. | Excuse me. This ramen is very spicy.
+> Alex looks embarrassed
+> Alex holds a mug
+> Alex drinks
+Alex: すみません。水を 持ってきます。 | Sumimasen. Mizu o motte kimasu. | Sorry. I’ll bring you some water.
+> Mika bows
+Mika: ありがとう。水を お願いします。 | Arigatou. Mizu o onegaishimasu. | Thank you. Some water, please.
+> Alex nods
+Alex: はい。水を どうぞ。 | Hai. Mizu o douzo. | Yes. Here’s your water.
+> Mika looks confused
+Mika: もう 少し 辛くない 料理は ありますか。 | Mou sukoshi karakunai ryouri wa arimasu ka. | Do you have a dish that’s a little less spicy?
+> Alex drops
+> both exit right
+@scene town
+@time sunset
+> Mika enters left
+& Alex enters right
+> Alex nods
+Alex: はい。うどんは あまり 辛くないです。 | Hai. Udon wa amari karakunai desu. | Yes. Udon isn’t very spicy.
+> Mika nods
+Mika: じゃあ、うどんを お願いします。 | Jaa, udon o onegaishimasu. | Then, udon, please.
+> Alex looks happy
+Alex: はい。うどんを 用意します。 | Hai. Udon o youi shimasu. | Certainly. I’ll prepare the udon.
+> Mika bows
+Mika: ありがとう。 | Arigatou. | Thank you.
+> Alex nods
+Alex: どういたしまして。 | Dou itashimashite. | You’re welcome.
+> wait 2
+
+[grammar]
+grammar: Describing something | Use “X は adjective です” to describe something politely. Example: この ラーメンは とても 辛いです。
+
+[quiz]
+quiz: What does Mika say about the ramen? | It is very spicy. | It is cold. | It is delicious. | A | Mika says この ラーメンは とても 辛いです, meaning the ramen is very spicy.
+quiz: What does Alex bring Mika? | Tea | Water | Udon | B | Alex brings water: 水を どうぞ。
+quiz: What does Mika order instead? | Ramen | Rice | Udon | C | Mika asks for and orders うどん.
