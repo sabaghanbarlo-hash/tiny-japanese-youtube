@@ -1,9 +1,9 @@
 title: Tiny Conversations · Lesson 92 · A Good Restaurant
 episode: TC-092
-scene: terrace
+scene: cafe
 
 [story]
-@scene terrace
+@scene cafe
 @time day
 > Mika enters left
 & Alex enters right
