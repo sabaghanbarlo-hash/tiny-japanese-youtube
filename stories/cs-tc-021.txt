@@ -1,0 +1,48 @@
+title: Tiny Conversations · Lesson 21 · Ordering Tea
+episode: TC-021
+scene: cafe
+
+[story]
+@scene cafe
+@time day
+> Mika enters left
+& Alex enters right
+> Mika looks embarrassed
+> Mika holds a mug
+> Mika drinks
+Mika: すみません。お茶を ください。 | Sumimasen. Ocha o kudasai. | Excuse me. Tea, please.
+> Alex nods
+Alex: はい。熱い お茶が いいですか。 | Hai. Atsui ocha ga ii desu ka. | Yes. Would you like hot tea?
+> Mika nods
+Mika: はい、熱い お茶を お願いします。 | Hai, atsui ocha o onegai shimasu. | Yes, hot tea, please.
+> Alex looks happy
+Alex: お茶を 用意します。 | Ocha o youi shimasu. | I’ll prepare the tea.
+Mika: 砂糖も ください。 | Satou mo kudasai. | Sugar, too, please.
+> Mika drops
+> both exit right
+@scene street
+@time sunset
+> Mika enters left
+& Alex enters right
+> Alex nods
+Alex: はい、砂糖も あります。 | Hai, satou mo arimasu. | Yes. We have sugar, too.
+> Mika bows
+Mika: ありがとう。 | Arigatou. | Thank you.
+> Alex bows
+> Alex holds a mug
+> Alex drinks
+Alex: お待たせしました。お茶と 砂糖です。 | Omatase shimashita. Ocha to satou desu. | Thanks for waiting. Here are the tea and sugar.
+> Mika looks happy
+Mika: お茶は おいしいです。 | Ocha wa oishii desu. | The tea is delicious.
+> Alex nods
+Alex: どういたしまして。 | Dou itashimashite. | You’re welcome.
+> Alex drops
+> wait 2
+
+[grammar]
+grammar: Requesting something | Use Xをください to politely ask for something. Example: お茶を ください。
+
+[quiz]
+quiz: What does Mika order? | Tea | Coffee | Water | A | Mika asks for お茶, which means tea.
+quiz: What does Mika ask for along with the tea? | Sugar | Milk | Bread | A | She says 砂糖も ください, asking for sugar too.
+quiz: What does Mika say about the tea? | It is delicious. | It is cold. | It is expensive. | A | Mika says お茶は おいしいです, meaning the tea is delicious.
