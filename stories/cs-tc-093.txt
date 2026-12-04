@@ -1,9 +1,9 @@
 title: Tiny Conversations · Lesson 93 · Is This Town Busy?
 episode: TC-093
-scene: terrace
+scene: cafe
 
 [story]
-@scene terrace
+@scene cafe
 @time day
 > Mika enters left
 & Alex enters right
