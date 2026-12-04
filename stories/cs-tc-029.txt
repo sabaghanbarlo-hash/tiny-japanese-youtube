@@ -1,0 +1,49 @@
+title: Tiny Conversations · Lesson 29 · Takeout Order
+episode: TC-029
+scene: cafe
+
+[story]
+@scene cafe
+@time day
+> Mika enters left
+& Alex enters right
+> Mika waves
+Mika: こんばんは。メニューは ここです。 | Konbanwa. Menyuu wa koko desu. | Good evening. The menu is here.
+> Alex looks happy
+Alex: ラーメンを 二つ、お願いします。 | Raamen o futatsu, onegaishimasu. | Two ramen, please.
+> Mika looks surprised
+Mika: 持ち帰りですか。 | Mochikaeri desu ka. | Is that to take away?
+> Alex nods
+Alex: はい、持ち帰りです。 | Hai, mochikaeri desu. | Yes, to take away.
+> Mika looks happy
+> Mika holds a mug
+> Mika drinks
+Mika: 水も いりますか。 | Mizu mo irimasu ka. | Would you like water too?
+> Alex looks worried
+Alex: いいえ、水は いりません。 | Iie, mizu wa irimasen. | No, I don’t need water.
+> Mika drops
+> both exit right
+@scene stall
+@time sunset
+> Mika enters left
+& Alex enters right
+> Mika nods
+Mika: ラーメンは おすすめです。 | Raamen wa osusume desu. | The ramen is recommended.
+> Alex looks happy
+Alex: そうですか。ラーメンが 好きです。 | Sou desu ka. Raamen ga suki desu. | Is that so? I like ramen.
+Mika: 少し 待ってください。 | Sukoshi matte kudasai. | Please wait a little.
+> Alex nods
+Alex: はい、ここで 待ちます。 | Hai, koko de machimasu. | Yes, I’ll wait here.
+> Mika bows
+Mika: お待たせしました。ラーメンです。 | Omatase shimashita. Raamen desu. | Thanks for waiting. Here is your ramen.
+> Alex bows
+Alex: ありがとうございます。 | Arigatou gozaimasu. | Thank you very much.
+> wait 2
+
+[grammar]
+grammar: Ordering politely | Use 「〜を お願いします」 to make a polite request. Example: 「ラーメンを 二つ、お願いします。」
+
+[quiz]
+quiz: How many ramen does Alex order? | One | Two | Three | B | Alex says 「二つ」, meaning two.
+quiz: Does Alex want the order to take away? | Yes | No | Alex does not say | A | Alex replies 「はい、持ち帰りです。」
+quiz: Does Alex want water? | Yes | No | Alex orders tea instead | B | Alex says 「水は いりません」, meaning no water, thank you.
