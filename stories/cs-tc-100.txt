@@ -1,9 +1,9 @@
 title: Tiny Conversations · Lesson 100 · Plans for the Future
 episode: TC-100
-scene: terrace
+scene: cafe
 
 [story]
-@scene terrace
+@scene cafe
 @time day
 > Mika enters left
 & Alex enters right
