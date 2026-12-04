@@ -1,0 +1,40 @@
+title: Tiny Conversations · Lesson 37 · Exchange This Shirt
+episode: TC-037
+scene: store
+
+[story]
+@scene store
+@time day
+> Mika enters left
+& Alex enters right
+> Mika looks embarrassed
+Mika: すみません。 この シャツは 大きいです。 | Sumimasen. Kono shatsu wa ookii desu. | Excuse me. This shirt is big.
+> Alex looks happy
+Alex: そうですか。 小さい シャツが あります。 | Sou desu ka. Chiisai shatsu ga arimasu. | I see. We have a smaller shirt.
+> Mika nods
+Mika: はい。 小さい シャツに 変えたいです。 | Hai. Chiisai shatsu ni kaetai desu. | Yes. I’d like to change it to a smaller shirt.
+> Alex looks surprised
+Alex: この シャツは どうですか。 | Kono shatsu wa dou desu ka. | How about this shirt?
+> Mika looks happy
+Mika: いいです。 この シャツを お願いします。 | Ii desu. Kono shatsu o onegaishimasu. | That’s good. I’ll take this shirt, please.
+> both exit right
+@scene cafe
+@time sunset
+> Mika enters left
+& Alex enters right
+> Alex nods
+Alex: はい。 新しい シャツです。 | Hai. Atarashii shatsu desu. | Yes. Here’s the new shirt.
+> Mika bows
+Mika: ありがとうございます。 これを 返します。 | Arigatou gozaimasu. Kore o kaeshimasu. | Thank you. I’ll return this one.
+Alex: はい。 どうぞ。 | Hai. Douzo. | Sure. Here you are.
+Mika: これで 大丈夫です。 ありがとうございます。 | Kore de daijoubu desu. Arigatou gozaimasu. | This is fine. Thank you.
+Alex: どういたしまして。 | Dou itashimashite. | You’re welcome.
+> wait 2
+
+[grammar]
+grammar: Describe a problem | Use 「X は adjective です」 to describe something. Example: 「この シャツは 大きいです。」
+
+[quiz]
+quiz: Why does Mika want to exchange the shirt? | It is big. | It is too small. | It is old. | A | Mika says the shirt is big.
+quiz: What does Mika want? | A larger shirt. | A smaller shirt. | The same shirt. | B | She asks to change it to a smaller shirt.
+quiz: What does Mika do with the original shirt? | She returns it. | She buys another one. | She keeps both shirts. | A | Mika says she will return it.
