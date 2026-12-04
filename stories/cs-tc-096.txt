@@ -1,9 +1,9 @@
 title: Tiny Conversations · Lesson 96 · Morning or Night?
 episode: TC-096
-scene: terrace
+scene: cafe
 
 [story]
-@scene terrace
+@scene cafe
 @time day
 > Mika enters left
 & Alex enters right
