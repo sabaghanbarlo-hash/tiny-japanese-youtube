@@ -1,0 +1,47 @@
+title: Tiny Conversations · Lesson 56 · Borrowing an Umbrella
+episode: TC-056
+scene: apartment
+
+[story]
+@scene apartment
+@time day
+> Mika enters left
+& Alex enters right
+> Mika waves
+Mika: こんにちは。今日 雨ですね。 | Konnichiwa. Kyou ame desu ne. | Hello. It’s rainy today, isn’t it?
+> Alex looks embarrassed
+> Alex opens the umbrella
+Alex: すみません、傘を 貸して ください。 | Sumimasen, kasa o kashite kudasai. | Excuse me, please lend me an umbrella.
+> Mika nods
+Mika: はい、どうぞ。これを 使って ください。 | Hai, douzo. Kore o tsukatte kudasai. | Sure, here you are. Please use this one.
+> Alex bows
+Alex: ありがとう。いつ 返しますか。 | Arigatou. Itsu kaeshimasu ka. | Thank you. When should I return it?
+> Mika looks happy
+Mika: 明日で いいです。 | Ashita de ii desu. | Tomorrow is fine.
+> Alex closes the umbrella
+> both exit right
+@scene street
+@time sunset
+> Mika enters left
+& Alex enters right
+> Alex nods
+Alex: はい、分かりました。 | Hai, wakarimashita. | Okay, understood.
+> Mika nods
+> Mika opens the umbrella
+Mika: この 傘は 新しいです。 | Kono kasa wa atarashii desu. | This umbrella is new.
+> Alex looks happy
+Alex: 大きいですね。とても 便利です。 | Ookii desu ne. Totemo benri desu. | It’s big. Very convenient.
+Mika: はい。雨が まだ 降っています。 | Hai. Ame ga mada futte imasu. | Yes. It’s still raining.
+> Alex nods
+Alex: じゃあ、明日 返します。 | Jaa, ashita kaeshimasu. | Then I’ll return it tomorrow.
+Mika: はい、お願いします。 | Hai, onegaishimasu. | Okay, please do.
+> Mika closes the umbrella
+> wait 2
+
+[grammar]
+grammar: Polite lending request | Use 〜を 貸して ください to politely ask someone to lend you something. Example: 傘を 貸して ください。
+
+[quiz]
+quiz: Who asks to borrow an umbrella? | Mika | Alex | Both | B | Alex asks Mika to lend an umbrella.
+quiz: When will Alex return the umbrella? | Today | Tomorrow | Next week | B | Mika says tomorrow is fine, and Alex agrees.
+quiz: How does Alex describe the umbrella? | Big and convenient | Small and old | New and expensive | A | Alex says it is big and convenient.
