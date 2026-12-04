@@ -1,0 +1,46 @@
+title: Tiny Conversations · Lesson 25 · At the Bakery
+episode: TC-025
+scene: cafe
+
+[story]
+@scene cafe
+@time day
+> Mika enters left
+& Alex enters right
+> Mika looks embarrassed
+> Mika holds a baguette
+Mika: すみません、パンを ください。 | Sumimasen, pan o kudasai. | Excuse me, bread, please.
+> Alex nods
+Alex: はい。いくつ ですか。 | Hai. Ikutsu desu ka. | Of course. How many would you like?
+> Mika looks happy
+> Mika eats
+Mika: 一つ お願いします。 | Hitotsu onegaishimasu. | One, please.
+Alex: 甘い パンも あります。 | Amai pan mo arimasu. | We also have sweet bread.
+Mika: それも 一つ ください。 | Sore mo hitotsu kudasai. | One of those too, please.
+> Mika drops
+> both exit right
+@scene park
+@time sunset
+> Mika enters left
+& Alex enters right
+> Alex looks confused
+> Alex holds a baguette
+Alex: パン 一つと 甘い パン 一つですね。 | Pan hitotsu to amai pan hitotsu desu ne. | One bread and one sweet bread, right?
+> Mika looks happy
+Mika: クレジットカードで 払います。 | Kurejitto kaado de haraimasu. | I’ll pay by credit card.
+> Alex looks happy
+Alex: はい。袋も いりますか。 | Hai. Fukuro mo irimasu ka. | Certainly. Would you like a bag too?
+> Mika nods
+Mika: はい、袋も お願いします。 | Hai, fukuro mo onegaishimasu. | Yes, a bag too, please.
+> Alex bows
+Alex: ありがとう。 | Arigatou. | Thank you.
+> Alex drops
+> wait 2
+
+[grammar]
+grammar: Asking how many | いくつ ですか asks how many of something someone wants. Example: 「いくつ ですか。」
+
+[quiz]
+quiz: How many regular breads does Mika order? | One | Two | Three | A | Mika says 「一つ お願いします」 for the bread.
+quiz: What additional item does Mika choose? | A sweet bread | A drink | A cake | A | Alex mentions sweet bread, and Mika says 「それも 一つ ください」.
+quiz: How does Mika pay? | With cash | By credit card | With a card for a train | B | Mika says 「クレジットカードで 払います」.
