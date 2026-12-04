@@ -1,9 +1,9 @@
 title: Tiny Conversations · Lesson 98 · Living Near Work
 episode: TC-098
-scene: terrace
+scene: cafe
 
 [story]
-@scene terrace
+@scene cafe
 @time day
 > Mika enters left
 & Alex enters right
