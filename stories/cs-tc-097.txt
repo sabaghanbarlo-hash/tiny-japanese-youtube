@@ -1,9 +1,9 @@
 title: Tiny Conversations · Lesson 97 · The Weather Today
 episode: TC-097
-scene: terrace
+scene: cafe
 
 [story]
-@scene terrace
+@scene cafe
 @time day
 > Mika enters left
 & Alex enters right
