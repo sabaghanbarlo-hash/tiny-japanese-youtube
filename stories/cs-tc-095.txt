@@ -1,9 +1,9 @@
 title: Tiny Conversations · Lesson 95 · A New Phone
 episode: TC-095
-scene: terrace
+scene: cafe
 
 [story]
-@scene terrace
+@scene cafe
 @time day
 > Mika enters left
 & Alex enters right
