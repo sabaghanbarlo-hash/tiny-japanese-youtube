@@ -1,9 +1,9 @@
 title: Tiny Conversations · Lesson 99 · A Book Recommendation
 episode: TC-099
-scene: terrace
+scene: cafe
 
 [story]
-@scene terrace
+@scene cafe
 @time day
 > Mika enters left
 & Alex enters right
