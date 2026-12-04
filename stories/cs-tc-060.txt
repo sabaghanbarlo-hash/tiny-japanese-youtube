@@ -1,0 +1,42 @@
+title: Tiny Conversations · Lesson 60 · A Noisy Neighbor
+episode: TC-060
+scene: apartment
+
+[story]
+@scene apartment
+@time day
+> Mika enters left
+& Alex enters right
+> Mika looks embarrassed
+Mika: すみません。夜の 音楽が とても 大きいです。 | Sumimasen. Yoru no ongaku ga totemo ookii desu. | Excuse me. The music is very loud at night.
+> Alex looks embarrassed
+Alex: あの、すみません。音が ここまで 聞こえますか。 | Ano, sumimasen. Oto ga koko made kikoemasu ka. | Um, I’m sorry. Can you hear the sound all the way over here?
+> Mika nods
+Mika: はい。部屋まで 聞こえます。夜は ちょっと うるさいです。 | Hai. Heya made kikoemasu. Yoru wa chotto urusai desu. | Yes. I can hear it in my room. It’s a little noisy at night.
+Alex: ごめんなさい。今、音楽を 小さく します。 | Gomen nasai. Ima, ongaku o chiisaku shimasu. | I’m sorry. I’ll turn the music down now.
+> Mika bows
+Mika: ありがとう。夜は 早く 寝たいです。 | Arigatou. Yoru wa hayaku netai desu. | Thank you. I want to go to bed early at night.
+> both exit right
+@scene park
+@time sunset
+> Mika enters left
+& Alex enters right
+> Alex looks happy
+Alex: 分かりました。今度から 夜は 音楽を 小さく します。 | Wakarimashita. Kondo kara yoru wa ongaku o chiisaku shimasu. | I understand. From now on, I’ll keep the music low at night.
+> Mika nods
+Mika: 週末も 夜は 音楽を 小さく してください。 | Shuumatsu mo yoru wa ongaku o chiisaku shite kudasai. | Please keep the music low at night on weekends too.
+> Alex nods
+Alex: はい。夜は 音楽を 消します。 | Hai. Yoru wa ongaku o keshimasu. | Yes. I’ll turn off the music at night.
+> Mika bows
+Mika: これで 大丈夫です。ありがとう。 | Kore de daijoubu desu. Arigatou. | That’s fine. Thank you.
+> Alex looks embarrassed
+Alex: よかったです。すみませんでした。 | Yokatta desu. Sumimasen deshita. | I’m glad. I’m sorry about that.
+> wait 2
+
+[grammar]
+grammar: 〜まで 聞こえます | Use まで to show how far a sound reaches. Example: 部屋まで 聞こえます。
+
+[quiz]
+quiz: Where can Mika hear the music? | In her room | At the station | At the store | A | Mika says she can hear it all the way to her room.
+quiz: What does Alex say he will do from now on? | Play music in the morning | Keep the music low at night | Move to another room | B | Alex promises to keep the music low at night.
+quiz: What does Alex say he will do with the music at night? | Turn it off | Make it louder | Listen with Mika | A | Alex says he will turn off the music at night.
