@@ -15,7 +15,8 @@ import argparse, datetime as dt, json, os, shutil, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
-FOLDERS = {"short": "shorts", "lesson": "lessons", "story": "stories"}
+FOLDERS = {"short": "shorts", "lesson": "lessons", "story": "stories", "scene": "scenes"}
+SCENE_ENGINE = "jp"   # scene-style Shorts are rendered by tiny-scene-reels (checked out into scene-reels/ by the workflow)
 
 
 def parse(ts):
@@ -31,6 +32,8 @@ def render(kind, script, outdir):
     os.makedirs(outdir, exist_ok=True)
     stem = os.path.basename(script)[:-4]
     cover = os.path.join(outdir, stem + ".thumbnail.png")
+    if kind == "scene":
+        return sh([sys.executable, os.path.join("scene-reels", "scene_reel.py"), SCENE_ENGINE, script, "-o", outdir, "--youtube"])
     if kind == "short":
         return sh([sys.executable, "short.py", script, "-o", outdir])
     if kind == "lesson":

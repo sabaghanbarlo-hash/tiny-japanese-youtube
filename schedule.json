@@ -288,6 +288,12 @@
       "publish_at": "2026-12-11T14:00:00Z"
     },
     {
+      "kind": "scene",
+      "file": "20261211-convenience-store.txt",
+      "publish_at": "2026-12-11T18:00:00Z",
+      "title": "At the Convenience Store"
+    },
+    {
       "kind": "short",
       "file": "20261211-yabai.txt",
       "publish_at": "2026-12-11T22:00:00Z"
@@ -316,6 +322,12 @@
       "kind": "short",
       "file": "20261214-closing-time.txt",
       "publish_at": "2026-12-14T14:00:00Z"
+    },
+    {
+      "kind": "scene",
+      "file": "20261214-ramen-shop.txt",
+      "publish_at": "2026-12-14T18:00:00Z",
+      "title": "At the Ramen Shop"
     },
     {
       "kind": "short",
@@ -348,6 +360,12 @@
       "publish_at": "2026-12-17T14:00:00Z"
     },
     {
+      "kind": "scene",
+      "file": "20261217-trying-on-a-sweater.txt",
+      "publish_at": "2026-12-17T18:00:00Z",
+      "title": "Trying on a Sweater"
+    },
+    {
       "kind": "short",
       "file": "20261217-gochisousama.txt",
       "publish_at": "2026-12-17T22:00:00Z"
@@ -376,6 +394,12 @@
       "kind": "short",
       "file": "20261220-photo-please.txt",
       "publish_at": "2026-12-20T14:00:00Z"
+    },
+    {
+      "kind": "scene",
+      "file": "20261220-conveyor-belt-sushi.txt",
+      "publish_at": "2026-12-20T18:00:00Z",
+      "title": "At the Sushi Restaurant"
     },
     {
       "kind": "short",
@@ -408,6 +432,12 @@
       "publish_at": "2026-12-23T14:00:00Z"
     },
     {
+      "kind": "scene",
+      "file": "20261223-making-curry.txt",
+      "publish_at": "2026-12-23T18:00:00Z",
+      "title": "Making Curry at Home"
+    },
+    {
       "kind": "short",
       "file": "20261223-kfc-christmas.txt",
       "publish_at": "2026-12-23T22:00:00Z"
@@ -436,6 +466,12 @@
       "kind": "short",
       "file": "20261226-osewa.txt",
       "publish_at": "2026-12-26T14:00:00Z"
+    },
+    {
+      "kind": "scene",
+      "file": "20261226-festival-snacks.txt",
+      "publish_at": "2026-12-26T18:00:00Z",
+      "title": "Snacks at the Festival"
     },
     {
       "kind": "short",
@@ -468,6 +504,12 @@
       "publish_at": "2026-12-29T14:00:00Z"
     },
     {
+      "kind": "scene",
+      "file": "20261229-tea-at-the-cafe.txt",
+      "publish_at": "2026-12-29T18:00:00Z",
+      "title": "Tea at the Cafe"
+    },
+    {
       "kind": "short",
       "file": "20261229-shoes-inside.txt",
       "publish_at": "2026-12-29T22:00:00Z"
@@ -496,6 +538,12 @@
       "kind": "short",
       "file": "20270101-happy-new-year.txt",
       "publish_at": "2027-01-01T14:00:00Z"
+    },
+    {
+      "kind": "scene",
+      "file": "20270101-rainy-day.txt",
+      "publish_at": "2027-01-01T18:00:00Z",
+      "title": "A Rainy Day"
     },
     {
       "kind": "short",
