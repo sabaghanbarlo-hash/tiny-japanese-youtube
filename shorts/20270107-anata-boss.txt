@@ -1,0 +1,19 @@
+title: Never Say “Anata” to Your Boss! Say This Instead
+scene: office
+
+[story]
+Alex: あなたは きょう いそがしいですか。 | Are you busy today? (to the boss)
+Mika: えっ！ ぶちょうに「あなた」は だめだよ！ | What! You can't say "anata" to the department head!
+Alex: じゃあ、なんて いう？ | Then what do I say?
+Mika: なまえに「さん」を つけるか、「ぶちょう」と よぶの。 | Add さん to the name, or call them 部長.
+Alex: ぶちょう、きょうは おいそがしいですか。 | Boss, are you busy today?
+Mika: かんぺき！ | Perfect!
+
+[vocab]
+vocab: あなた | you (not for bosses)
+example: あなたは だれですか。 | Who are you?
+vocab: ～さん | Mr./Ms. (after a name)
+example: たなかさん | Mr. Tanaka
+
+[quiz]
+quiz: What is better than あなた for a boss? | name + さん or the title | きみ | おまえ | A | Use the name with さん or the job title.

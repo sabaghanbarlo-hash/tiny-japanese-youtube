@@ -1,0 +1,64 @@
+title: Japanese Conversation Practice: Buying Clothes (JLPT N5)
+scene: store
+
+[story]
+@scene store
+> Mika enters left
+& Alex enters right
+> Hana enters right
+Hana: いらっしゃいませ。 なにを おさがしですか。 | Welcome. What are you looking for? | Irasshaimase. Nani o osagashi desu ka.
+Alex: ジャケットを さがして います。 | I'm looking for a jacket. | Jaketto o sagashite imasu.
+> Hana shows
+Hana: こちらは いかがですか。 あおい ジャケットです。 | How about this one? It's a blue jacket. | Kochira wa ikaga desu ka. Aoi jaketto desu.
+Alex: きて みても いいですか。 | May I try it on? | Kite mite mo ii desu ka.
+Hana: はい、どうぞ。 | Yes, go ahead. | Hai, douzo.
+> Alex changes into a blue jacket
+> wait 2
+Alex: どうですか。 | How is it? | Dou desu ka.
+> Mika looks smirking
+Mika: ちょっと おおきいね。 | It's a little big. | Chotto ookii ne.
+Alex: もうすこし ちいさい サイズは ありますか。 | Do you have a slightly smaller size? | Mou sukoshi chiisai saizu wa arimasu ka.
+> Hana nods
+Hana: あかい ジャケットなら ちいさい サイズが ありますよ。 | The red jacket comes in a smaller size. | Akai jaketto nara chiisai saizu ga arimasu yo.
+Alex: じゃあ、あかいのを きて みます。 | Then I'll try the red one. | Jaa, akai no o kite mimasu.
+> Alex changes into a red jacket
+> wait 2
+Mika: わあ、にあって いる！ | Wow, it suits you! | Waa, niatte iru!
+> Alex looks happy
+Alex: これを ください。 いくらですか。 | I'll take this. How much is it? | Kore o kudasai. Ikura desu ka.
+Hana: ごせんえんです。 | It's 5,000 yen. | Gosen en desu.
+Alex: カードで いいですか。 | Is a card okay? | Kaado de ii desu ka.
+Hana: はい、だいじょうぶです。 | Yes, that's fine. | Hai, daijoubu desu.
+> Mika puts on a green scarf
+Mika: わたしは この マフラーを ください。 | I'll take this scarf, please. | Watashi wa kono mafuraa o kudasai.
+> wait 2
+> Hana bows
+Hana: ありがとうございました。 | Thank you very much. | Arigatou gozaimashita.
+
+[vocab]
+vocab: ジャケット | jacket | jaketto
+example: あかい ジャケットを かいます。 | I buy a red jacket. | Akai jaketto o kaimasu.
+vocab: サイズ | size | saizu
+example: サイズは いくつですか。 | What size is it? | Saizu wa ikutsu desu ka.
+vocab: おおきい | big | ookii
+example: ちょっと おおきいです。 | It's a little big. | Chotto ookii desu.
+vocab: ちいさい | small | chiisai
+example: ちいさい サイズが ほしいです。 | I want a small size. | Chiisai saizu ga hoshii desu.
+vocab: にあう | to suit | niau
+example: にあって います。 | It suits you. | Niatte imasu.
+
+[grammar]
+grammar: Verb て form + みても いいですか | Use this to ask "may I try ...?"
+example: きて みても いいですか。 | May I try it on? | Kite mite mo ii desu ka.
+example: たべて みても いいですか。 | May I try eating it? | Tabete mite mo ii desu ka.
+grammar: もうすこし + Adjective + Noun は ありますか | Use this to ask for a slightly different one
+example: もうすこし ちいさい サイズは ありますか。 | Do you have a slightly smaller size? | Mou sukoshi chiisai saizu wa arimasu ka.
+example: もうすこし やすい ものは ありますか。 | Do you have something a bit cheaper? | Mou sukoshi yasui mono wa arimasu ka.
+
+[quiz]
+quiz: How do you ask "May I try it on?" | きて みても いいですか | きて ください | きて いません | A | Verb て form + みても いいですか.
+quiz: What does おおきい mean? | small | big | cheap | B | おおきい means big.
+quiz: What does サイズ mean? | color | price | size | C | サイズ is size.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

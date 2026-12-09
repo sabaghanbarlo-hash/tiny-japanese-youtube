@@ -1,0 +1,19 @@
+title: Alex stuck his chopsticks in the rice. Mika froze!
+scene: restaurant
+
+[story]
+Alex: おなかが いっぱい！ はしを ごはんに さして おこう。 | I'm full! I'll stick my chopsticks in the rice.
+Mika: だめ！ それは しちゃ いけないよ！ | No! You must not do that!
+Alex: どうして？ | Why?
+Mika: ごはんに はしを さすのは、おそなえの ときだけ。 | Chopsticks standing in rice is only for offerings.
+Alex: わかった！ はしおきに おくね。 | Got it! I'll put them on the chopstick rest.
+Mika: そう、それが マナーだよ。 | Yes, that is the manners.
+
+[vocab]
+vocab: はし | chopsticks
+example: はしを つかいます。 | I use chopsticks.
+vocab: ～ちゃ いけない | you must not ...
+example: さしちゃ いけない。 | You must not stick them in.
+
+[quiz]
+quiz: What should you do with your chopsticks when you stop eating? | Stick them in the rice | Put them on the chopstick rest | Throw them away | B | Resting them on the はしおき is polite.

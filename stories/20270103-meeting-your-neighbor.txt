@@ -1,0 +1,64 @@
+title: Japanese Conversation Practice: Meeting Your Neighbor (JLPT N5)
+scene: apartment
+
+[story]
+@scene apartment
+> Mika enters left
+> Mika holds a cake
+& Alex enters right
+> Alex looks worried
+Alex: ここが となりの さかもとさんの いえだね。 | This is our neighbor Mr. Sakamoto's home. | Koko ga tonari no Sakamoto-san no ie da ne.
+Mika: ちょっと きんちょうするね。 | I'm a little nervous. | Chotto kinchou suru ne.
+> Sakamoto enters left
+Sakamoto: はい、どちらさまですか。 | Yes, who is it? | Hai, dochira-sama desu ka.
+> Alex bows
+Alex: はじめまして。 となりに ひっこして きた アレックスです。 | Nice to meet you. I'm Alex, who just moved in next door. | Hajimemashite. Tonari ni hikkoshite kita Arekkusu desu.
+Alex: アメリカから きました。 どうぞ よろしく おねがいします。 | I came from America. Pleased to meet you. | Amerika kara kimashita. Douzo yoroshiku onegaishimasu.
+> Mika bows
+Mika: わたしは ミカです。 これ、つまらない ものですが、どうぞ。 | I'm Mika. This is just a small gift, please. | Watashi wa Mika desu. Kore, tsumaranai mono desu ga, douzo.
+> Mika shows
+> Sakamoto looks surprised
+Sakamoto: これは ごていねいに。 ありがとうございます。 | How thoughtful. Thank you very much. | Kore wa goteinei ni. Arigatou gozaimasu.
+> Sakamoto looks happy
+Sakamoto: どうぞ、はいって ください。 おちゃを いれましょう。 | Please come in. Let me make some tea. | Douzo, haitte kudasai. Ocha o iremashou.
+> Sakamoto holds a mug
+> Alex holds a mug
+> Mika holds a mug
+Alex: いただきます。 | Thank you for the tea. | Itadakimasu.
+> Alex drinks
+> Mika drinks
+Sakamoto: アレックスさんは にほんごが じょうずですね。 | Alex, your Japanese is good. | Arekkusu-san wa nihongo ga jouzu desu ne.
+> Alex looks shy
+Alex: いいえ、まだまだです。 | No, I still have a long way to go. | Iie, mada mada desu.
+> Sakamoto laughs
+Sakamoto: ははは。 わからない ことが あったら、いつでも きいて ください。 | Haha. If there's anything you don't understand, ask me anytime. | Hahaha. Wakaranai koto ga attara, itsu demo kiite kudasai.
+> Mika bows
+Mika: ありがとうございます。 これから おせわに なります。 | Thank you. I'll be in your care from now on. | Arigatou gozaimasu. Korekara osewa ni narimasu.
+
+[vocab]
+vocab: はじめまして | nice to meet you | hajimemashite
+example: はじめまして。 ミカです。 | Nice to meet you. I'm Mika. | Hajimemashite. Mika desu.
+vocab: となり | next door / neighbor | tonari
+example: となりに すんで います。 | I live next door. | Tonari ni sunde imasu.
+vocab: よろしく おねがいします | please treat me well | yoroshiku onegaishimasu
+example: どうぞ よろしく おねがいします。 | Pleased to meet you. | Douzo yoroshiku onegaishimasu.
+vocab: じょうず | good at | jouzu
+example: にほんごが じょうずです。 | Your Japanese is good. | Nihongo ga jouzu desu.
+vocab: ひっこす | to move house | hikkosu
+example: ひっこして きました。 | I moved here. | Hikkoshite kimashita.
+
+[grammar]
+grammar: Place + から + きました | Use this to say where you come from
+example: アメリカから きました。 | I came from America. | Amerika kara kimashita.
+example: ニューヨークから きました。 | I came from New York. | Nyuuyooku kara kimashita.
+grammar: Noun + が じょうずです | Use this to say someone is good at something
+example: にほんごが じょうずです。 | You are good at Japanese. | Nihongo ga jouzu desu.
+example: りょうりが じょうずです。 | You are good at cooking. | Ryouri ga jouzu desu.
+
+[quiz]
+quiz: What do you say when you first meet someone? | はじめまして | ごちそうさま | おやすみ | A | はじめまして is "nice to meet you".
+quiz: How do you say "I came from America"? | アメリカから きました | アメリカに いません | アメリカで たべます | A | Place + から + きました.
+quiz: What does じょうず mean? | good at | tired | far | A | じょうず means skillful.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

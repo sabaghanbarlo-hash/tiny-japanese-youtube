@@ -1,0 +1,19 @@
+title: Why Japanese People Say “Itadakimasu” Before Eating
+scene: restaurant
+
+[story]
+Alex: たべよう！ | Let's eat!
+Mika: まって！ まず「いただきます」だよ。 | Wait! First say "itadakimasu".
+Alex: どういう いみ？ | What does it mean?
+Mika: いのちと つくった ひとに ありがとう、の きもち。 | Thanks for the life of the food and the people who made it.
+Alex: いただきます！ | Itadakimasu!
+Mika: たべおわったら「ごちそうさまでした」ね。 | After eating, say "gochisousama deshita".
+
+[vocab]
+vocab: いただきます | I humbly receive (before eating)
+example: いただきます！ | Let's eat!
+vocab: ごちそうさまでした | thank you for the meal
+example: ごちそうさまでした。 | Thank you for the meal.
+
+[quiz]
+quiz: What do you say after the meal? | いただきます | ごちそうさまでした | おはよう | B | ごちそうさまでした thanks the cook.

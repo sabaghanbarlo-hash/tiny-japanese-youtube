@@ -1,0 +1,65 @@
+title: Japanese Conversation Practice: Asking for Directions (JLPT N5)
+scene: town
+
+[story]
+@scene town
+> Mika enters left
+& Alex enters right
+> Alex looks worried
+Alex: ミカ、えきは どこですか。 | Mika, where is the station? | Mika, eki wa doko desu ka.
+> Mika shrugs
+Mika: わからない……。 ひとに きいて みよう。 | I don't know... Let's ask someone. | Wakaranai... Hito ni kiite miyou.
+> Sakamoto enters left
+& Sakamoto holds a broom
+Alex: すみません、えきは どこですか。 | Excuse me, where is the station? | Sumimasen, eki wa doko desu ka.
+Sakamoto: えきですか。 まっすぐ いって ください。 | The station? Please go straight. | Eki desu ka. Massugu itte kudasai.
+> Sakamoto points right
+Sakamoto: あの しろい ビルの ところを みぎに まがって ください。 | Turn right at that white building. | Ano shiroi biru no tokoro o migi ni magatte kudasai.
+> Alex nods
+Alex: まっすぐ いって、みぎですね。 | Straight, then right. Right? | Massugu itte, migi desu ne.
+Sakamoto: そうです。 ここから あるいて ごふんぐらいです。 | That's right. It's about five minutes on foot. | Sou desu. Koko kara aruite gofun gurai desu.
+> Mika looks curious
+Mika: とおいですか。 | Is it far? | Tooi desu ka.
+Sakamoto: いいえ、ちかいですよ。 | No, it's close. | Iie, chikai desu yo.
+> Alex looks curious
+Alex: あの、ゆうびんきょくも ちかいですか。 | Um, is the post office close too? | Ano, yuubinkyoku mo chikai desu ka.
+> Sakamoto points right
+Sakamoto: ゆうびんきょくは ひだりです。 えきの となりです。 | The post office is on the left, next to the station. | Yuubinkyoku wa hidari desu. Eki no tonari desu.
+> Mika bows
+Mika: ありがとうございます！ たすかりました。 | Thank you! That helped a lot. | Arigatou gozaimasu! Tasukarimashita.
+> Sakamoto nods
+Sakamoto: きを つけて。 | Take care. | Ki o tsukete.
+> Sakamoto exits left
+> both walk to 80
+> Alex looks happy
+Alex: あっ、しろい ビルだ！ ここを みぎだね。 | Oh, the white building! Right here. | A, shiroi biru da! Koko o migi da ne.
+> Mika cheers
+Mika: ほんとうだ！ えきが みえる！ | Yes! I can see the station! | Hontou da! Eki ga mieru!
+
+[vocab]
+vocab: まっすぐ | straight | massugu
+example: まっすぐ いって ください。 | Please go straight. | Massugu itte kudasai.
+vocab: みぎ | right | migi
+example: みぎに まがります。 | I turn right. | Migi ni magarimasu.
+vocab: ひだり | left | hidari
+example: ひだりに あります。 | It's on the left. | Hidari ni arimasu.
+vocab: まがる | to turn | magaru
+example: ここを まがって ください。 | Please turn here. | Koko o magatte kudasai.
+vocab: ちかい / とおい | close / far | chikai / tooi
+example: えきは ちかいです。 | The station is close. | Eki wa chikai desu.
+
+[grammar]
+grammar: Place + は どこですか | Use this to ask where something is
+example: えきは どこですか。 | Where is the station? | Eki wa doko desu ka.
+example: トイレは どこですか。 | Where is the toilet? | Toire wa doko desu ka.
+grammar: Verb て form + ください (directions) | Use this to politely tell someone to do something
+example: まっすぐ いって ください。 | Please go straight. | Massugu itte kudasai.
+example: ここを まがって ください。 | Please turn here. | Koko o magatte kudasai.
+
+[quiz]
+quiz: What does みぎ mean? | left | right | straight | B | みぎ means right.
+quiz: How do you ask "Where is the station?" | えきは どこですか | えきは いくらですか | えきは だれですか | A | どこ means where.
+quiz: What does まっすぐ いって ください mean? | Please go straight | Please turn left | Please wait here | A | まっすぐ means straight.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

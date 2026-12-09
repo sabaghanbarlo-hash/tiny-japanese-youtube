@@ -1,0 +1,17 @@
+title: “Sumimasen” Means 3 Different Things in Japan!
+scene: street
+
+[story]
+Mika: すみません、えきは どこですか。 | Excuse me, where is the station?
+Alex: すみません！ ぶつかって しまいました。 | Sorry! I bumped into you.
+Mika: いいえ、だいじょうぶ。 | No, it's okay.
+Alex: ミカが ドアを あけて くれた。 すみません！ | Mika held the door open. Thank you!
+Mika: ぜんぶ「すみません」？ | All of them are "sumimasen"?
+Alex: そう！ ごめんなさい、ありがとう、すみません。 | Yes! Sorry, thanks, excuse me.
+
+[vocab]
+vocab: すみません | excuse me / sorry / thank you
+example: すみません、ありがとうございます。 | Sorry to trouble you, and thank you.
+
+[quiz]
+quiz: Which one is NOT a meaning of すみません? | Excuse me | Good night | Thank you for the trouble | B | すみません is used for excuse me, sorry and thanks.

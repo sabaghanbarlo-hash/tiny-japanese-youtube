@@ -1,0 +1,19 @@
+title: Alex Said “Ojama shimasu” at the Door. Why?
+scene: apartment
+
+[story]
+Mika: ここが ともだちの いえだよ。 | This is my friend's house.
+Alex: おじゃまします！ | Ojama shimasu!
+Mika: アレックス、よく しってるね！ | Alex, you know it well!
+Alex: ミカが おしえて くれた。 いえに はいるときの あいさつ。 | You taught me. A greeting when entering a home.
+Mika: かえるときは「おじゃましました」。 | When leaving, say "ojama shimashita".
+Alex: くつは ぬいで そろえる！ | And take off shoes and line them up!
+
+[vocab]
+vocab: おじゃまします | excuse me for intruding
+example: おじゃまします。 | Excuse me for coming in.
+vocab: おじゃましました | thank you for having me
+example: おじゃましました。 | Thank you for having me.
+
+[quiz]
+quiz: When do you say おじゃまします? | Entering someone's home | Leaving a shop | Going to bed | A | You say it when you enter a home.

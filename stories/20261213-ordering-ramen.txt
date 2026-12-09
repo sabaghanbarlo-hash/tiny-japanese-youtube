@@ -1,0 +1,70 @@
+title: Japanese Conversation Practice: Ordering Ramen (JLPT N5)
+scene: restaurant
+
+[story]
+@scene restaurant
+> Mika enters left
+& Alex enters right
+> Ono enters right
+Ono: いらっしゃいませ！ なんめいさまですか。 | Welcome! How many people? | Irasshaimase! Nanmei-sama desu ka.
+Mika: ふたりです。 | Two people. | Futari desu.
+> Ono shows
+Ono: こちらへ どうぞ。 メニューです。 | This way, please. Here is the menu. | Kochira e douzo. Menyuu desu.
+> Alex looks curious
+Alex: ラーメンは なにが ありますか。 | What kinds of ramen do you have? | Raamen wa nani ga arimasu ka.
+Ono: しょうゆと みその ラーメンが あります。 | We have soy sauce and miso ramen. | Shouyu to miso no raamen ga arimasu.
+> Mika thinks
+Mika: わたしは しょうゆラーメンを おねがいします。 | I'll have the soy sauce ramen, please. | Watashi wa shouyu raamen o onegaishimasu.
+Alex: ぼくは みそラーメンを ください。 | I'll have the miso ramen, please. | Boku wa miso raamen o kudasai.
+> Ono bows
+Ono: かしこまりました。 すこし おまちください。 | Certainly. Please wait a moment. | Kashikomarimashita. Sukoshi omachi kudasai.
+> Ono stirs the soup for 6
+Alex: いい においですね！ | What a good smell! | Ii nioi desu ne!
+Mika: おなかが ぺこぺこ。 | I'm starving. | Onaka ga pekopeko.
+> Ono shows
+Ono: おまたせしました。 ラーメンです。 | Sorry to keep you waiting. Your ramen. | Omatase shimashita. Raamen desu.
+> Mika eats ramen for 8
+> Alex eats ramen for 8
+Mika: いただきます！ | Let's eat! | Itadakimasu!
+Alex: あつい！ でも、おいしい！ | Hot! But delicious! | Atsui! Demo, oishii!
+Mika: スープも のんで みて。 | Try the soup too. | Suupu mo nonde mite.
+Alex: ほんとうだ。 スープが とても おいしい！ | You're right. The soup is really delicious! | Hontou da. Suupu ga totemo oishii!
+> wait 4
+Mika: ごちそうさまでした。 | Thank you for the meal. | Gochisousama deshita.
+> Alex bows
+Alex: すみません、おかいけいを おねがいします。 | Excuse me, the bill, please. | Sumimasen, okaikei o onegaishimasu.
+Ono: ぜんぶで せんにひゃくえんです。 | The total is 1,200 yen. | Zenbu de sen nihyaku en desu.
+Alex: カードで いいですか。 | Is a card okay? | Kaado de ii desu ka.
+> Ono shrugs
+Ono: すみません、げんきんだけです。 | Sorry, cash only. | Sumimasen, genkin dake desu.
+Alex: わかりました。 これで おねがいします。 | I see. Here you go. | Wakarimashita. Kore de onegaishimasu.
+> Ono bows
+Ono: ありがとうございました！ また きて ください。 | Thank you! Please come again. | Arigatou gozaimashita! Mata kite kudasai.
+
+[vocab]
+vocab: ラーメン | ramen | raamen
+example: ラーメンを たべます。 | I eat ramen. | Raamen o tabemasu.
+vocab: ふたり | two people | futari
+example: ふたりです。 | There are two of us. | Futari desu.
+vocab: おかいけい | the bill | okaikei
+example: おかいけいを おねがいします。 | The bill, please. | Okaikei o onegaishimasu.
+vocab: げんきん | cash | genkin
+example: げんきんだけです。 | Cash only. | Genkin dake desu.
+vocab: おまたせしました | sorry to keep you waiting | omatase shimashita
+example: おまたせしました。 | Sorry to keep you waiting. | Omatase shimashita.
+
+[grammar]
+grammar: Noun + と + Noun | Use this to say "A and B"
+example: しょうゆと みそ | soy sauce and miso | shouyu to miso
+example: ラーメンと ぎょうざ | ramen and dumplings | raamen to gyouza
+grammar: Noun + で いいですか | Use this to ask "is ... okay?" (a way to pay, a choice)
+example: カードで いいですか。 | Is a card okay? | Kaado de ii desu ka.
+example: これで いいですか。 | Is this okay? | Kore de ii desu ka.
+
+[quiz]
+quiz: How do you ask "Is a card okay?" | カードで いいですか | カードが ありません | カードを おとす | A | Noun + で いいですか asks if something is okay.
+quiz: What does おかいけい mean? | the menu | the bill | the soup | B | おかいけい is the bill.
+quiz: What does しょうゆと みそ mean? | soy sauce and miso | soy sauce or miso | no soy sauce | A | と means "and".
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

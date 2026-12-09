@@ -309,6 +309,11 @@
       "publish_at": "2026-12-12T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261213-ordering-ramen.txt",
+      "publish_at": "2026-12-13T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261213-exit.txt",
       "publish_at": "2026-12-13T14:00:00Z"
@@ -389,6 +394,11 @@
       "kind": "short",
       "file": "20261219-douzo-doumo.txt",
       "publish_at": "2026-12-19T22:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20261220-buying-clothes.txt",
+      "publish_at": "2026-12-20T11:00:00Z"
     },
     {
       "kind": "short",
@@ -479,6 +489,11 @@
       "publish_at": "2026-12-26T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261227-asking-for-directions.txt",
+      "publish_at": "2026-12-27T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261227-bonenkai.txt",
       "publish_at": "2026-12-27T14:00:00Z"
@@ -561,6 +576,11 @@
       "publish_at": "2027-01-02T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20270103-meeting-your-neighbor.txt",
+      "publish_at": "2027-01-03T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20270103-kotatsu.txt",
       "publish_at": "2027-01-03T14:00:00Z"
@@ -589,6 +609,36 @@
       "kind": "short",
       "file": "20270105-urusai.txt",
       "publish_at": "2027-01-05T22:00:00Z"
+    },
+    {
+      "kind": "short",
+      "file": "20270106-sumimasen-three.txt",
+      "publish_at": "2027-01-06T14:00:00Z"
+    },
+    {
+      "kind": "short",
+      "file": "20270106-chopsticks-rice.txt",
+      "publish_at": "2027-01-06T22:00:00Z"
+    },
+    {
+      "kind": "short",
+      "file": "20270107-anata-boss.txt",
+      "publish_at": "2027-01-07T14:00:00Z"
+    },
+    {
+      "kind": "short",
+      "file": "20270107-daijoubu-polite.txt",
+      "publish_at": "2027-01-07T22:00:00Z"
+    },
+    {
+      "kind": "short",
+      "file": "20270108-itadakimasu.txt",
+      "publish_at": "2027-01-08T14:00:00Z"
+    },
+    {
+      "kind": "short",
+      "file": "20270108-ojama-shimasu.txt",
+      "publish_at": "2027-01-08T22:00:00Z"
     }
   ],
   "held_items": [

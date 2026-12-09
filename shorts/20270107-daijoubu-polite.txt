@@ -1,0 +1,20 @@
+title: Polite vs Casual: “Daijoubu desu ka?” vs “Daijoubu?”
+scene: cafe
+
+[story]
+Mika: アレックス、だいじょうぶ？ | Alex, are you okay? (casual)
+Alex: だいじょうぶ！ ありがとう。 | I'm okay! Thanks.
+Mika: かいしゃの ひとには？ | And to people at work?
+Alex: だいじょうぶですか。 | Are you okay? (polite)
+Mika: そう！ ですか で ていねいに なるよ。 | Yes! Adding です／ですか makes it polite.
+Alex: ともだちには だいじょうぶ？ | And with friends just "daijoubu?"
+Mika: そう、それで OK！ | Right, that's fine!
+
+[vocab]
+vocab: だいじょうぶ | okay / all right
+example: だいじょうぶですか。 | Are you okay? (polite)
+vocab: ていねい | polite
+example: ていねいな ことば | polite words
+
+[quiz]
+quiz: Which is polite? | だいじょうぶ？ | だいじょうぶですか。 | だいじょうぶだよ。 | B | です／ですか makes sentences polite.
