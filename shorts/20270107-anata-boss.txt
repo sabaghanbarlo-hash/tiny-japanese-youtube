@@ -1,5 +1,5 @@
 title: Never Say “Anata” to Your Boss! Say This Instead
-scene: office
+scene: cafe
 
 [story]
 Alex: あなたは きょう いそがしいですか。 | Are you busy today? (to the boss)
