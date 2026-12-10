@@ -1,0 +1,44 @@
+title: Japanese Conversation Practice: Shopping at a Supermarket (JLPT N5) | Day 5
+scene: store
+
+[story]
+@scene store
+> Mika enters left
+> Mika holds a bag
+& Alex enters right
+Mika: きょうの ばんごはんは なににする？ | What shall we have for dinner tonight? | Kyou no bangohan wa nani ni suru?
+Alex: カレーが いいな。 | Curry sounds good. | Karee ga ii na.
+Mika: じゃあ、にんじんと たまねぎを かおう。 | Then let's buy carrots and onions. | Jaa, ninjin to tamanegi o kaou.
+> Hana enters right
+Alex: すみません、にくは どこに ありますか。 | Excuse me, where is the meat? | Sumimasen, niku wa doko ni arimasu ka.
+Hana: おにくは あちらの れいぞうこです。 | The meat is in the refrigerator case over there. | Oniku wa achira no reizouko desu.
+Mika: とりにくを にひゃく グラム ください。 | Two hundred grams of chicken, please. | Toriniku o nihyaku guramu kudasai.
+> Hana shows
+Hana: はい、どうぞ。 | Here you are. | Hai, douzo.
+Alex: これは いくらですか。 | How much is this? | Kore wa ikura desu ka.
+Hana: ごひゃくえんです。 きょうは とくばいですよ。 | It's 500 yen. It's on special today. | Gohyaku en desu. Kyou wa tokubai desu yo.
+Mika: やすい！ ふたつ ください。 | Cheap! Two, please. | Yasui! Futatsu kudasai.
+Hana: ふくろは いりますか。 | Do you need a bag? | Fukuro wa irimasu ka.
+Mika: いいえ、じぶんの ふくろが あります。 | No, I have my own bag. | Iie, jibun no fukuro ga arimasu.
+
+[vocab]
+vocab: にく | meat | niku
+example: にくを かいます。 | I buy meat. | Niku o kaimasu.
+vocab: やさい | vegetables | yasai
+example: やさいを たべます。 | I eat vegetables. | Yasai o tabemasu.
+vocab: とくばい | special sale | tokubai
+example: きょうは とくばいです。 | It's on sale today. | Kyou wa tokubai desu.
+vocab: ふくろ | bag | fukuro
+example: ふくろは いりません。 | I don't need a bag. | Fukuro wa irimasen.
+
+[grammar]
+grammar: Noun + は どこに ありますか | Use this to ask where an item is
+example: にくは どこに ありますか。 | Where is the meat? | Niku wa doko ni arimasu ka.
+
+[quiz]
+quiz: What does とくばい mean? | special sale | expensive | closed | A | とくばい is a special price.
+quiz: How do you ask where the meat is? | にくは どこに ありますか | にくは だれですか | にくは いつですか | A | どこに ありますか.
+quiz: What does ふくろは いりません mean? | I don't need a bag | I have a bag | Where is the bag | A | いりません means don't need.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

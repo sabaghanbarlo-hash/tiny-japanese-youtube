@@ -1,0 +1,46 @@
+title: Japanese Conversation Practice: Checking In at a Hotel (JLPT N5) | Day 2
+scene: store
+
+[story]
+@scene store
+> Mika enters left
+& Alex enters right
+> Hana enters right
+Hana: いらっしゃいませ。 ごよやくは ございますか。 | Welcome. Do you have a reservation? | Irasshaimase. Goyoyaku wa gozaimasu ka.
+Alex: はい、アレックスで よやくして います。 | Yes, I have a reservation under Alex. | Hai, Arekkusu de yoyaku shite imasu.
+> Hana looks thinking
+Hana: アレックスさま、ふたりで ふたばんの ごよやくですね。 | Mr. Alex, two people for two nights, right? | Arekkusu-sama, futari de futaban no goyoyaku desu ne.
+Alex: はい、そうです。 | Yes, that's right. | Hai, sou desu.
+Hana: こちらに おなまえを おねがいします。 | Please write your name here. | Kochira ni onamae o onegaishimasu.
+> Alex shows
+Mika: チェックアウトは なんじですか。 | What time is check-out? | Chekkuauto wa nanji desu ka.
+Hana: じゅういちじです。 | It's eleven o'clock. | Juuichiji desu.
+Alex: ちょうしょくは ありますか。 | Is breakfast included? | Choushoku wa arimasu ka.
+Hana: はい、ななじから じゅうじまでです。 | Yes, from seven to ten. | Hai, shichiji kara juuji made desu.
+> Hana shows
+Hana: こちらが へやの かぎです。 ごごうしつです。 | Here is your room key. It's room 5. | Kochira ga heya no kagi desu. Gogoushitsu desu.
+Mika: ありがとうございます。 エレベーターは どこですか。 | Thank you. Where is the elevator? | Arigatou gozaimasu. Erebeetaa wa doko desu ka.
+Hana: あちらです。 ごゆっくり どうぞ。 | Over there. Please enjoy your stay. | Achira desu. Goyukkuri douzo.
+> Alex bows
+
+[vocab]
+vocab: よやく | reservation | yoyaku
+example: よやくして います。 | I have a reservation. | Yoyaku shite imasu.
+vocab: チェックアウト | check-out | chekkuauto
+example: チェックアウトは じゅういちじです。 | Check-out is at eleven. | Chekkuauto wa juuichiji desu.
+vocab: ちょうしょく | breakfast | choushoku
+example: ちょうしょくは なんじですか。 | What time is breakfast? | Choushoku wa nanji desu ka.
+vocab: かぎ | key | kagi
+example: へやの かぎ | room key | heya no kagi
+
+[grammar]
+grammar: Time + から + Time + まで | Use this to say "from ... to ..."
+example: ななじから じゅうじまでです。 | It's from seven to ten. | Shichiji kara juuji made desu.
+
+[quiz]
+quiz: What does ちょうしょく mean? | breakfast | dinner | check-in | A | ちょうしょく is breakfast.
+quiz: How do you say "from seven to ten"? | ななじから じゅうじまで | ななじと じゅうじ | ななじで じゅうじに | A | から ... まで.
+quiz: What does かぎ mean? | key | bed | towel | A | かぎ is key.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

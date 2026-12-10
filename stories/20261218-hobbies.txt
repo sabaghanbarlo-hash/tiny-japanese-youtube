@@ -1,0 +1,43 @@
+title: Japanese Conversation Practice: Talking About Your Hobbies (JLPT N5) | Day 8
+scene: park
+
+[story]
+@scene park
+> Mika enters left
+& Alex enters right
+> Sakamoto enters left
+Sakamoto: こんにちは。 いい てんきですね。 | Hello. Nice weather. | Konnichiwa. Ii tenki desu ne.
+Alex: こんにちは、さかもとさん。 | Hello, Mr. Sakamoto. | Konnichiwa, Sakamoto-san.
+Sakamoto: アレックスさんの しゅみは なんですか。 | Alex, what is your hobby? | Arekkusu-san no shumi wa nan desu ka.
+> Alex looks happy
+Alex: ぼくの しゅみは ギターです。 | My hobby is guitar. | Boku no shumi wa gitaa desu.
+Mika: わたしは りょうりが すきです。 | I like cooking. | Watashi wa ryouri ga suki desu.
+Sakamoto: ほう、いいですね。 わたしは さんぽが すきです。 | Oh, nice. I like walking. | Hou, ii desu ne. Watashi wa sanpo ga suki desu.
+Alex: まいにち あるきますか。 | Do you walk every day? | Mainichi arukimasu ka.
+Sakamoto: はい、あさと ばんに あるきます。 | Yes, in the morning and the evening. | Hai, asa to ban ni arukimasu.
+> Sakamoto laughs
+Mika: すごい！ わたしは うんどうが にがてです。 | Wow! I'm not good at sports. | Sugoi! Watashi wa undou ga nigate desu.
+Alex: じゃあ、こんど いっしょに さんぽしましょう。 | Then let's take a walk together sometime. | Jaa, kondo issho ni sanpo shimashou.
+Sakamoto: いいですね。 たのしみに しています。 | Sounds good. I'm looking forward to it. | Ii desu ne. Tanoshimi ni shite imasu.
+
+[vocab]
+vocab: しゅみ | hobby | shumi
+example: しゅみは なんですか。 | What's your hobby? | Shumi wa nan desu ka.
+vocab: すき | like | suki
+example: ギターが すきです。 | I like guitar. | Gitaa ga suki desu.
+vocab: にがて | not good at | nigate
+example: うんどうが にがてです。 | I'm not good at sports. | Undou ga nigate desu.
+vocab: さんぽ | a walk | sanpo
+example: さんぽを します。 | I take a walk. | Sanpo o shimasu.
+
+[grammar]
+grammar: Noun + が すきです | Use this to say what you like
+example: りょうりが すきです。 | I like cooking. | Ryouri ga suki desu.
+
+[quiz]
+quiz: How do you ask "What is your hobby?" | しゅみは なんですか | しゅみは いくらですか | しゅみは どこですか | A | なん asks what.
+quiz: What does にがて mean? | not good at | good at | favorite | A | にがて is weak point.
+quiz: What does さんぽ mean? | a walk | a train | a meal | A | さんぽ is a walk.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

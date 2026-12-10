@@ -1,0 +1,41 @@
+title: Japanese Conversation Practice: Talking About the Weather (JLPT N5) | Day 9
+scene: busstop
+
+[story]
+@scene busstop
+> Mika enters left
+& Alex enters right
+Mika: きょうは ずいぶん さむいね。 | It's very cold today. | Kyou wa zuibun samui ne.
+Alex: ほんとうに。 ゆきが ふるかもしれない。 | Really. It might snow. | Hontou ni. Yuki ga furu kamoshirenai.
+> Mika holds a mug
+Mika: あたたかい ココアを のんで いるよ。 | I'm drinking warm cocoa. | Atatakai kokoa o nonde iru yo.
+> Mika drinks
+Alex: いいな。 ぼくも のみたい。 | Nice. I want some too. | Ii na. Boku mo nomitai.
+Mika: てんきよほうでは、あしたは ゆきだって。 | The forecast says snow tomorrow. | Tenki yohou de wa, ashita wa yuki datte.
+Alex: ほんとう？ じゃあ、あたたかい ふくを きよう。 | Really? Then let's wear warm clothes. | Hontou? Jaa, atatakai fuku o kiyou.
+> Alex puts on a blue coat
+Mika: そのコート、あたたかそう！ | That coat looks warm! | Sono kooto, atatakasou!
+Alex: うん、きのう かったんだ。 | Yeah, I bought it yesterday. | Un, kinou katta n da.
+Mika: バスが きたよ。 のろう。 | The bus is here. Let's get on. | Basu ga kita yo. Norou.
+
+[vocab]
+vocab: さむい | cold | samui
+example: きょうは さむいです。 | It's cold today. | Kyou wa samui desu.
+vocab: ゆき | snow | yuki
+example: ゆきが ふります。 | It snows. | Yuki ga furimasu.
+vocab: てんきよほう | weather forecast | tenki yohou
+example: てんきよほうを みます。 | I check the forecast. | Tenki yohou o mimasu.
+vocab: ふく | clothes | fuku
+example: あたたかい ふく | warm clothes | atatakai fuku
+
+[grammar]
+grammar: Weather + が ふります | Use this for rain or snow falling
+example: ゆきが ふります。 | It snows. | Yuki ga furimasu.
+
+[quiz]
+quiz: What does てんきよほう mean? | weather forecast | umbrella | winter | A | よほう is forecast.
+quiz: How do you say "It snows"? | ゆきが ふります | ゆきを たべます | ゆきに いきます | A | ふります means falls.
+quiz: What does さむい mean? | cold | hot | sweet | A | さむい is cold.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

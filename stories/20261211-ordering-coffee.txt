@@ -1,0 +1,47 @@
+title: Japanese Conversation Practice: Ordering Coffee at a Cafe (JLPT N5) | Day 1
+scene: cafe
+
+[story]
+@scene cafe
+> Mika enters left
+& Alex enters right
+> Hana enters right
+Hana: いらっしゃいませ。 ごちゅうもんは なんですか。 | Welcome. What would you like to order? | Irasshaimase. Gochuumon wa nan desu ka.
+Mika: ホットコーヒーを ひとつ ください。 | One hot coffee, please. | Hotto koohii o hitotsu kudasai.
+Alex: ぼくは カフェラテを おねがいします。 | I'll have a café latte, please. | Boku wa kafe rate o onegaishimasu.
+Hana: サイズは どう しますか。 | What size would you like? | Saizu wa dou shimasu ka.
+Alex: エスサイズで おねがいします。 | A small, please. | Esu saizu de onegaishimasu.
+Hana: ここで めしあがりますか。 | Will you have it here? | Koko de meshiagarimasu ka.
+Mika: はい、ここで のみます。 | Yes, we'll drink it here. | Hai, koko de nomimasu.
+Hana: ぜんぶで ななひゃくえんです。 | The total is 700 yen. | Zenbu de nanahyaku en desu.
+> Alex holds a mug
+> Mika holds a mug
+> Mika drinks
+> Alex drinks
+Alex: ああ、おいしい！ | Ahh, delicious! | Aa, oishii!
+Mika: ここの コーヒーは いい かおりだね。 | The coffee here smells good. | Koko no koohii wa ii kaori da ne.
+Alex: ケーキも たべたいな。 | I want to eat cake too. | Keeki mo tabetai na.
+Hana: ケーキは あちらの ケースです。 | The cakes are in the case over there. | Keeki wa achira no keesu desu.
+Mika: じゃあ、つぎは ケーキも たのもう。 | Then let's order cake next time. | Jaa, tsugi wa keeki mo tanomou.
+
+[vocab]
+vocab: ごちゅうもん | order | gochuumon
+example: ごちゅうもんを おねがいします。 | I'd like to order. | Gochuumon o onegaishimasu.
+vocab: ホット | hot (drink) | hotto
+example: ホットコーヒー | hot coffee | hotto koohii
+vocab: サイズ | size | saizu
+example: エスサイズ | small size | esu saizu
+vocab: ここで | here | koko de
+example: ここで のみます。 | I drink it here. | Koko de nomimasu.
+
+[grammar]
+grammar: Noun + を + Number + ください | Use this to order a number of things
+example: コーヒーを ひとつ ください。 | One coffee, please. | Koohii o hitotsu kudasai.
+
+[quiz]
+quiz: What does ここで のみます mean? | I'll drink it here | I'll take it home | I'll pay later | A | ここで means "here".
+quiz: How do you order one coffee? | コーヒーを ひとつ ください | コーヒーが ひとつ いない | コーヒーを ひとつ あるく | A | Noun を number ください.
+quiz: What does ホット mean? | hot | cold | sweet | A | ホット is hot.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

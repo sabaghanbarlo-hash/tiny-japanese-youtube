@@ -1,0 +1,44 @@
+title: Japanese Conversation Practice: At the Pharmacy (JLPT N5) | Day 7
+scene: store
+
+[story]
+@scene store
+> Mika enters left
+& Alex enters right
+> Hana enters right
+> Alex looks sad
+Hana: いらっしゃいませ。 どうしましたか。 | Welcome. What's wrong? | Irasshaimase. Dou shimashita ka.
+Alex: あたまが いたいです。 それから、のども いたいです。 | I have a headache. And my throat hurts too. | Atama ga itai desu. Sorekara, nodo mo itai desu.
+Hana: ねつは ありますか。 | Do you have a fever? | Netsu wa arimasu ka.
+Alex: すこし あります。 | A little. | Sukoshi arimasu.
+> Hana thinks
+Hana: では、この くすりを どうぞ。 | Then please take this medicine. | Dewa, kono kusuri o douzo.
+> Hana shows
+Hana: しょくごに のんで ください。 | Please take it after meals. | Shokugo ni nonde kudasai.
+Mika: いちにちに なんかい のみますか。 | How many times a day should he take it? | Ichinichi ni nankai nomimasu ka.
+Hana: いちにちに さんかいです。 | Three times a day. | Ichinichi ni sankai desu.
+Alex: ありがとうございます。 いくらですか。 | Thank you. How much is it? | Arigatou gozaimasu. Ikura desu ka.
+Hana: せんにひゃくえんです。 おだいじに。 | It's 1,200 yen. Take care. | Sen nihyaku en desu. Odaijini.
+Mika: ゆっくり やすんでね。 | Rest well. | Yukkuri yasunde ne.
+
+[vocab]
+vocab: くすり | medicine | kusuri
+example: くすりを のみます。 | I take medicine. | Kusuri o nomimasu.
+vocab: のど | throat | nodo
+example: のどが いたいです。 | My throat hurts. | Nodo ga itai desu.
+vocab: しょくご | after a meal | shokugo
+example: しょくごに のみます。 | I take it after meals. | Shokugo ni nomimasu.
+vocab: いちにちに | per day | ichinichi ni
+example: いちにちに さんかい | three times a day | ichinichi ni sankai
+
+[grammar]
+grammar: Body part + が いたいです | Use this to say what hurts
+example: のどが いたいです。 | My throat hurts. | Nodo ga itai desu.
+
+[quiz]
+quiz: What does のど mean? | throat | head | stomach | A | のど is throat.
+quiz: What does しょくごに のんで ください mean? | Take it after meals | Take it before bed | Don't take it | A | しょくご means after a meal.
+quiz: How do you say "I have a headache"? | あたまが いたいです | あたまが ありません | あたまを たべます | A | が いたい.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

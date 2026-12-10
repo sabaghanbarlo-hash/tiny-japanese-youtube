@@ -1,0 +1,42 @@
+title: Japanese Conversation Practice: Buying a Christmas Cake (JLPT N5) | Day 13
+scene: stall
+
+[story]
+@scene stall
+> Mika enters left
+& Alex enters right
+> Ono enters right
+Ono: いらっしゃい！ クリスマスケーキは いかがですか。 | Welcome! How about a Christmas cake? | Irasshai! Kurisumasu keeki wa ikaga desu ka.
+Alex: いちごの ケーキは ありますか。 | Do you have a strawberry cake? | Ichigo no keeki wa arimasu ka.
+Ono: はい。 ごごうと ろくごうが あります。 | Yes. We have size 5 and size 6. | Hai. Gogou to rokugou ga arimasu.
+Mika: ごにんで たべます。 どちらが いいですか。 | Five people will eat it. Which is better? | Gonin de tabemasu. Dochira ga ii desu ka.
+Ono: ろくごうが いいですよ。 | Size 6 is good. | Rokugou ga ii desu yo.
+Alex: じゃあ、ろくごうを ください。 | Then, size 6, please. | Jaa, rokugou o kudasai.
+Ono: さんぜんごひゃくえんです。 | It's 3,500 yen. | Sanzen gohyaku en desu.
+> Ono shows
+> Alex holds a cake
+Ono: はこに いれました。 メリークリスマス！ | I've put it in a box. Merry Christmas! | Hako ni iremashita. Meri kurisumasu!
+Mika: メリークリスマス！ ありがとうございます。 | Merry Christmas! Thank you. | Meri kurisumasu! Arigatou gozaimasu.
+Alex: あしたの パーティーが たのしみだね。 | I'm looking forward to tomorrow's party. | Ashita no paatii ga tanoshimi da ne.
+
+[vocab]
+vocab: いちご | strawberry | ichigo
+example: いちごの ケーキ | strawberry cake | ichigo no keeki
+vocab: どちら | which one (of two) | dochira
+example: どちらが いいですか。 | Which is better? | Dochira ga ii desu ka.
+vocab: はこ | box | hako
+example: はこに いれます。 | I put it in a box. | Hako ni iremasu.
+vocab: メリークリスマス | Merry Christmas | meri kurisumasu
+example: メリークリスマス！ | Merry Christmas! | Meri kurisumasu!
+
+[grammar]
+grammar: AはBが いいです | Use this to choose between options
+example: ろくごうが いいです。 | Size 6 is good. | Rokugou ga ii desu.
+
+[quiz]
+quiz: What does いちご mean? | strawberry | cake | box | A | いちご is strawberry.
+quiz: What does どちらが いいですか mean? | Which is better? | Where is it? | How much? | A | どちら is which.
+quiz: What does はこ mean? | box | bag | key | A | はこ is box.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

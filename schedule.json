@@ -283,6 +283,11 @@
       "publish_at": "2026-12-10T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261211-ordering-coffee.txt",
+      "publish_at": "2026-12-11T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261211-hot-drink.txt",
       "publish_at": "2026-12-11T14:00:00Z"
@@ -297,6 +302,11 @@
       "kind": "short",
       "file": "20261211-yabai.txt",
       "publish_at": "2026-12-11T22:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20261212-hotel-check-in.txt",
+      "publish_at": "2026-12-12T11:00:00Z"
     },
     {
       "kind": "short",
@@ -324,6 +334,11 @@
       "publish_at": "2026-12-13T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261214-train-ticket.txt",
+      "publish_at": "2026-12-14T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261214-closing-time.txt",
       "publish_at": "2026-12-14T14:00:00Z"
@@ -340,6 +355,11 @@
       "publish_at": "2026-12-14T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261215-supermarket.txt",
+      "publish_at": "2026-12-15T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261215-recommend.txt",
       "publish_at": "2026-12-15T14:00:00Z"
@@ -350,6 +370,11 @@
       "publish_at": "2026-12-15T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261216-time-and-plans.txt",
+      "publish_at": "2026-12-16T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261216-this-one.txt",
       "publish_at": "2026-12-16T14:00:00Z"
@@ -358,6 +383,11 @@
       "kind": "short",
       "file": "20261216-naruhodo.txt",
       "publish_at": "2026-12-16T22:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20261217-pharmacy.txt",
+      "publish_at": "2026-12-17T11:00:00Z"
     },
     {
       "kind": "short",
@@ -376,6 +406,11 @@
       "publish_at": "2026-12-17T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261218-hobbies.txt",
+      "publish_at": "2026-12-18T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261218-ticket-counter.txt",
       "publish_at": "2026-12-18T14:00:00Z"
@@ -384,6 +419,11 @@
       "kind": "short",
       "file": "20261218-christmas-plans.txt",
       "publish_at": "2026-12-18T22:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20261219-weather-talk.txt",
+      "publish_at": "2026-12-19T11:00:00Z"
     },
     {
       "kind": "short",
@@ -417,6 +457,11 @@
       "publish_at": "2026-12-20T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261221-post-office.txt",
+      "publish_at": "2026-12-21T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261221-hospital.txt",
       "publish_at": "2026-12-21T14:00:00Z"
@@ -427,6 +472,11 @@
       "publish_at": "2026-12-21T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261222-taxi.txt",
+      "publish_at": "2026-12-22T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261222-sneeze-cold.txt",
       "publish_at": "2026-12-22T14:00:00Z"
@@ -435,6 +485,11 @@
       "kind": "short",
       "file": "20261222-eeto.txt",
       "publish_at": "2026-12-22T22:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20261223-christmas-party-prep.txt",
+      "publish_at": "2026-12-23T11:00:00Z"
     },
     {
       "kind": "short",
@@ -453,6 +508,11 @@
       "publish_at": "2026-12-23T22:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261224-christmas-cake.txt",
+      "publish_at": "2026-12-24T11:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261224-merry-christmas.txt",
       "publish_at": "2026-12-24T14:00:00Z"
@@ -461,6 +521,11 @@
       "kind": "short",
       "file": "20261224-tsumaranai.txt",
       "publish_at": "2026-12-24T22:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20261225-christmas-gifts.txt",
+      "publish_at": "2026-12-25T11:00:00Z"
     },
     {
       "kind": "short",

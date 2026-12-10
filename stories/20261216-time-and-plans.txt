@@ -1,0 +1,43 @@
+title: Japanese Conversation Practice: Telling the Time and Making Plans (JLPT N5) | Day 6
+scene: cafe
+
+[story]
+@scene cafe
+> Mika enters left
+& Alex enters right
+Mika: アレックス、あした なにを する？ | Alex, what are you doing tomorrow? | Arekkusu, ashita nani o suru?
+Alex: ごぜん じゅうじに がっこうが あります。 | I have school at ten in the morning. | Gozen juuji ni gakkou ga arimasu.
+Mika: がっこうは なんじに おわりますか。 | What time does school finish? | Gakkou wa nanji ni owarimasu ka.
+Alex: ごご さんじに おわります。 | It finishes at three in the afternoon. | Gogo sanji ni owarimasu.
+Mika: じゃあ、よじに えいがを みに いこう。 | Then let's go see a movie at four. | Jaa, yoji ni eiga o mi ni ikou.
+> Alex looks thinking
+Alex: いいね。 えいがは なんじからですか。 | Nice. What time does the movie start? | Ii ne. Eiga wa nanji kara desu ka.
+Mika: ごじはんからです。 | It starts at five thirty. | Gojihan kara desu.
+Alex: それまで ここで コーヒーを のもう。 | Until then let's drink coffee here. | Soremade koko de koohii o nomou.
+> Mika holds a mug
+> Alex holds a mug
+> Mika drinks
+> Alex drinks
+Mika: あしたが たのしみだね。 | I'm looking forward to tomorrow. | Ashita ga tanoshimi da ne.
+
+[vocab]
+vocab: ごぜん | morning (a.m.) | gozen
+example: ごぜん ごじ | 5 a.m. | gozen goji
+vocab: ごご | afternoon (p.m.) | gogo
+example: ごご さんじ | 3 p.m. | gogo sanji
+vocab: はん | half past | han
+example: ごじはん | 5:30 | gojihan
+vocab: あした | tomorrow | ashita
+example: あした いきます。 | I'll go tomorrow. | Ashita ikimasu.
+
+[grammar]
+grammar: Time + に + Verb | Use this to say when something happens
+example: よじに いきます。 | I go at four. | Yoji ni ikimasu.
+
+[quiz]
+quiz: What does ごご mean? | p.m. | a.m. | tomorrow | A | ごご is the afternoon.
+quiz: How do you say "5:30"? | ごじはん | ごじかん | ごふん | A | はん means half past.
+quiz: What does あした mean? | tomorrow | yesterday | today | A | あした is tomorrow.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

@@ -1,0 +1,43 @@
+title: Japanese Conversation Practice: Exchanging Christmas Gifts (JLPT N5) | Day 14
+scene: apartment
+
+[story]
+@scene apartment
+> Mika enters left
+& Alex enters right
+Mika: メリークリスマス、アレックス！ これ、プレゼントだよ。 | Merry Christmas, Alex! This is a present. | Meri kurisumasu, Arekkusu! Kore, purezento da yo.
+> Mika shows
+Alex: ありがとう！ あけても いい？ | Thanks! May I open it? | Arigatou! Akete mo ii?
+Mika: どうぞ。 | Go ahead. | Douzo.
+Alex: わあ、あたたかい マフラーだ！ | Wow, a warm scarf! | Waa, atatakai mafuraa da!
+> Alex puts on a red scarf
+> wait 2
+Mika: にあうよ。 いろも すてき。 | It suits you. The color is great too. | Niau yo. Iro mo suteki.
+Alex: ぼくからも プレゼントが あるよ。 | I have a present for you too. | Boku kara mo purezento ga aru yo.
+> Alex shows
+Alex: はい、てぶくろ。 | Here, gloves. | Hai, tebukuro.
+> Mika looks happy
+Mika: うれしい！ ちょうど ほしかったの。 | I'm so happy! I wanted these. | Ureshii! Choudo hoshikatta no.
+Alex: メリークリスマス、ミカ。 | Merry Christmas, Mika. | Meri kurisumasu, Mika.
+
+[vocab]
+vocab: プレゼント | present | purezento
+example: プレゼントを あげます。 | I give a present. | Purezento o agemasu.
+vocab: マフラー | scarf | mafuraa
+example: マフラーを まきます。 | I wear a scarf. | Mafuraa o makimasu.
+vocab: てぶくろ | gloves | tebukuro
+example: てぶくろが ほしいです。 | I want gloves. | Tebukuro ga hoshii desu.
+vocab: あける | to open | akeru
+example: あけても いいですか。 | May I open it? | Akete mo ii desu ka.
+
+[grammar]
+grammar: Noun + が ほしいです | Use this to say what you want
+example: てぶくろが ほしいです。 | I want gloves. | Tebukuro ga hoshii desu.
+
+[quiz]
+quiz: What does てぶくろ mean? | gloves | scarf | shoes | A | てぶくろ is gloves.
+quiz: How do you say "I want gloves"? | てぶくろが ほしいです | てぶくろを あげません | てぶくろは どこ | A | が ほしい.
+quiz: What does あける mean? | to open | to close | to wear | A | あける is open.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

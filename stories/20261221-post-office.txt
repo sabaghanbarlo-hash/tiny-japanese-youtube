@@ -1,0 +1,42 @@
+title: Japanese Conversation Practice: At the Post Office (JLPT N5) | Day 10
+scene: store
+
+[story]
+@scene store
+> Mika enters left
+> Mika holds a box
+& Alex enters right
+> Hana enters right
+Hana: いらっしゃいませ。 | Welcome. | Irasshaimase.
+Mika: この にもつを アメリカまで おくりたいです。 | I'd like to send this package to America. | Kono nimotsu o Amerika made okuritai desu.
+Hana: ふなびんと こうくうびんが ありますが。 | We have surface mail and air mail. | Funabin to koukuubin ga arimasu ga.
+Alex: こうくうびんは いくらですか。 | How much is air mail? | Koukuubin wa ikura desu ka.
+Hana: ごせんえんです。 いっしゅうかんぐらいで つきます。 | 5,000 yen. It arrives in about a week. | Gosen en desu. Isshuukan gurai de tsukimasu.
+Mika: じゃあ、こうくうびんで おねがいします。 | Then air mail, please. | Jaa, koukuubin de onegaishimasu.
+> Hana shows
+Hana: こちらに じゅうしょを かいて ください。 | Please write the address here. | Kochira ni juusho o kaite kudasai.
+Alex: きってを ごまい ください。 | Five stamps, please. | Kitte o gomai kudasai.
+Hana: はい、どうぞ。 | Here you go. | Hai, douzo.
+Mika: クリスマスカードも おくります。 | I'll send a Christmas card too. | Kurisumasu kaado mo okurimasu.
+
+[vocab]
+vocab: にもつ | package | nimotsu
+example: にもつを おくります。 | I send a package. | Nimotsu o okurimasu.
+vocab: こうくうびん | air mail | koukuubin
+example: こうくうびんで おくります。 | I send it by air mail. | Koukuubin de okurimasu.
+vocab: じゅうしょ | address | juusho
+example: じゅうしょを かきます。 | I write the address. | Juusho o kakimasu.
+vocab: きって | stamp | kitte
+example: きってを ください。 | A stamp, please. | Kitte o kudasai.
+
+[grammar]
+grammar: Place + まで + Verb-たいです | Use this to say where you want to send/go
+example: アメリカまで おくりたいです。 | I want to send it to America. | Amerika made okuritai desu.
+
+[quiz]
+quiz: What does きって mean? | stamp | address | box | A | きって is a stamp.
+quiz: What does こうくうびん mean? | air mail | surface mail | express | A | こうくう is air.
+quiz: How do you say "I want to send it to America"? | アメリカまで おくりたいです | アメリカを たべます | アメリカに いません | A | Verb stem + たい.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

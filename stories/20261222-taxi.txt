@@ -1,0 +1,44 @@
+title: Japanese Conversation Practice: Taking a Taxi (JLPT N5) | Day 11
+scene: street
+
+[story]
+@scene street
+> Mika enters left
+& Alex enters right
+> Ono enters right
+Ono: どちらまで いきますか。 | Where are you going? | Dochira made ikimasu ka.
+Alex: えきまで おねがいします。 | To the station, please. | Eki made onegaishimasu.
+Ono: かしこまりました。 | Certainly. | Kashikomarimashita.
+Mika: ここから えきまで どのくらい かかりますか。 | How long does it take from here to the station? | Koko kara eki made dono kurai kakarimasu ka.
+Ono: じゅうごふんぐらいです。 | About fifteen minutes. | Juugofun gurai desu.
+Alex: すこし いそいで いますので、はやく おねがいします。 | I'm in a bit of a hurry, so please go quickly. | Sukoshi isoide imasu node, hayaku onegaishimasu.
+> Ono nods
+Ono: わかりました。 | Understood. | Wakarimashita.
+Mika: あっ、あの ビルの まえで とまって ください。 | Oh, please stop in front of that building. | A, ano biru no mae de tomatte kudasai.
+Ono: はい。 ここで いいですか。 | Okay. Is here fine? | Hai. Koko de ii desu ka.
+Alex: はい。 いくらですか。 | Yes. How much is it? | Hai. Ikura desu ka.
+Ono: せんごひゃくえんです。 | It's 1,500 yen. | Sengohyaku en desu.
+> Alex shows
+Alex: これで おねがいします。 おつりは けっこうです。 | Here. Keep the change. | Kore de onegaishimasu. Otsuri wa kekkou desu.
+
+[vocab]
+vocab: どちらまで | to where? | dochira made
+example: どちらまで ですか。 | Where to? | Dochira made desu ka.
+vocab: いそぐ | to hurry | isogu
+example: いそいで います。 | I'm in a hurry. | Isoide imasu.
+vocab: とまる | to stop | tomaru
+example: ここで とまって ください。 | Please stop here. | Koko de tomatte kudasai.
+vocab: おつり | change | otsuri
+example: おつりを ください。 | The change, please. | Otsuri o kudasai.
+
+[grammar]
+grammar: Place + の まえで + とまって ください | Use this to ask the taxi to stop somewhere
+example: ビルの まえで とまって ください。 | Please stop in front of the building. | Biru no mae de tomatte kudasai.
+
+[quiz]
+quiz: What does おつり mean? | change | receipt | ticket | A | おつり is change.
+quiz: How do you say "Please stop here"? | ここで とまって ください | ここで はしって ください | ここに あります | A | とまる is stop.
+quiz: What does まえ mean? | front | back | side | A | まえ is in front of.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

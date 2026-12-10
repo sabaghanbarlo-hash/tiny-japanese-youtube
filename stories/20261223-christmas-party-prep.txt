@@ -1,0 +1,40 @@
+title: Japanese Conversation Practice: Planning a Christmas Party (JLPT N5) | Day 12
+scene: kitchen
+
+[story]
+@scene kitchen
+> Mika enters left
+& Alex enters right
+Mika: あさって クリスマスパーティーを しよう！ | Let's have a Christmas party the day after tomorrow! | Asatte kurisumasu paatii o shiyou!
+Alex: いいね！ なんにん ぐらい くる？ | Nice! About how many people will come? | Ii ne! Nannin gurai kuru?
+Mika: ごにんぐらい。 さかもとさんも よぶよ。 | About five. I'll invite Mr. Sakamoto too. | Gonin gurai. Sakamoto-san mo yobu yo.
+Alex: りょうりは なにを つくる？ | What shall we cook? | Ryouri wa nani o tsukuru?
+Mika: サラダと スープ。 まず、やさいを きるね。 | Salad and soup. First I'll cut the vegetables. | Sarada to suupu. Mazu, yasai o kiru ne.
+> Mika chops tomatoes for 6
+Alex: ぼくは スープを つくる。 | I'll make the soup. | Boku wa suupu o tsukuru.
+> Alex stirs the soup for 6
+Mika: いい におい！ | What a good smell! | Ii nioi!
+Alex: ケーキは かって くるよ。 | I'll buy the cake. | Keeki wa katte kuru yo.
+Mika: ありがとう。 たのしい パーティーに なりそう！ | Thanks. It's going to be a fun party! | Arigatou. Tanoshii paatii ni narisou!
+
+[vocab]
+vocab: パーティー | party | paatii
+example: パーティーを します。 | We have a party. | Paatii o shimasu.
+vocab: あさって | the day after tomorrow | asatte
+example: あさって あいます。 | We'll meet the day after tomorrow. | Asatte aimasu.
+vocab: よぶ | to invite / call | yobu
+example: ともだちを よびます。 | I invite friends. | Tomodachi o yobimasu.
+vocab: つくる | to make | tsukuru
+example: りょうりを つくります。 | I cook a meal. | Ryouri o tsukurimasu.
+
+[grammar]
+grammar: Number + にん | Use this to count people
+example: ごにん | five people | gonin
+
+[quiz]
+quiz: What does あさって mean? | the day after tomorrow | yesterday | next week | A | あさって is the day after tomorrow.
+quiz: How do you say "five people"? | ごにん | ごこ | ごかい | A | にん counts people.
+quiz: What does つくる mean? | to make | to buy | to break | A | つくる is make.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

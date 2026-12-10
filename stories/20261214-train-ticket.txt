@@ -1,0 +1,45 @@
+title: Japanese Conversation Practice: Buying a Train Ticket (JLPT N5) | Day 4
+scene: station
+
+[story]
+@scene station
+> Mika enters left
+& Alex enters right
+> Alex looks confused
+Alex: きっぷの かいかたが わからない。 | I don't know how to buy a ticket. | Kippu no kaikata ga wakaranai.
+> Hana enters right
+Mika: すみません、きょうとまで いくらですか。 | Excuse me, how much to Kyoto? | Sumimasen, Kyouto made ikura desu ka.
+Hana: きょうとまでは にまんえんです。 しんかんせんの きっぷです。 | To Kyoto it's 20,000 yen by Shinkansen. | Kyouto made wa niman en desu. Shinkansen no kippu desu.
+Alex: たかい！ ふつうの でんしゃは ありますか。 | Expensive! Is there a regular train? | Takai! Futsuu no densha wa arimasu ka.
+Hana: はい。 でも じかんが かかりますよ。 | Yes. But it takes time. | Hai. Demo jikan ga kakarimasu yo.
+Mika: どのくらい かかりますか。 | About how long does it take? | Dono kurai kakarimasu ka.
+Hana: ごじかんぐらいです。 | About five hours. | Gojikan gurai desu.
+Alex: しんかんせんに しよう。 | Let's take the Shinkansen. | Shinkansen ni shiyou.
+Alex: かたみちを ふたつ ください。 | Two one-way tickets, please. | Katamichi o futatsu kudasai.
+> Hana shows
+> Mika holds a ticket
+> Alex holds a ticket
+Hana: ホームは さんばんせんです。 | The platform is number three. | Hoomu wa sanbansen desu.
+Mika: ありがとうございます！ | Thank you! | Arigatou gozaimasu!
+
+[vocab]
+vocab: きっぷ | ticket | kippu
+example: きっぷを かいます。 | I buy a ticket. | Kippu o kaimasu.
+vocab: かたみち | one way | katamichi
+example: かたみちの きっぷ | one-way ticket | katamichi no kippu
+vocab: おうふく | round trip | oufuku
+example: おうふくの きっぷ | round-trip ticket | oufuku no kippu
+vocab: ホーム | platform | hoomu
+example: ホームは どこですか。 | Where is the platform? | Hoomu wa doko desu ka.
+
+[grammar]
+grammar: Place + まで + いくらですか | Use this to ask the fare to a place
+example: きょうとまで いくらですか。 | How much to Kyoto? | Kyouto made ikura desu ka.
+
+[quiz]
+quiz: What does かたみち mean? | one way | round trip | express | A | かたみち is one way.
+quiz: How do you ask the fare to Kyoto? | きょうとまで いくらですか | きょうとは だれですか | きょうとを たべます | A | Place まで いくらですか.
+quiz: What does ホーム mean? | platform | ticket | station | A | ホーム is the platform.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!
