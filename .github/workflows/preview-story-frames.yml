@@ -1,0 +1,21 @@
+name: Preview story frames
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Story script path"
+        default: "story/examples/demo-snowy-inn.txt"
+      every:
+        description: "Seconds between sample frames"
+        default: "2.5"
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -r requirements.txt
+      - run: python story/preview_frames.py "${{ inputs.script }}" frames --every "${{ inputs.every }}"
+      - uses: actions/upload-artifact@v4
+        with: { name: story-frames, path: frames }

@@ -1,0 +1,54 @@
+title: Check-in at the Snowy Inn
+episode: 1
+scene: inn exterior
+
+[story]
+@weather snow
+@time day
+> Mika looks excited
+Mika: わあ、ゆきの りょかんだ！ | Wow, an inn in the snow! | Waa, yuki no ryokan da!
+> Alex looks happy
+> a car arrives
+Alex: ほんとうだ。 あ、くるまが きた。 | Really. Oh, a car is coming. | Hontou da. A, kuruma ga kita.
+> both exit left
+@scene inn
+Yui: ……おきゃくさん、まだかな。 | ...I wonder when the guests will come. | ...Okyakusan, mada kana.
+> Yui looks thinking
+> Yui walks to desk
+> the door opens
+> both enter left to entrance
+> the door closes
+> Mika holds a phone
+> Mika looks happy
+Mika: こんにちは。 よやくした ミカです。 | Hello. I'm Mika, I have a reservation. | Konnichiwa. Yoyaku shita Mika desu.
+> Yui bows
+Yui: ようこそ おこしくださいました。 | Welcome. | Youkoso okoshi kudasaimashita.
+> Okami enters right to stove
+> Okami looks happy
+Okami: ゆきの なか、たいへん でしたね。 | It must have been hard in the snow. | Yuki no naka, taihen deshita ne.
+> Alex looks shy
+@scene inn room
+Yui: こちらが おへやです。 | This is your room. | Kochira ga oheya desu.
+> Mika looks surprised
+Mika: すてき！ たたみの へやだ！ | Lovely! A tatami room! | Suteki! Tatami no heya da!
+> Yui holds a mug
+> Yui gives it to Alex
+Yui: おちゃを どうぞ。 | Please have some tea. | Ocha o douzo.
+> Alex drinks
+> Alex looks happy
+Alex: ありがとう。 あったかい！ | Thank you. So warm! | Arigatou. Attakai!
+
+[vocab]
+vocab: よやく | reservation | yoyaku
+example: よやくした ミカです。 | I'm Mika, I made a reservation.
+vocab: へや | room | heya
+example: へやは にかいです。 | The room is on the second floor.
+
+[grammar]
+grammar: Noun + を どうぞ | Use this to offer something politely
+example: おちゃを どうぞ。 | Please have some tea.
+example: ざぶとんを どうぞ。 | Please take a cushion.
+
+[quiz]
+quiz: What does よやく mean? | reservation | room | tea | A | よやく is a reservation.
+quiz: Which sentence offers tea? | おちゃを どうぞ。 | おちゃを ください。 | おちゃが ない。 | A | どうぞ offers something politely.

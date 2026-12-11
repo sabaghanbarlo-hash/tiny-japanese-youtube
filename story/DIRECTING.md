@@ -171,3 +171,16 @@ Whatever the characters are doing in the story, the video must **show it**, not 
 
 If a needed action does not exist yet, ask for it to be added instead of leaving it out. Check every new script with Actions > **Check stories (no video)** before it is scheduled.
 
+
+
+## Rich sets (story/sets.py) - rooms with depth, doors, cars, a bigger cast
+
+New places, drawn in code with a back layer and a FRONT layer (things characters stand behind):
+`inn` (ryokan lobby, front desk), `inn exterior` (snowy inn and road), `inn room` (tatami room, low table).
+Spots: inn = entrance, window, desk left, desk, desk right, stove, corridor. inn room = door, alcove, table, window.
+
+- Anyone standing between desk left and desk right is hidden below the desk top (behind the desk). Stand outside that range to be in front.
+- Set events (no character name needed): `> the door opens`, `> the door closes` (inn, inn room), `> a car arrives`, `> the car leaves` (inn exterior). `&` runs them with the next direction.
+- Extra cast, off stage until used: Okami (innkeeper), Yui (staff), Haruka (guest), Takeshi (porter).
+- Directions before the first spoken line of a new @scene run in the OLD scene: open the door and enter AFTER someone has spoken in the new scene.
+- Preview without audio/video: python story/preview_frames.py story/examples/demo-snowy-inn.txt out --every 2.5  (or run the "Preview story frames" workflow).

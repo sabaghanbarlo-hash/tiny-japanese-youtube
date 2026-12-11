@@ -149,3 +149,9 @@ quiz: Which one means "fun"? | たかい | たのしい | あまい | B | たの
 ```
 
 Now wait for my story idea. If it is missing a place, a lesson goal or a length, make a sensible choice instead of asking questions.
+
+NEW SETS & EVENTS (use them so scenes feel like an open-world game, not a flat line):
+- Open with an establishing shot: @scene inn exterior, then cut inside with @scene inn / inn room.
+- Use the door and the car: "> the door opens", "> the door closes", "> a car arrives", "> the car leaves". In a new scene let someone speak first, then do the door and entrances.
+- Stage staff behind the desk (spots desk left / desk / desk right) and guests in front of it (entrance, stove, window).
+- Use extra cast (Okami, Yui, Haruka, Takeshi) so rooms have 3-4 people, plus phones, mugs, bags and bows so everyone has something to do.
