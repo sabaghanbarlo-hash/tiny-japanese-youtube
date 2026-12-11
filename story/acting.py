@@ -243,6 +243,9 @@ def parse_dir(text):
     m = re.match(r"^(wait|pause)\s*([\d.]*)\s*s?$", t, re.I)
     if m:
         return [], "wait", m[2] or "1"
+    ev = SC.ST.parse_event(t)
+    if ev:
+        return [], "event", ev
     names = _names()
     m = re.match(r"^(%s|both|everyone|they)\s+([A-Za-z]+)\s*(.*)$" % "|".join(names), t, re.I)
     if not m:
@@ -330,6 +333,7 @@ class Stage:
         self.pose = mk()                             # (t0, t1, pose name): gestures held with a short ease in / out
         self.back = mk()                             # (t, True/False): seen from behind (back to the viewer)
         self.act, self.outfit, self.poof = mk(), mk(), mk()      # actions (t0, t1, kind, detail), outfits (t, garment, colour), outfit-change puffs (t)
+        self.sets = []                               # (t, kind, value): set events such as the door opening or a car arriving
         self.cam = []                                # camera keyframes (t, seconds to get there, zoom, target)
         self.weather, self.tod = None, None          # None | rain | storm | snow  /  None | morning | day | sunset | night
         self.explicit = dict(weather=False, tod=False, umb=False)
@@ -584,6 +588,9 @@ class Stage:
         whos, verb, arg = parse_dir(text)
         if verb == "wait":
             return float(arg)
+        if verb == "event":
+            self.sets.append((t, arg[0], arg[1]))
+            return arg[2]
         dur = 0.0
         for k, nm in enumerate(whos):
             spread = (k - (len(whos) - 1) / 2) * 230 if len(whos) > 1 else 0    # 'both' do not stand on the same pixel
@@ -1334,6 +1341,7 @@ def draw_characters(R, fr, seg, i, tt, who, mouth):
     B, stage = R.B, R.B["stage"]
     scene = seg.get("scene")
     draw_dynamic(fr, scene, tt, seg)
+    SC.ST.dynamic(R, fr, scene, tt, seg)
     d = ImageDraw.Draw(fr)
     order = sorted(L.CHARS, key=lambda n: 1 if who == n else 0)
     states = {}

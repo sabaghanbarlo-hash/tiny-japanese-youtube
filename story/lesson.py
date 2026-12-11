@@ -40,6 +40,15 @@ CHARS = {
                 accent=(196, 120, 70), long_hair=False, x=W // 2 - SPRITE_W // 2, extra=True),
     "Hana": dict(voice="ja-JP-NanamiNeural", pitch="+10Hz", hair=(118, 72, 52), skin=(250, 218, 196), top=(150, 190, 214),
                  accent=(96, 150, 190), long_hair=False, x=W // 2 - SPRITE_W // 2, extra=True),
+    # Inn cast (story/sets.py inn sets): innkeeper, young staff, a guest and a porter
+    "Okami": dict(voice="ja-JP-NanamiNeural", pitch="-22Hz", hair=(196, 196, 206), skin=(240, 208, 186), top=(176, 96, 72),
+                  accent=(176, 96, 72), long_hair=False, x=W // 2 - SPRITE_W // 2, extra=True),
+    "Yui": dict(voice="ja-JP-NanamiNeural", pitch="+6Hz", hair=(36, 30, 40), skin=(255, 226, 208), top=(40, 56, 110),
+                accent=(60, 84, 150), long_hair=True, x=W // 2 - SPRITE_W // 2, extra=True),
+    "Haruka": dict(voice="ja-JP-NanamiNeural", pitch="+14Hz", hair=(160, 110, 74), skin=(255, 224, 205), top=(236, 196, 184),
+                   accent=(214, 120, 130), long_hair=True, x=W // 2 - SPRITE_W // 2, extra=True),
+    "Takeshi": dict(voice="ja-JP-KeitaNeural", pitch="+0Hz", hair=(34, 30, 34), skin=(244, 212, 186), top=(40, 56, 110),
+                    accent=(60, 84, 150), long_hair=False, x=W // 2 - SPRITE_W // 2, extra=True),
 }
 NARRATOR_VOICE = "en-US-AriaNeural"
 
@@ -202,6 +211,9 @@ def shelves(d, rng, x0, x1, ys, base=(150, 104, 72), books=True):
 
 def make_scene(scene, variant=0):
     """Return (background RGB, foreground table strip RGBA) for a scene, 1920x1080."""
+    if scene in A.SC.RICH:                      # detailed layered sets (story/sets.py): back layer + full-frame front layer
+        _bg, _fg = A.SC.ST.build(scene)
+        return A.SC.variant_grade(_bg, variant), _fg
     sc = SCENES[scene]; rng = random.Random(7 + 31 * variant)
     bg = vgrad(W, H, sc["top"], sc["bot"]); d = ImageDraw.Draw(bg)
     if scene == "classroom":
@@ -853,7 +865,7 @@ class Renderer:
         if seg["kind"] in ("story", "act") and seg["prev_scene"] != name and tt - seg["start"] < 0.5:
             fr = Image.blend(self.scene(seg["prev_scene"])[0], fr, min(1, (tt - seg["start"]) / 0.5))
         A.draw_characters(self, fr, seg, i, tt, who, mouth)
-        fr.paste(fg, (0, FLOOR_Y - 40), fg)
+        fr.paste(fg, (0, 0) if fg.height >= H else (0, FLOOR_Y - 40), fg)
         fr = A.apply_camera(self, fr, seg, tt)          # zoom / pan / close-ups; the subtitle card below stays un-zoomed
         if seg["kind"] == "story":
             ln = seg["line"]

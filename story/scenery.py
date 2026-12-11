@@ -8,6 +8,7 @@ does not look identical.
 import math, random
 import numpy as np
 from PIL import Image, ImageDraw
+import sets as ST
 
 L = None
 
@@ -15,6 +16,9 @@ L = None
 def bind(mod):
     global L
     L = mod
+    ST.bind(mod)
+    import atmos
+    atmos.OUTDOOR.update(ST.OUTDOOR_NEW)
 
 
 # ------------------------------------------------------------------ palettes, names, spots
@@ -568,3 +572,8 @@ def dynamic(fr, scene, tt, seg):
         kind, k = atmos.weather_state(seg, tt)
         if not kind or k < 0.3:
             _birds(fr, tt)
+
+
+# ---- rich layered sets (story/sets.py): detailed rooms with a front layer, animated doors / cars
+SCENES.update(ST.SCENES); KEYWORDS.update(ST.KEYWORDS); ALIASES.update(ST.ALIASES); LANDMARKS.update(ST.LANDMARKS)
+RICH = set(ST.BUILD)
