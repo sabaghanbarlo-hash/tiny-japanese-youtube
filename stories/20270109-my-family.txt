@@ -1,0 +1,37 @@
+title: Japanese Conversation Practice: Talking About Your Family (JLPT N5) | Day 30
+scene: home
+
+[story]
+@scene home
+> Mika enters left
+& Alex enters right
+> Sakamoto enters left
+Sakamoto: アレックスさんの ごかぞくは なんにんですか。 | Alex, how many people are in your family? | Arekkusu-san no gokazoku wa nannin desu ka.
+Alex: よにんです。 ちちと ははと いもうとが います。 | Four. My father, mother and younger sister. | Yonin desu. Chichi to haha to imouto ga imasu.
+Sakamoto: いもうとさんは なんさいですか。 | How old is your sister? | Imoutosan wa nansai desu ka.
+Alex: じゅうごさいです。 | She's fifteen. | Juugosai desu.
+Mika: わたしの かぞくは ごにんです。 あにも います。 | My family has five people. I have an older brother too. | Watashi no kazoku wa gonin desu. Ani mo imasu.
+Sakamoto: にぎやかですね。 | How lively. | Nigiyaka desu ne.
+> Sakamoto laughs
+Alex: さかもとさんの ごかぞくは？ | And your family, Mr. Sakamoto? | Sakamoto-san no gokazoku wa?
+Sakamoto: わたしは ねこと ふたりぐらしです。 | I live with my cat, just the two of us. | Watashi wa neko to futarigurashi desu.
+
+[vocab]
+vocab: かぞく | family | kazoku
+example: かぞくは よにんです。 | My family is four people. | Kazoku wa yonin desu.
+vocab: ちち / はは | father / mother | chichi / haha
+example: ちちと ははが います。 | I have a father and a mother. | Chichi to haha ga imasu.
+vocab: あに / いもうと | older brother / younger sister | ani / imouto
+example: いもうとが います。 | I have a younger sister. | Imouto ga imasu.
+
+[grammar]
+grammar: ～さい | Use this to say age
+example: じゅうごさいです。 | She is fifteen. | Juugosai desu.
+
+[quiz]
+quiz: What does ちち mean? | my father | my mother | my sister | A | ちち is my father.
+quiz: How do you say "fifteen years old"? | じゅうごさい | じゅうごにん | じゅうごこ | A | さい is age.
+quiz: What does かぞく mean? | family | friend | teacher | A | かぞく is family.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

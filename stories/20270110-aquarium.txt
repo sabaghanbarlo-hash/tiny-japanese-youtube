@@ -1,0 +1,37 @@
+title: Japanese Conversation Practice: A Day at the Aquarium (JLPT N5) | Day 31
+scene: aquarium
+
+[story]
+@scene aquarium
+> Mika enters left
+& Alex enters right
+> Mika holds a ticket
+> Alex holds a ticket
+Mika: すいぞくかんの チケットを かったよ。 | I bought the aquarium tickets. | Suizokukan no chiketto o katta yo.
+Alex: ありがとう。 みて、おおきい さかな！ | Thanks. Look, a huge fish! | Arigatou. Mite, ookii sakana!
+Mika: ほんとうだ。 あっちに ペンギンも いるよ。 | You're right. There are penguins over there too. | Hontou da. Acchi ni pengin mo iru yo.
+> Alex looks excited
+Alex: かわいい！ ペンギンは なにを たべますか。 | Cute! What do penguins eat? | Kawaii! Pengin wa nani o tabemasu ka.
+Mika: さかなを たべます。 | They eat fish. | Sakana o tabemasu.
+Alex: ぼくも おなかが すいた。 おひるごはんに しよう。 | I'm hungry too. Let's have lunch. | Boku mo onaka ga suita. Ohirugohan ni shiyou.
+Mika: そのまえに、しゃしんを とろう！ | Before that, let's take a photo! | Sono mae ni, shashin o torou!
+
+[vocab]
+vocab: すいぞくかん | aquarium | suizokukan
+example: すいぞくかんに いきます。 | I go to the aquarium. | Suizokukan ni ikimasu.
+vocab: さかな | fish | sakana
+example: さかなを みます。 | I look at fish. | Sakana o mimasu.
+vocab: ペンギン | penguin | pengin
+example: ペンギンが います。 | There are penguins. | Pengin ga imasu.
+
+[grammar]
+grammar: Noun + も いる/ある | Use this to say "there is ... too"
+example: ペンギンも いるよ。 | There are penguins too. | Pengin mo iru yo.
+
+[quiz]
+quiz: What does すいぞくかん mean? | aquarium | zoo | museum | A | すいぞくかん is aquarium.
+quiz: What does さかな mean? | fish | bird | dog | A | さかな is fish.
+quiz: What does しゃしんを とる mean? | take a photo | take a bath | take a train | A | しゃしん is photo.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

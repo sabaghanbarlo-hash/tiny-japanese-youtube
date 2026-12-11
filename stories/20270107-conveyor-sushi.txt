@@ -1,0 +1,39 @@
+title: Japanese Conversation Practice: Conveyor Belt Sushi (JLPT N5) | Day 28
+scene: sushi
+
+[story]
+@scene sushi
+> Mika enters left
+& Alex enters right
+> Hana enters right
+Hana: いらっしゃいませ。 おふたりさまですか。 | Welcome. Two people? | Irasshaimase. Ofutarisama desu ka.
+Mika: はい、ふたりです。 | Yes, two. | Hai, futari desu.
+Alex: すごい！ おすしが まわって いる！ | Wow! The sushi is going around! | Sugoi! Osushi ga mawatte iru!
+Mika: すきな おさらを とって たべるんだよ。 | You take the plates you like and eat. | Suki na osara o totte taberu n da yo.
+Alex: サーモンを とって みよう。 | Let me try taking salmon. | Saamon o totte miyou.
+> Alex eats sushi for 8
+> Mika eats sushi for 8
+Alex: おいしい！ とろっと して いる！ | Delicious! It's so melt-in-your-mouth! | Oishii! Torotto shite iru!
+Mika: おちゃも のんでね。 | Drink some tea too. | Ocha mo nonde ne.
+Hana: ごちゅうもんは タッチパネルで どうぞ。 | Please order on the touch panel. | Gochuumon wa tacchi paneru de douzo.
+Alex: じゃあ、えびを ふたつ おねがいします。 | Then two shrimp, please. | Jaa, ebi o futatsu onegaishimasu.
+
+[vocab]
+vocab: おすし | sushi | osushi
+example: おすしを たべます。 | I eat sushi. | Osushi o tabemasu.
+vocab: サーモン | salmon | saamon
+example: サーモンが すきです。 | I like salmon. | Saamon ga suki desu.
+vocab: おさら | plate | osara
+example: おさらを とります。 | I take a plate. | Osara o torimasu.
+
+[grammar]
+grammar: Verb-て + みよう | Use this to say "let's try ..."
+example: とって みよう。 | Let's try taking it. | Totte miyou.
+
+[quiz]
+quiz: What does おさら mean? | plate | cup | chopsticks | A | おさら is plate.
+quiz: What does サーモン mean? | salmon | tuna | egg | A | サーモン is salmon.
+quiz: How do you say "let's try eating"? | たべて みよう | たべて ください | たべて います | A | て form + みよう.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

@@ -1,0 +1,41 @@
+title: Japanese Conversation Practice: Buying New Year Groceries (JLPT N5) | Day 20
+scene: stall
+
+[story]
+@scene stall
+> Mika enters left
+& Alex enters right
+> Ono enters right
+Ono: いらっしゃい！ おしょうがつの ざいりょうは いかがですか。 | Welcome! How about ingredients for New Year? | Irasshai! Oshougatsu no zairyou wa ikaga desu ka.
+Mika: かまぼこと くろまめを ください。 | Kamaboko and black beans, please. | Kamaboko to kuromame o kudasai.
+Ono: はい、どうぞ。 みかんも やすいですよ。 | Here you go. The mandarin oranges are cheap too. | Hai, douzo. Mikan mo yasui desu yo.
+> Ono shows
+Alex: じゃあ、みかんを いつつ ください。 | Then five mandarin oranges, please. | Jaa, mikan o itsutsu kudasai.
+Ono: ぜんぶで ごひゃくえんです。 | The total is 500 yen. | Zenbu de gohyaku en desu.
+> Alex holds an orange
+Alex: ありがとう。 ここで ひとつ たべても いいですか。 | Thanks. May I eat one here? | Arigatou. Koko de hitotsu tabete mo ii desu ka.
+Ono: どうぞ、どうぞ。 | Please do. | Douzo, douzo.
+> Alex eats an orange
+> wait 4
+Alex: あまい！ | Sweet! | Amai!
+Mika: よい おとしを おむかえください。 | Have a good new year. | Yoi otoshi o omukae kudasai.
+
+[vocab]
+vocab: おしょうがつ | New Year | oshougatsu
+example: おしょうがつに かえります。 | I go home for New Year. | Oshougatsu ni kaerimasu.
+vocab: みかん | mandarin orange | mikan
+example: みかんを たべます。 | I eat a mandarin. | Mikan o tabemasu.
+vocab: ざいりょう | ingredients | zairyou
+example: ざいりょうを かいます。 | I buy ingredients. | Zairyou o kaimasu.
+
+[grammar]
+grammar: Number + つ | Use this to count things up to ten
+example: みっつ、よっつ、いつつ | three, four, five | mittsu, yottsu, itsutsu
+
+[quiz]
+quiz: What does みかん mean? | mandarin orange | apple | strawberry | A | みかん is a mandarin.
+quiz: How do you say "five (things)"? | いつつ | ごつ | いつく | A | いつつ is five things.
+quiz: What does おしょうがつ mean? | New Year | Christmas | birthday | A | しょうがつ is New Year.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

@@ -1,0 +1,39 @@
+title: Japanese Conversation Practice: Making Mochi (JLPT N5) | Day 19
+scene: kitchen
+
+[story]
+@scene kitchen
+> Mika enters left
+& Alex enters right
+> Ono enters right
+Ono: きょうは もちつきを しましょう。 | Today let's make mochi. | Kyou wa mochitsuki o shimashou.
+Alex: もちは どうやって つくりますか。 | How do you make mochi? | Mochi wa douyatte tsukurimasu ka.
+Ono: まず、もちごめを むします。 | First, steam the sticky rice. | Mazu, mochigome o mushimasu.
+> Ono stirs the porridge for 6
+Mika: ほかほかで おいしそう！ | Steaming hot and delicious-looking! | Hokahoka de oishisou!
+Ono: つぎに、これを うすに いれて、つきます。 | Next, put it in the mortar and pound it. | Tsugi ni, kore o usu ni irete, tsukimasu.
+Alex: ぼくも やって みたい！ | I want to try too! | Boku mo yatte mitai!
+Ono: どうぞ。 ゆっくり、リズムよく ね。 | Go ahead. Slowly, with a rhythm. | Douzo. Yukkuri, rizumu yoku ne.
+> Alex looks excited
+Alex: よいしょ、よいしょ！ | Heave-ho, heave-ho! | Yoisho, yoisho!
+Mika: じょうず、じょうず！ | Great, great! | Jouzu, jouzu!
+
+[vocab]
+vocab: もち | mochi (rice cake) | mochi
+example: もちを たべます。 | I eat mochi. | Mochi o tabemasu.
+vocab: むす | to steam | musu
+example: ごはんを むします。 | I steam rice. | Gohan o mushimasu.
+vocab: つく | to pound | tsuku
+example: もちを つきます。 | I pound mochi. | Mochi o tsukimasu.
+
+[grammar]
+grammar: Verb-て + みたい | Use this to say "I want to try ..."
+example: やって みたいです。 | I want to try it. | Yatte mitai desu.
+
+[quiz]
+quiz: What does むす mean? | to steam | to pound | to cut | A | むす is to steam.
+quiz: How do you say "I want to try"? | やって みたい | やって ない | やって いく | A | て form + みたい.
+quiz: What does もち mean? | rice cake | soup | tea | A | もち is rice cake.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

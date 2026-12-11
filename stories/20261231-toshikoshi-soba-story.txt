@@ -1,0 +1,41 @@
+title: Japanese Conversation Practice: New Year's Eve Soba (JLPT N5) | Day 21
+scene: restaurant
+
+[story]
+@scene restaurant
+> Mika enters left
+& Alex enters right
+> Ono enters right
+Ono: いらっしゃいませ。 としこしそばですか。 | Welcome. Toshikoshi soba? | Irasshaimase. Toshikoshi soba desu ka.
+Alex: はい、ふたつ おねがいします。 | Yes, two, please. | Hai, futatsu onegaishimasu.
+Mika: としこしそばは どうして たべますか。 | Why do we eat toshikoshi soba? | Toshikoshi soba wa doushite tabemasu ka.
+Ono: そばのように ながく いきられますように、という いみです。 | It means we hope to live long like soba. | Soba no you ni nagaku ikiraremasu you ni, to iu imi desu.
+Alex: なるほど！ | I see! | Naruhodo!
+> Ono shows
+Ono: おまたせしました。 | Sorry to keep you waiting. | Omatase shimashita.
+> Mika eats ramen for 8
+> Alex eats ramen for 8
+Mika: いただきます！ | Let's eat! | Itadakimasu!
+Alex: あたたかくて おいしい！ | Warm and delicious! | Atatakakute oishii!
+Ono: よい おとしを！ | Have a good new year! | Yoi otoshi o!
+Mika: ことしも ありがとうございました。 | Thank you for this year too. | Kotoshi mo arigatou gozaimashita.
+
+[vocab]
+vocab: そば | soba noodles | soba
+example: そばを たべます。 | I eat soba. | Soba o tabemasu.
+vocab: ながい | long | nagai
+example: ながい そば | long noodles | nagai soba
+vocab: よい おとしを | have a good new year | yoi otoshi o
+example: よい おとしを！ | Have a good new year! | Yoi otoshi o!
+
+[grammar]
+grammar: Verb + ように | Use this to express a wish "so that ..."
+example: ながく いきられますように。 | May you live long. | Nagaku ikiraremasu you ni.
+
+[quiz]
+quiz: What does よい おとしを mean? | Have a good new year | Happy birthday | Good night | A | You say it before New Year.
+quiz: What does ながい mean? | long | short | small | A | ながい is long.
+quiz: What do people eat on New Year's Eve? | soba | cake | rice ball | A | としこしそば.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

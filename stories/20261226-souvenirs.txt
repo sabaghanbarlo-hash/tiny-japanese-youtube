@@ -1,0 +1,39 @@
+title: Japanese Conversation Practice: Buying Souvenirs (JLPT N5) | Day 16
+scene: store
+
+[story]
+@scene store
+> Mika enters left
+& Alex enters right
+> Hana enters right
+Alex: すみません、おみやげに いい ものは ありますか。 | Excuse me, do you have anything good for souvenirs? | Sumimasen, omiyage ni ii mono wa arimasu ka.
+Hana: この おかしが ゆうめいですよ。 | These sweets are famous. | Kono okashi ga yuumei desu yo.
+> Hana shows
+Mika: おいしそう！ いくつ はいって いますか。 | Looks delicious! How many are in it? | Oishisou! Ikutsu haitte imasu ka.
+Hana: じゅっこ はいって います。 | There are ten. | Jukko haitte imasu.
+Alex: じゃあ、みっつ ください。 | Then three, please. | Jaa, mittsu kudasai.
+Hana: プレゼントようですか。 | Is it for a gift? | Purezento you desu ka.
+Alex: はい、おねがいします。 | Yes, please. | Hai, onegaishimasu.
+> Alex holds a bag
+Hana: ふくろに いれますね。 ぜんぶで さんぜんえんです。 | I'll put them in a bag. The total is 3,000 yen. | Fukuro ni iremasu ne. Zenbu de sanzen en desu.
+Mika: ともだちが よろこぶね。 | Our friends will be happy. | Tomodachi ga yorokobu ne.
+
+[vocab]
+vocab: おみやげ | souvenir | omiyage
+example: おみやげを かいます。 | I buy a souvenir. | Omiyage o kaimasu.
+vocab: おかし | sweets | okashi
+example: おかしを たべます。 | I eat sweets. | Okashi o tabemasu.
+vocab: ゆうめい | famous | yuumei
+example: ゆうめいな みせ | a famous shop | yuumei na mise
+
+[grammar]
+grammar: Noun + よう | Use this to say "for (a purpose)"
+example: プレゼントようです。 | It's for a gift. | Purezento you desu.
+
+[quiz]
+quiz: What does おみやげ mean? | souvenir | sweets | bag | A | おみやげ is a souvenir.
+quiz: What does ゆうめい mean? | famous | cheap | new | A | ゆうめい is famous.
+quiz: How do you say "three, please"? | みっつ ください | みっつ ありません | みっつ いきます | A | Number ください.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

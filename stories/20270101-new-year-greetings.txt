@@ -1,0 +1,40 @@
+title: Japanese Conversation Practice: Happy New Year Greetings (JLPT N5) | Day 22
+scene: town
+
+[story]
+@scene town
+> Mika enters left
+& Alex enters right
+> Sakamoto enters left
+> Sakamoto bows
+Sakamoto: あけまして おめでとうございます。 | Happy New Year. | Akemashite omedetou gozaimasu.
+> Mika bows
+Mika: あけまして おめでとうございます。 ことしも よろしく おねがいします。 | Happy New Year. Please treat me well this year too. | Akemashite omedetou gozaimasu. Kotoshi mo yoroshiku onegaishimasu.
+Alex: ぼくも ことしも よろしく おねがいします。 | Me too. Please treat me well this year as well. | Boku mo kotoshi mo yoroshiku onegaishimasu.
+Sakamoto: アレックスさんは にほんで はじめての おしょうがつですね。 | Alex, this is your first New Year in Japan. | Arekkusu-san wa Nihon de hajimete no oshougatsu desu ne.
+Alex: はい。 とても たのしみです。 | Yes. I'm really looking forward to it. | Hai. Totemo tanoshimi desu.
+Sakamoto: これ、おとしだまです。 | This is otoshidama (New Year money). | Kore, otoshidama desu.
+> Sakamoto shows
+Alex: えっ、ぼくに ですか？ | What, for me? | E, boku ni desu ka?
+Sakamoto: はい。 ことしも いい としに なりますように。 | Yes. May this be a good year. | Hai. Kotoshi mo ii toshi ni narimasu you ni.
+> Alex bows
+
+[vocab]
+vocab: あけまして おめでとうございます | Happy New Year | akemashite omedetou gozaimasu
+example: あけまして おめでとうございます。 | Happy New Year. | Akemashite omedetou gozaimasu.
+vocab: ことし | this year | kotoshi
+example: ことしも よろしく。 | Please treat me well this year too. | Kotoshi mo yoroshiku.
+vocab: はじめて | for the first time | hajimete
+example: はじめての おしょうがつ | first New Year | hajimete no oshougatsu
+
+[grammar]
+grammar: ことしも + よろしく おねがいします | Use this as a New Year greeting for the year ahead
+example: ことしも よろしく おねがいします。 | Please treat me well this year too. | Kotoshi mo yoroshiku onegaishimasu.
+
+[quiz]
+quiz: What do you say on January 1? | あけまして おめでとうございます | おやすみなさい | いただきます | A | The New Year greeting.
+quiz: What does ことし mean? | this year | last year | next year | A | ことし is this year.
+quiz: What does はじめて mean? | for the first time | again | never | A | はじめて is first time.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

@@ -1,0 +1,36 @@
+title: Japanese Conversation Practice: Moving Into a New Room (JLPT N5) | Day 29
+scene: apartment
+
+[story]
+@scene apartment
+> Mika enters left
+> Mika holds a box
+& Alex enters right
+Alex: ひっこしが やっと おわったね。 | The move is finally over. | Hikkoshi ga yatto owatta ne.
+Mika: この はこは どこに おきますか。 | Where should I put this box? | Kono hako wa doko ni okimasu ka.
+Alex: つくえの うえに おいて ください。 | Please put it on the desk. | Tsukue no ue ni oite kudasai.
+> Mika shows
+Mika: ベッドは あの かべの ちかくに しよう。 | Let's put the bed near that wall. | Beddo wa ano kabe no chikaku ni shiyou.
+Alex: いいね。 テーブルは まどの よこに おこう。 | Good. Let's put the table beside the window. | Ii ne. Teeburu wa mado no yoko ni okou.
+Mika: ひろくて あかるい へやだね。 | It's a spacious, bright room. | Hirokute akarui heya da ne.
+Alex: うん。 ここで いい いちねんに なりそう。 | Yeah. It feels like it'll be a good year here. | Un. Koko de ii ichinen ni narisou.
+
+[vocab]
+vocab: ひっこし | moving house | hikkoshi
+example: ひっこしを します。 | I move house. | Hikkoshi o shimasu.
+vocab: へや | room | heya
+example: ひろい へや | a spacious room | hiroi heya
+vocab: よこ | beside | yoko
+example: まどの よこ | beside the window | mado no yoko
+
+[grammar]
+grammar: Place + に + おいて ください | Use this to say "please put it at ..."
+example: つくえの うえに おいて ください。 | Please put it on the desk. | Tsukue no ue ni oite kudasai.
+
+[quiz]
+quiz: What does ひっこし mean? | moving house | cleaning | shopping | A | ひっこし is a move.
+quiz: What does よこ mean? | beside | under | far | A | よこ is beside.
+quiz: What does おいて ください mean? | please put | please open | please eat | A | おく is put.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

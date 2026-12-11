@@ -1,0 +1,38 @@
+title: Japanese Conversation Practice: Year-End Cleaning (JLPT N5) | Day 18
+scene: apartment
+
+[story]
+@scene apartment
+> Mika enters left
+> Mika holds a broom
+& Alex enters right
+Mika: きょうは おおそうじを しよう！ | Let's do the big cleaning today! | Kyou wa oosouji o shiyou!
+Alex: おおみそかまえに へやを きれいに するんだね。 | We make the room clean before New Year's Eve, right? | Oomisoka mae ni heya o kirei ni suru n da ne.
+Mika: そう。 わたしは ゆかを そうじする。 | Yes. I'll clean the floor. | Sou. Watashi wa yuka o souji suru.
+Alex: じゃあ、ぼくは まどを ふくよ。 | Then I'll wipe the windows. | Jaa, boku wa mado o fuku yo.
+> Alex looks thinking
+Alex: ぞうきんは どこに ある？ | Where is the cloth? | Zoukin wa doko ni aru?
+Mika: その はこの なかに あるよ。 | It's inside that box. | Sono hako no naka ni aru yo.
+> Alex holds a box
+Alex: あった！ いっしょに がんばろう。 | Found it! Let's do our best together. | Atta! Issho ni ganbarou.
+Mika: おわったら、おいしい ものを たべに いこうね。 | When we finish, let's go eat something delicious. | Owattara, oishii mono o tabe ni ikou ne.
+
+[vocab]
+vocab: そうじ | cleaning | souji
+example: へやを そうじします。 | I clean the room. | Heya o souji shimasu.
+vocab: ゆか | floor | yuka
+example: ゆかを ふきます。 | I wipe the floor. | Yuka o fukimasu.
+vocab: まど | window | mado
+example: まどを あけます。 | I open the window. | Mado o akemasu.
+
+[grammar]
+grammar: Verb-たら | Use this to say "when / after ..."
+example: おわったら、たべに いこう。 | After we finish, let's go eat. | Owattara, tabe ni ikou.
+
+[quiz]
+quiz: What does ゆか mean? | floor | window | wall | A | ゆか is floor.
+quiz: What does そうじ mean? | cleaning | cooking | sleeping | A | そうじ is cleaning.
+quiz: What does おわったら mean? | when it's finished | when it starts | when it breaks | A | たら means when/if.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

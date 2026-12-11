@@ -1,0 +1,38 @@
+title: Japanese Conversation Practice: Back to Work After the Holidays (JLPT N5) | Day 25
+scene: cafe
+
+[story]
+@scene cafe
+> Mika enters left
+& Alex enters right
+Mika: あけまして おめでとうございます。 きょうから しごとですね。 | Happy New Year. Work starts again today. | Akemashite omedetou gozaimasu. Kyou kara shigoto desu ne.
+Alex: おやすみは どうでしたか。 | How was your vacation? | Oyasumi wa dou deshita ka.
+Mika: とても よかったです。 かぞくと いっしょに すごしました。 | It was great. I spent it with my family. | Totemo yokatta desu. Kazoku to issho ni sugoshimashita.
+Alex: ぼくは はつもうでに いきました。 | I went to the first shrine visit. | Boku wa hatsumoude ni ikimashita.
+> Mika holds a mug
+> Alex holds a mug
+Mika: コーヒーを のみながら、きょうの よていを かくにんしましょう。 | Let's check today's schedule while drinking coffee. | Koohii o nominagara, kyou no yotei o kakunin shimashou.
+> Mika drinks
+> Alex drinks
+Alex: きょうは ごごに かいぎが あります。 | There's a meeting this afternoon. | Kyou wa gogo ni kaigi ga arimasu.
+Mika: じゃあ、ことしも がんばりましょう。 | Then let's do our best this year too. | Jaa, kotoshi mo ganbarimashou.
+
+[vocab]
+vocab: しごと | work | shigoto
+example: きょうから しごとです。 | Work starts today. | Kyou kara shigoto desu.
+vocab: おやすみ | holiday / rest | oyasumi
+example: おやすみは どうでしたか。 | How was your holiday? | Oyasumi wa dou deshita ka.
+vocab: かいぎ | meeting | kaigi
+example: かいぎが あります。 | There's a meeting. | Kaigi ga arimasu.
+
+[grammar]
+grammar: Verb stem + ながら | Use this to do two things at once
+example: のみながら はなします。 | I talk while drinking. | Nominagara hanashimasu.
+
+[quiz]
+quiz: What does かいぎ mean? | meeting | lunch | holiday | A | かいぎ is meeting.
+quiz: What does ながら mean? | while doing | after doing | before doing | A | ながら is while.
+quiz: What does おやすみ mean? | holiday | work | station | A | おやすみ is rest/holiday.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

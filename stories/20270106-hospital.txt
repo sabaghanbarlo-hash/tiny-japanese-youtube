@@ -1,0 +1,40 @@
+title: Japanese Conversation Practice: At the Hospital (JLPT N5) | Day 27
+scene: hospital
+
+[story]
+@scene hospital
+> Mika enters left
+& Alex enters right
+> Hana enters right
+> Alex looks sad
+Hana: おなまえを おねがいします。 | Your name, please. | Onamae o onegaishimasu.
+Alex: アレックスです。 | It's Alex. | Arekkusu desu.
+Hana: きょうは どうしましたか。 | What's the matter today? | Kyou wa dou shimashita ka.
+Alex: おなかが いたいです。 きのうの よるから です。 | My stomach hurts. Since last night. | Onaka ga itai desu. Kinou no yoru kara desu.
+> Hana looks thinking
+Hana: ねつは ありますか。 | Do you have a fever? | Netsu wa arimasu ka.
+Alex: いいえ、ありません。 | No, I don't. | Iie, arimasen.
+Hana: ほけんしょうを みせて ください。 | Please show your insurance card. | Hokenshou o misete kudasai.
+> Alex shows
+Hana: ありがとうございます。 では、こちらで おまちください。 | Thank you. Please wait over here. | Arigatou gozaimasu. Dewa, kochira de omachi kudasai.
+Mika: だいじょうぶ、すぐ よく なるよ。 | It's okay, you'll feel better soon. | Daijoubu, sugu yoku naru yo.
+
+[vocab]
+vocab: おなか | stomach | onaka
+example: おなかが いたいです。 | My stomach hurts. | Onaka ga itai desu.
+vocab: ほけんしょう | insurance card | hokenshou
+example: ほけんしょうを みせます。 | I show my insurance card. | Hokenshou o misemasu.
+vocab: おまちください | please wait | omachi kudasai
+example: こちらで おまちください。 | Please wait here. | Kochira de omachi kudasai.
+
+[grammar]
+grammar: Time + から + です | Use this to say since when
+example: きのうの よるからです。 | Since last night. | Kinou no yoru kara desu.
+
+[quiz]
+quiz: What does おなか mean? | stomach | head | hand | A | おなか is stomach.
+quiz: What does ほけんしょう mean? | insurance card | prescription | ticket | A | ほけんしょう.
+quiz: What does おまちください mean? | please wait | please come | please go | A | まつ is wait.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

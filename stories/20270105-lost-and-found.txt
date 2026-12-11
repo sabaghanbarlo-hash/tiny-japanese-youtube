@@ -1,0 +1,40 @@
+title: Japanese Conversation Practice: At the Lost and Found (JLPT N5) | Day 26
+scene: station
+
+[story]
+@scene station
+> Mika enters left
+& Alex enters right
+> Hana enters right
+> Alex looks worried
+Alex: すみません、わすれものを したんですが。 | Excuse me, I left something behind. | Sumimasen, wasuremono o shita n desu ga.
+Hana: なにを わすれましたか。 | What did you leave? | Nani o wasuremashita ka.
+Alex: くろい かばんです。 でんしゃの なかに おきました。 | A black bag. I left it on the train. | Kuroi kaban desu. Densha no naka ni okimashita.
+Hana: なにか めじるしは ありますか。 | Does it have any distinguishing marks? | Nanika mejirushi wa arimasu ka.
+Alex: あかい キーホルダーが ついて います。 | It has a red key chain attached. | Akai kiihorudaa ga tsuite imasu.
+> Hana thinks
+Hana: すこし おまちください。 | Please wait a moment. | Sukoshi omachi kudasai.
+> Hana shows
+Hana: これですか。 | Is this it? | Kore desu ka.
+> Alex cheers
+Alex: あっ、それです！ ありがとうございます！ | Yes, that's it! Thank you! | A, sore desu! Arigatou gozaimasu!
+
+[vocab]
+vocab: わすれもの | something left behind | wasuremono
+example: わすれものを しました。 | I left something behind. | Wasuremono o shimashita.
+vocab: かばん | bag | kaban
+example: くろい かばん | a black bag | kuroi kaban
+vocab: めじるし | distinguishing mark | mejirushi
+example: めじるしは ありますか。 | Is there a mark? | Mejirushi wa arimasu ka.
+
+[grammar]
+grammar: Verb + て います | Use this to describe a state
+example: キーホルダーが ついて います。 | A key chain is attached. | Kiihorudaa ga tsuite imasu.
+
+[quiz]
+quiz: What does わすれもの mean? | something left behind | souvenir | ticket | A | わすれもの is lost item.
+quiz: What does かばん mean? | bag | key | box | A | かばん is bag.
+quiz: How do you say "I left something"? | わすれものを しました | わすれものが ありません | わすれものを たべます | A | わすれものを する.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

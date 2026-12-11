@@ -1,0 +1,41 @@
+title: Japanese Conversation Practice: Visiting a Shrine (JLPT N5) | Day 23
+scene: shrine
+
+[story]
+@scene shrine
+> Mika enters left
+& Alex enters right
+Alex: ひとが おおいね！ | There are so many people! | Hito ga ooi ne!
+Mika: はつもうでだから。 まず、てを あらおう。 | It's the first shrine visit of the year. First let's wash our hands. | Hatsumoude da kara. Mazu, te o araou.
+> Alex looks curious
+Alex: どうやって おまいりしますか。 | How do we pray? | Douyatte omairi shimasu ka.
+Mika: おさいせんを いれて、にれい、にはく、いちれい。 | Put in a coin, bow twice, clap twice, bow once. | Osaisen o irete, nirei, nihaku, ichirei.
+> Mika bows
+> Alex bows
+Alex: ねがいごとは なに？ | What's your wish? | Negaigoto wa nani?
+Mika: ひみつ！ アレックスは？ | Secret! And you? | Himitsu! Arekkusu wa?
+Alex: にほんごが じょうずに なりますように。 | May my Japanese get better. | Nihongo ga jouzu ni narimasu you ni.
+> Mika laughs
+Mika: きっと なれるよ。 おみくじも ひこう。 | You surely will. Let's draw a fortune too. | Kitto nareru yo. Omikuji mo hikou.
+
+[vocab]
+vocab: おまいり | worship / visit | omairi
+example: おまいりを します。 | I pay a visit to pray. | Omairi o shimasu.
+vocab: おさいせん | offering money | osaisen
+example: おさいせんを いれます。 | I put in an offering. | Osaisen o iremasu.
+vocab: ねがいごと | wish | negaigoto
+example: ねがいごとを します。 | I make a wish. | Negaigoto o shimasu.
+vocab: おみくじ | fortune slip | omikuji
+example: おみくじを ひきます。 | I draw a fortune. | Omikuji o hikimasu.
+
+[grammar]
+grammar: Noun + に なります | Use this to say "become"
+example: じょうずに なります。 | I will get good. | Jouzu ni narimasu.
+
+[quiz]
+quiz: What does ねがいごと mean? | wish | fortune | coin | A | ねがい is wish.
+quiz: What does おみくじ mean? | fortune slip | shrine | gift | A | おみくじ is a fortune.
+quiz: What do you put in at the shrine? | おさいせん | きって | かぎ | A | おさいせん is the offering.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!
