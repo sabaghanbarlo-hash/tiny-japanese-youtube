@@ -1,0 +1,45 @@
+title: The Morning Train to School
+episode: 3
+scene: train car
+
+[story]
+@time day
+> Mika looks happy
+Mika: おはよう、アレックス！ | Good morning, Alex! | Ohayou, Arekkusu!
+> Alex looks happy
+Alex: おはよう。 いい てんきだね。 | Good morning. Nice weather. | Ohayou. Ii tenki da ne.
+> Mika holds a book
+Mika: きょうは テストが あるよ。 | We have a test today. | Kyou wa tesuto ga aru yo.
+> Alex looks surprised
+Alex: えっ！ ほんとう？ | What?! Really? | E! Hontou?
+> the train stops
+> the door opens
+Mika: ついた！ いそごう。 | We're here! Let's hurry. | Tsuita! Isogou.
+> both exit right
+@scene school room
+Takeshi: みなさん、おはよう。 | Good morning, everyone. | Minasan, ohayou.
+> Takeshi looks happy
+> the door opens
+> both enter left to entrance
+> the door closes
+> Alex bows
+Alex: せんせい、おはようございます。 | Good morning, teacher. | Sensei, ohayou gozaimasu.
+> Takeshi nods
+Takeshi: テストは あした です。 | The test is tomorrow. | Tesuto wa ashita desu.
+> Mika looks happy
+Mika: よかった！ | What a relief! | Yokatta!
+
+[vocab]
+vocab: でんしゃ | train | densha
+example: でんしゃで がっこうへ いきます。 | I go to school by train.
+vocab: テスト | test | tesuto
+example: あした テストが あります。 | There is a test tomorrow.
+
+[grammar]
+grammar: Noun + が あります | Use this to say something exists or is scheduled
+example: テストが あります。 | There is a test.
+example: じゅぎょうが あります。 | There is a class.
+
+[quiz]
+quiz: What does でんしゃ mean? | train | test | teacher | A | でんしゃ is a train.
+quiz: Which sentence means "There is a test"? | テストが あります。 | テストが すき。 | テストを たべる。 | A | が あります says something exists.
