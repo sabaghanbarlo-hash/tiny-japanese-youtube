@@ -75,16 +75,18 @@ cotton candy, ice cream, balloon, ticket, drink, bag, book, popcorn, plush (priz
 | inn (ryokan lobby, reception, front desk) | entrance, window, desk left, desk, desk right, stove, corridor. **Anyone standing between desk left and desk right is behind the desk** |
 | inn exterior (outside the inn, snowy road) | inn, entrance, road, sign, tree (snow; a car can arrive) |
 | inn room (guest room, tatami room) | door, alcove, table, window (anyone at the table is behind it) |
+| apartment (flat, living room, kitchen) | entrance, kitchen left, island, kitchen right, fridge, window, sofa. **Anyone between kitchen left and kitchen right is behind the kitchen island** (good for cooking: stirs, chops, fries; the door swings open) |
+| coffee shop (coffeehouse, cafe interior, barista) | entrance, window, counter left, counter, counter right, table, corner. **Anyone between counter left and counter right is behind the espresso counter** (the barista; the glass door slides, the machine steams) |
 | home, bookstore, restaurant, airport, street (night), park, beach, hospital, sakura | no named spots yet (use left / center / right / percent) |
 
 **Variety:** every place has three looks (normal, warm, cool). Which one is used depends on the story title and on how many times the place has been visited, so the same place does not look identical when the story comes back to it, and a different story gets different colours. Use two or three different places (and times of day) in one story so the video does not feel flat.
 
 # Rich places, set events and extra cast (use them whenever the story fits)
 Three places are drawn in full detail, with depth (people stand BEHIND the front desk or the low table) and moving parts. Prefer them over a flat place whenever the idea involves an inn, a hotel, a trip, snow, a check-in or a quiet evening away. They are in the places table above.
-- **Set events** are a line on their own, with no name: `> the door opens`, `> the door closes` (inn, inn room), `> a car arrives`, `> the car leaves` (inn exterior). A car drive takes about 4 seconds; start the next direction with `&` to overlap it.
+- **Set events** are a line on their own, with no name: `> the door opens`, `> the door closes` (inn, inn room, apartment, coffee shop), `> a car arrives`, `> the car leaves` (inn exterior). A car drive takes about 4 seconds; start the next direction with `&` to overlap it.
 - **Extra cast** (off stage until they speak or enter): Okami (the innkeeper, an older woman), Yui (young staff), Haruka (another guest), Takeshi (the porter). They may speak, walk, hold things and bow like Mika and Alex. Mika and Alex are the visitors; staff come from this list. Put 3-4 people on screen in a rich place.
 - **Staging recipe:** (1) open with the exterior as an establishing shot, then cut inside; (2) in the new scene let a staff member speak FIRST (directions before the first spoken line of a scene still run in the old place); (3) then `> the door opens`, `> both enter left to entrance`, `> the door closes`; (4) give everyone something to do (phone, mug, bag, bow, a look of surprise) rather than standing still; (5) staff stand at desk left / desk / desk right, guests in front at entrance, stove or window.
-- Rich places are tied to the inn story world; for other ideas keep using the normal places above, but still use phones, items, reactions and a second or third place for variety.
+- **Everyday rooms (any story):** the apartment and the coffee shop work for ordinary stories (visiting a friend, cooking together, meeting for coffee). Use Yui or Takeshi as the barista behind the counter, and Mika/Alex or Marinette/Adrien as visitors; start in the room, let someone arrive through the door, then travel with `@scene`. For other ideas keep using the normal places above, but still use phones, items, reactions and a second or third place for variety.
 
 # Exact format of the last three sections (the studio is strict about this)
 - Every line is ONE line. No numbering, no bullets, no bold, no blank lines inside a section.
