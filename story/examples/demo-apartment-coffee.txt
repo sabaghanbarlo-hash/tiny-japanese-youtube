@@ -1,0 +1,51 @@
+title: Alex Visits Mika's Apartment
+episode: 2
+scene: apartment
+
+[story]
+@time day
+> Alex exits left
+> Mika walks to island
+> Mika holds a drink
+Mika: もうすぐ アレックスが くるよ。 | Alex will be here soon. | Mousugu Arekkusu ga kuru yo.
+> the door opens
+> Alex enters left to entrance
+> the door closes
+> Alex holds a bag
+Alex: おじゃまします。 これ、おみやげです。 | Excuse me. This is a small gift. | Ojamashimasu. Kore, omiyage desu.
+> Alex gives it to Mika
+> Mika looks happy
+Mika: ありがとう！ いい におい！ | Thank you! It smells nice! | Arigatou! Ii nioi!
+> Alex walks to window
+> Alex looks happy
+Alex: いい へやだね。 まどから まちが みえる。 | Nice room. I can see the city from the window. | Ii heya da ne. Mado kara machi ga mieru.
+> Mika stirs
+Mika: ありがとう。 コーヒーを のみに いこう。 | Thanks. Let's go for a coffee. | Arigatou. Koohii o nomi ni ikou.
+> both exit right
+@scene coffee shop
+Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
+> Yui looks happy
+> the door opens
+> both enter left to entrance
+> the door closes
+> Mika walks to counter left
+Mika: ラテを ふたつ ください。 | Two lattes, please. | Rate o futatsu kudasai.
+> Yui bows
+Yui: はい、すこし おまちください。 | Yes, please wait a moment. | Hai, sukoshi omachi kudasai.
+> Alex looks excited
+Alex: たのしみだね！ | I'm looking forward to it! | Tanoshimi da ne!
+
+[vocab]
+vocab: おみやげ | souvenir, small gift | omiyage
+example: これ、おみやげです。 | This is a small gift.
+vocab: まど | window | mado
+example: まどを あけます。 | I open the window.
+
+[grammar]
+grammar: Noun + を ください | Use this to ask for something politely
+example: ラテを ください。 | A latte, please.
+example: みずを ください。 | Water, please.
+
+[quiz]
+quiz: What does おみやげ mean? | souvenir | window | latte | A | おみやげ is a small gift you bring.
+quiz: Which sentence orders a latte? | ラテを ください。 | ラテが すき。 | ラテは あつい。 | A | を ください asks for something politely.

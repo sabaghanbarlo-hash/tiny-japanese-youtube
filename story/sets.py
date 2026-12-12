@@ -489,3 +489,8 @@ def _window_snow(fr, scene, tt, seg):
         if x0 < fx < x1:
             r = 2 + (i % 3)
             d.ellipse((fx - r, fy - r, fx + r, fy + r), fill=(255, 255, 255, 220))
+
+
+# ---- more rooms (apartment, coffee_shop): story/sets_more.py
+import sets_more as _sets_more
+_sets_more.install()
