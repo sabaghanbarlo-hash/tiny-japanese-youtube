@@ -494,3 +494,7 @@ def _window_snow(fr, scene, tt, seg):
 # ---- more rooms (apartment, coffee_shop): story/sets_more.py
 import sets_more as _sets_more
 _sets_more.install()
+
+# ---- school room + train car: story/sets_more2.py
+import sets_more2 as _sets_more2
+_sets_more2.install()
