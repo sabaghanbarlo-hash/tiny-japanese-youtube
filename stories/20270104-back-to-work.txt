@@ -1,10 +1,15 @@
 title: Japanese Conversation Practice: Back to Work After the Holidays (JLPT N5) | Day 25
-scene: cafe
+scene: coffee_shop
 
 [story]
-@scene cafe
-> Mika enters left
-& Alex enters right
+@scene coffee_shop
+> the door opens
+> Mika enters left to entrance
+& Alex enters left to entrance
+> the door closes
+> Yui enters right to counter
+> Mika walks to table
+& Alex walks to table
 Mika: あけまして おめでとうございます。 きょうから しごとですね。 | Happy New Year. Work starts again today. | Akemashite omedetou gozaimasu. Kyou kara shigoto desu ne.
 Alex: おやすみは どうでしたか。 | How was your vacation? | Oyasumi wa dou deshita ka.
 Mika: とても よかったです。 かぞくと いっしょに すごしました。 | It was great. I spent it with my family. | Totemo yokatta desu. Kazoku to issho ni sugoshimashita.

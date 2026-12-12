@@ -1,10 +1,15 @@
 title: Japanese Conversation Practice: Telling the Time and Making Plans (JLPT N5) | Day 6
-scene: cafe
+scene: coffee_shop
 
 [story]
-@scene cafe
-> Mika enters left
-& Alex enters right
+@scene coffee_shop
+> the door opens
+> Mika enters left to entrance
+& Alex enters left to entrance
+> the door closes
+> Yui enters right to counter
+> Mika walks to table
+& Alex walks to table
 Mika: アレックス、あした なにを する？ | Alex, what are you doing tomorrow? | Arekkusu, ashita nani o suru?
 Alex: ごぜん じゅうじに がっこうが あります。 | I have school at ten in the morning. | Gozen juuji ni gakkou ga arimasu.
 Mika: がっこうは なんじに おわりますか。 | What time does school finish? | Gakkou wa nanji ni owarimasu ka.

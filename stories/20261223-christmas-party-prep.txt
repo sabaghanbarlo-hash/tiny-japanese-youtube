@@ -1,10 +1,14 @@
 title: Japanese Conversation Practice: Planning a Christmas Party (JLPT N5) | Day 13
-scene: kitchen
+scene: apartment
 
 [story]
-@scene kitchen
-> Mika enters left
-& Alex enters right
+@scene apartment
+> the door opens
+> Mika enters left to entrance
+& Alex enters left to entrance
+> the door closes
+> Mika walks to kitchen left
+& Alex walks to kitchen right
 Mika: あさって クリスマスパーティーを しよう！ | Let's have a Christmas party the day after tomorrow! | Asatte kurisumasu paatii o shiyou!
 Alex: いいね！ なんにん ぐらい くる？ | Nice! About how many people will come? | Ii ne! Nannin gurai kuru?
 Mika: ごにんぐらい。 さかもとさんも よぶよ。 | About five. I'll invite Mr. Sakamoto too. | Gonin gurai. Sakamoto-san mo yobu yo.

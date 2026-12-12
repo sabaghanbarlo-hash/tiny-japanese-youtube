@@ -3,7 +3,10 @@ scene: apartment
 
 [story]
 @scene apartment
-> Mika enters left
+> the door opens
+> Mika enters left to entrance
+> the door closes
+> Mika walks to window
 > Mika holds a broom
 & Alex enters right
 Mika: きょうは おおそうじを しよう！ | Let's do the big cleaning today! | Kyou wa oosouji o shiyou!

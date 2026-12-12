@@ -1,10 +1,14 @@
 title: Japanese Conversation Practice: Talking About Your Family (JLPT N5) | Day 30
-scene: home
+scene: apartment
 
 [story]
-@scene home
-> Mika enters left
-& Alex enters right
+@scene apartment
+> the door opens
+> Mika enters left to entrance
+& Alex enters left to entrance
+> the door closes
+> Mika walks to window
+& Alex walks to window
 > Sakamoto enters left
 Sakamoto: アレックスさんの ごかぞくは なんにんですか。 | Alex, how many people are in your family? | Arekkusu-san no gokazoku wa nannin desu ka.
 Alex: よにんです。 ちちと ははと いもうとが います。 | Four. My father, mother and younger sister. | Yonin desu. Chichi to haha to imouto ga imasu.

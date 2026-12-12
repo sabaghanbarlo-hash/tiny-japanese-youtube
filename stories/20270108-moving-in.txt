@@ -3,7 +3,10 @@ scene: apartment
 
 [story]
 @scene apartment
-> Mika enters left
+> the door opens
+> Mika enters left to entrance
+> the door closes
+> Mika walks to window
 > Mika holds a box
 & Alex enters right
 Alex: ひっこしが やっと おわったね。 | The move is finally over. | Hikkoshi ga yatto owatta ne.

@@ -1,10 +1,14 @@
 title: Japanese Conversation Practice: Making Mochi (JLPT N5) | Day 19
-scene: kitchen
+scene: apartment
 
 [story]
-@scene kitchen
-> Mika enters left
-& Alex enters right
+@scene apartment
+> the door opens
+> Mika enters left to entrance
+& Alex enters left to entrance
+> the door closes
+> Mika walks to kitchen left
+& Alex walks to kitchen right
 > Ono enters right
 Ono: きょうは もちつきを しましょう。 | Today let's make mochi. | Kyou wa mochitsuki o shimashou.
 Alex: もちは どうやって つくりますか。 | How do you make mochi? | Mochi wa douyatte tsukurimasu ka.
