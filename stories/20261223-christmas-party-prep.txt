@@ -4,11 +4,9 @@ scene: apartment
 [story]
 @scene apartment
 > the door opens
-> Mika enters left to entrance
-& Alex enters left to entrance
+> Mika enters left to kitchen left
+& Alex enters left to kitchen right
 > the door closes
-> Mika walks to kitchen left
-& Alex walks to kitchen right
 Mika: あさって クリスマスパーティーを しよう！ | Let's have a Christmas party the day after tomorrow! | Asatte kurisumasu paatii o shiyou!
 Alex: いいね！ なんにん ぐらい くる？ | Nice! About how many people will come? | Ii ne! Nannin gurai kuru?
 Mika: ごにんぐらい。 さかもとさんも よぶよ。 | About five. I'll invite Mr. Sakamoto too. | Gonin gurai. Sakamoto-san mo yobu yo.

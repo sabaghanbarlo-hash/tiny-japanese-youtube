@@ -4,12 +4,10 @@ scene: coffee_shop
 [story]
 @scene coffee_shop
 > the door opens
-> Mika enters left to entrance
-& Alex enters left to entrance
+> Mika enters left to 18
+& Alex enters left to 82
 > the door closes
-> Yui enters right to counter
-> Mika walks to table
-& Alex walks to table
+Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 Mika: あけまして おめでとうございます。 きょうから しごとですね。 | Happy New Year. Work starts again today. | Akemashite omedetou gozaimasu. Kyou kara shigoto desu ne.
 Alex: おやすみは どうでしたか。 | How was your vacation? | Oyasumi wa dou deshita ka.
 Mika: とても よかったです。 かぞくと いっしょに すごしました。 | It was great. I spent it with my family. | Totemo yokatta desu. Kazoku to issho ni sugoshimashita.

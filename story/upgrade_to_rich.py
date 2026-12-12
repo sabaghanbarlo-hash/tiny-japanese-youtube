@@ -2,23 +2,25 @@
 
   python story/upgrade_to_rich.py stories/20261223-christmas-party-prep.txt [more files] [--dry-run]
 
-What it changes (only [story] and the scene lines; vocab/grammar/quiz are untouched):
+What it changes (only the scene lines and the opening of [story]; vocab/grammar/quiz are untouched):
   * the place -> the matching rich room (see MAP)
-  * "> Mika enters left / & Alex enters right"  ->  the door opens, both come in through the door, the door closes
-  * both walk to a sensible spot for the place (e.g. behind the kitchen island, at a cafe table)
-  * for shops / cafes a silent staff member (Yui or Julien) appears behind the counter
+  * "> Mika enters left / & Alex enters right" -> the door opens, both walk in through the door to their own spots
+    (Mika left side, Alex right side, never on top of each other), the door closes
+  * in shops and cafes the staff member (Yui or Julien) greets the guests, so they are standing behind the counter from the start
 Scripts whose place has no rich room yet are left alone (reported as SKIP).
+
+Spots: a spot name of the room, or a percent of the screen width (the characters are about 20% of the screen wide, so keep
+two people at least 20% apart, and outside the "behind the counter" range if they should be fully visible).
 '''
 import re, sys
 
-# old place -> rich room, where the two visitors stand ("walk"), and optional staff behind the counter
+# old place -> rich room, where Mika / Alex (first / second visitor) stand, and an optional staff greeting
 MAP = {
-    "kitchen":    dict(scene="apartment",   walk=("kitchen left", "kitchen right")),
-    "apartment":  dict(scene="apartment",   walk=("window", "window")),
-    "home":       dict(scene="apartment",   walk=("window", "window")),
-    "cafe":       dict(scene="coffee_shop", walk=("table", "table"), staff="counter"),
+    "kitchen":   dict(scene="apartment",   stand=("kitchen left", "kitchen right")),     # both behind the island: cooking
+    "apartment": dict(scene="apartment",   stand=("18", "82")),
+    "home":      dict(scene="apartment",   stand=("18", "82")),
+    "cafe":      dict(scene="coffee_shop", stand=("18", "82"), staff=True),
 }
-MAP_EXTRA = {}          # filled by sets_more3 upgrades: store/restaurant/station (see bottom)
 
 
 def staff_name(text):
@@ -38,21 +40,20 @@ def upgrade(text, mapping=None):
     tail = ("\n[" + tail) if tail else ""
     head = re.sub(r"^scene:\s*.+$", f"scene: {new}", head, flags=re.M)
     body = re.sub(rf"^@scene\s+{re.escape(old)}\s*$", f"@scene {new}", body, flags=re.M)
-    a_b = re.search(r"^> (\w+) enters left\n& (\w+) enters right\n", body, re.M)
-    a = re.search(r"^> (\w+) enters left\n", body, re.M)
-    wa, wb = cfg["walk"]
-    staff = ""
+    sa, sb = cfg["stand"]
+    greet = ""
     if cfg.get("staff"):
         sn = staff_name(text)
-        staff = f"> {sn} enters right to {cfg['staff']}\n"
+        greet = (f"{sn}: いらっしゃいませ。 | Welcome. | Irasshaimase.\n" if sn == "Yui" else f"{sn}: Bonjour ! | Hello!\n")
+    a_b = re.search(r"^> (\w+) enters left\n& (\w+) enters right\n", body, re.M)
+    a = re.search(r"^> (\w+) enters left\n", body, re.M)
     if a_b:
         A, B = a_b.group(1), a_b.group(2)
-        block = (f"> the door opens\n> {A} enters left to entrance\n& {B} enters left to entrance\n> the door closes\n{staff}"
-                 f"> {A} walks to {wa}\n& {B} walks to {wb}\n")
+        block = f"> the door opens\n> {A} enters left to {sa}\n& {B} enters left to {sb}\n> the door closes\n{greet}"
         body = body.replace(a_b.group(0), block, 1)
     elif a:
         A = a.group(1)
-        block = f"> the door opens\n> {A} enters left to entrance\n> the door closes\n{staff}> {A} walks to {wa}\n"
+        block = f"> the door opens\n> {A} enters left to {sa}\n> the door closes\n{greet}"
         body = body.replace(a.group(0), block, 1)
     else:
         return None, "SKIP (no 'enters left' opening to replace)"

@@ -4,11 +4,9 @@ scene: apartment
 [story]
 @scene apartment
 > the door opens
-> Mika enters left to entrance
-& Alex enters left to entrance
+> Mika enters left to kitchen left
+& Alex enters left to kitchen right
 > the door closes
-> Mika walks to kitchen left
-& Alex walks to kitchen right
 > Ono enters right
 Ono: きょうは もちつきを しましょう。 | Today let's make mochi. | Kyou wa mochitsuki o shimashou.
 Alex: もちは どうやって つくりますか。 | How do you make mochi? | Mochi wa douyatte tsukurimasu ka.
