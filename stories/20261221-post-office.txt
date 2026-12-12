@@ -1,9 +1,12 @@
 title: Japanese Conversation Practice: At the Post Office (JLPT N5) | Day 11
-scene: store
+scene: shop
 
 [story]
-@scene store
-> Mika enters left
+@scene shop
+> the door opens
+> Mika enters left to 18
+> the door closes
+Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > Mika holds a box
 & Alex enters right
 > Hana enters right

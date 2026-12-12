@@ -1,10 +1,13 @@
 title: Japanese Conversation Practice: Buying Souvenirs (JLPT N5) | Day 16
-scene: store
+scene: shop
 
 [story]
-@scene store
-> Mika enters left
-& Alex enters right
+@scene shop
+> the door opens
+> Mika enters left to 18
+& Alex enters left to 82
+> the door closes
+Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > Hana enters right
 Alex: すみません、おみやげに いい ものは ありますか。 | Excuse me, do you have anything good for souvenirs? | Sumimasen, omiyage ni ii mono wa arimasu ka.
 Hana: この おかしが ゆうめいですよ。 | These sweets are famous. | Kono okashi ga yuumei desu yo.

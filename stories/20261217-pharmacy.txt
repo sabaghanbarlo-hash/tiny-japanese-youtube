@@ -1,10 +1,13 @@
 title: Japanese Conversation Practice: At the Pharmacy (JLPT N5) | Day 7
-scene: store
+scene: shop
 
 [story]
-@scene store
-> Mika enters left
-& Alex enters right
+@scene shop
+> the door opens
+> Mika enters left to 18
+& Alex enters left to 82
+> the door closes
+Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > Hana enters right
 > Alex looks sad
 Hana: いらっしゃいませ。 どうしましたか。 | Welcome. What's wrong? | Irasshaimase. Dou shimashita ka.

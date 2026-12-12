@@ -20,14 +20,21 @@ MAP = {
     "apartment": dict(scene="apartment",   stand=("18", "82")),
     "home":      dict(scene="apartment",   stand=("18", "82")),
     "cafe":      dict(scene="coffee_shop", stand=("18", "82"), staff=True),
+    "store":      dict(scene="shop",        stand=("18", "82"), staff=True),
+    "restaurant": dict(scene="restaurant",  stand=("18", "82"), staff=True),
+    "station":    dict(scene="station",     stand=("18", "82"), staff=True, hello=True),
 }
+# scripts that use the generic 'store' place but are not really shops (they keep the flat place until a room exists)
+EXCLUDE = ("hotel", "museum", "salon")
 
 
 def staff_name(text):
     return "Julien" if re.search(r"\b(Marinette|Adrien)\b", text) else "Yui"
 
 
-def upgrade(text, mapping=None):
+def upgrade(text, mapping=None, name=""):
+    if any(w in name for w in EXCLUDE):
+        return None, "SKIP (not a shop: " + name + ")"
     mp = dict(MAP, **(mapping or {}))
     m = re.search(r"^scene:\s*(.+)$", text, re.M)
     if not m or m.group(1).strip() not in mp:
@@ -35,6 +42,8 @@ def upgrade(text, mapping=None):
     old = m.group(1).strip(); cfg = mp[old]; new = cfg["scene"]
     if "[story]" not in text:
         return None, "SKIP (no [story])"
+    if "> the door opens" in text.split("[story]", 1)[1].split("\n[", 1)[0]:
+        return None, "SKIP (already upgraded)"
     head, rest = text.split("[story]", 1)
     body, tail = (rest.split("\n[", 1) + [""])[:2] if "\n[" in rest else (rest, "")
     tail = ("\n[" + tail) if tail else ""
@@ -44,7 +53,10 @@ def upgrade(text, mapping=None):
     greet = ""
     if cfg.get("staff"):
         sn = staff_name(text)
-        greet = (f"{sn}: いらっしゃいませ。 | Welcome. | Irasshaimase.\n" if sn == "Yui" else f"{sn}: Bonjour ! | Hello!\n")
+        if sn == "Yui":
+            greet = (f"{sn}: こんにちは。 | Hello. | Konnichiwa.\n" if cfg.get("hello") else f"{sn}: いらっしゃいませ。 | Welcome. | Irasshaimase.\n")
+        else:
+            greet = f"{sn}: Bonjour ! | Hello!\n"
     a_b = re.search(r"^> (\w+) enters left\n& (\w+) enters right\n", body, re.M)
     a = re.search(r"^> (\w+) enters left\n", body, re.M)
     if a_b:
@@ -64,7 +76,7 @@ if __name__ == "__main__":
     dry = "--dry-run" in sys.argv
     for f in [x for x in sys.argv[1:] if not x.startswith("--")]:
         t = open(f, encoding="utf-8").read()
-        out, msg = upgrade(t)
+        out, msg = upgrade(t, name=f)
         print(("DRY " if dry else "") + f"{f}: {msg}")
         if out and not dry:
             open(f, "w", encoding="utf-8").write(out)

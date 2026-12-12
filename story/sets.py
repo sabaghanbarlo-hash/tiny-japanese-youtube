@@ -498,3 +498,7 @@ _sets_more.install()
 # ---- school room + train car: story/sets_more2.py
 import sets_more2 as _sets_more2
 _sets_more2.install()
+
+# ---- shop, restaurant, station: story/sets_more3.py
+import sets_more3 as _sets_more3
+_sets_more3.install()

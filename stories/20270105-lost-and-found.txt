@@ -3,8 +3,11 @@ scene: station
 
 [story]
 @scene station
-> Mika enters left
-& Alex enters right
+> the door opens
+> Mika enters left to 18
+& Alex enters left to 82
+> the door closes
+Yui: こんにちは。 | Hello. | Konnichiwa.
 > Hana enters right
 > Alex looks worried
 Alex: すみません、わすれものを したんですが。 | Excuse me, I left something behind. | Sumimasen, wasuremono o shita n desu ga.

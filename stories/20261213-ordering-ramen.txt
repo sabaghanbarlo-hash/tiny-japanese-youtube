@@ -3,8 +3,11 @@ scene: restaurant
 
 [story]
 @scene restaurant
-> Mika enters left
-& Alex enters right
+> the door opens
+> Mika enters left to 18
+& Alex enters left to 82
+> the door closes
+Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > Ono enters right
 Ono: いらっしゃいませ！ なんめいさまですか。 | Welcome! How many people? | Irasshaimase! Nanmei-sama desu ka.
 Mika: ふたりです。 | Two people. | Futari desu.
