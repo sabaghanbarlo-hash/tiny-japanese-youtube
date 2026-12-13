@@ -1,8 +1,8 @@
 title: Japanese Conversation Practice: Visiting a Shrine (JLPT N5) | Day 23
-scene: shrine
+scene: shrine_grounds
 
 [story]
-@scene shrine
+@scene shrine_grounds
 > Mika enters left
 & Alex enters right
 Alex: ひとが おおいね！ | There are so many people! | Hito ga ooi ne!

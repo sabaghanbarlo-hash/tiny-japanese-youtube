@@ -1,8 +1,8 @@
 title: Japanese Conversation Practice: A Day at the Aquarium (JLPT N5) | Day 31
-scene: aquarium
+scene: aquarium_hall
 
 [story]
-@scene aquarium
+@scene aquarium_hall
 > Mika enters left
 & Alex enters right
 > Mika holds a ticket

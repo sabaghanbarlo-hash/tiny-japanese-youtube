@@ -141,7 +141,7 @@ def _aqua_dyn(Rr, fr, tt, seg):
         c = cols[k % 4]; s = 1.0 + (k % 3) * 0.35
         d.ellipse((x - 26 * s, y - 12 * s, x + 26 * s, y + 12 * s), fill=c)
         d.polygon([(x - dirn * 24 * s, y), (x - dirn * 44 * s, y - 14 * s), (x - dirn * 44 * s, y + 14 * s)], fill=c)
-        d.ellipse((x + dirn * 12 * s, y - 4 * s, x + dirn * 18 * s, y + 2 * s), fill=(255, 255, 255, 255))
+        ex0, ex1 = sorted((x + dirn * 12 * s, x + dirn * 18 * s)); d.ellipse((ex0, y - 4 * s, ex1, y + 2 * s), fill=(255, 255, 255, 255))
     jx = 700; pulse = 1 + 0.12 * math.sin(tt * 3)                                     # jellyfish
     for k, jx in enumerate((690, 1230)):
         jy = 340 + 40 * math.sin(tt * 0.8 + k * 2)

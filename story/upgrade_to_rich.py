@@ -31,9 +31,18 @@ MAP = {
     "town":       dict(scene=BOTH,          door=False),
     "street":     dict(scene=BOTH,          door=False),
     "busstop":    dict(scene=BOTH,          door=False),
+    "shrine":     dict(scene="shrine_grounds", door=False),
+    "aquarium":   dict(scene="aquarium_hall",  door=False),
+    "zoo":        dict(scene="zoo_park",       door=False),
+    "sushi":      dict(scene="sushi_bar",   stand=("18", "82"), staff=True),
+}
+# 'store' scripts that are really something else: matched by the file name
+NAME_MAP = {
+    "museum": dict(scene="museum", stand=("18", "82"), staff=True, hello=True),
+    "salon":  dict(scene="salon",  stand=("18", "82"), staff=True),
 }
 # scripts that use the generic 'store' place but are not really shops (they keep the flat place until a room exists)
-EXCLUDE = ("hotel", "museum", "salon")
+EXCLUDE = ("hotel",)
 
 
 def lang_of(text):
@@ -52,6 +61,10 @@ def upgrade(text, mapping=None, name=""):
     if not m or m.group(1).strip() not in mp:
         return None, f"SKIP (place '{m.group(1).strip() if m else '?'}' has no rich room yet)"
     old = m.group(1).strip(); cfg = mp[old]; lang = lang_of(text)
+    if old == "store":
+        for key, c in NAME_MAP.items():
+            if key in name:
+                cfg = c
     new = cfg["scene"][lang] if isinstance(cfg["scene"], dict) else cfg["scene"]
     if "[story]" not in text:
         return None, "SKIP (no [story])"
