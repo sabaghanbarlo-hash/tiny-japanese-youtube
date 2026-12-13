@@ -1,8 +1,8 @@
 title: Japanese Conversation Practice: Buying a Christmas Cake (JLPT N5) | Day 14
-scene: stall
+scene: market
 
 [story]
-@scene stall
+@scene market
 > Mika enters left
 & Alex enters right
 > Ono enters right

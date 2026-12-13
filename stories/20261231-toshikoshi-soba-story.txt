@@ -7,7 +7,6 @@ scene: restaurant
 > Mika enters left to 18
 & Alex enters left to 82
 > the door closes
-Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > Ono enters right
 Ono: いらっしゃいませ。 としこしそばですか。 | Welcome. Toshikoshi soba? | Irasshaimase. Toshikoshi soba desu ka.
 Alex: はい、ふたつ おねがいします。 | Yes, two, please. | Hai, futatsu onegaishimasu.

@@ -7,7 +7,6 @@ scene: shop
 > Mika enters left to 18
 & Alex enters left to 82
 > the door closes
-Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > Hana enters right
 Hana: いらっしゃいませ。 なにを おさがしですか。 | Welcome. What are you looking for? | Irasshaimase. Nani o osagashi desu ka.
 Alex: ジャケットを さがして います。 | I'm looking for a jacket. | Jaketto o sagashite imasu.

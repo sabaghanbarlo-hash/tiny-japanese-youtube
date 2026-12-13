@@ -1,8 +1,8 @@
 title: Japanese Conversation Practice: Asking for Directions (JLPT N5) | Day 17
-scene: town
+scene: japan_street
 
 [story]
-@scene town
+@scene japan_street
 > Mika enters left
 & Alex enters right
 > Alex looks worried

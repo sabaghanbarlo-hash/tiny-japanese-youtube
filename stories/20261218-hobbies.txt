@@ -1,8 +1,8 @@
 title: Japanese Conversation Practice: Talking About Your Hobbies (JLPT N5) | Day 8
-scene: park
+scene: city_park
 
 [story]
-@scene park
+@scene city_park
 > Mika enters left
 & Alex enters right
 > Sakamoto enters left

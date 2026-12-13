@@ -19,7 +19,7 @@ on:
         description: "Output name (previews/<name>.mp4)"
         default: "preview"
   push:
-    branches: [upgrade-scripts]
+    branches: ["rooms-*", "upgrade-scripts"]
     paths: [".github/preview-request.txt"]
 
 permissions:

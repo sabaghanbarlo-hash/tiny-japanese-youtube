@@ -1,8 +1,8 @@
 title: Japanese Conversation Practice: Happy New Year Greetings (JLPT N5) | Day 22
-scene: town
+scene: japan_street
 
 [story]
-@scene town
+@scene japan_street
 > Mika enters left
 & Alex enters right
 > Sakamoto enters left

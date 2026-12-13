@@ -1,10 +1,12 @@
 title: Japanese Conversation Practice: At the Hospital (JLPT N5) | Day 27
-scene: hospital
+scene: clinic
 
 [story]
-@scene hospital
-> Mika enters left
-& Alex enters right
+@scene clinic
+> the door opens
+> Mika enters left to 18
+& Alex enters left to 82
+> the door closes
 > Hana enters right
 > Alex looks sad
 Hana: おなまえを おねがいします。 | Your name, please. | Onamae o onegaishimasu.
