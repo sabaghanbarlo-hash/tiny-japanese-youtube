@@ -365,6 +365,11 @@
       "publish_at": "2026-12-15T14:00:00Z"
     },
     {
+      "kind": "card",
+      "file": "20261215-kanji-iwa.txt",
+      "publish_at": "2026-12-15T18:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261215-hai-hai.txt",
       "publish_at": "2026-12-15T22:00:00Z"
@@ -401,6 +406,11 @@
       "title": "Trying on a Sweater"
     },
     {
+      "kind": "card",
+      "file": "20261217-whatsthis-drinks.txt",
+      "publish_at": "2026-12-17T18:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261217-gochisousama.txt",
       "publish_at": "2026-12-17T22:00:00Z"
@@ -429,6 +439,11 @@
       "kind": "short",
       "file": "20261219-spicy.txt",
       "publish_at": "2026-12-19T14:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20261219-quiz-verbs.txt",
+      "publish_at": "2026-12-19T18:00:00Z"
     },
     {
       "kind": "short",
@@ -482,6 +497,11 @@
       "publish_at": "2026-12-22T14:00:00Z"
     },
     {
+      "kind": "card",
+      "file": "20261222-twist-yoji.txt",
+      "publish_at": "2026-12-22T18:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261222-eeto.txt",
       "publish_at": "2026-12-22T22:00:00Z"
@@ -518,6 +538,11 @@
       "publish_at": "2026-12-24T14:00:00Z"
     },
     {
+      "kind": "card",
+      "file": "20261224-kanji-hayashi.txt",
+      "publish_at": "2026-12-24T18:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261224-tsumaranai.txt",
       "publish_at": "2026-12-24T22:00:00Z"
@@ -552,6 +577,11 @@
       "file": "20261226-festival-snacks.txt",
       "publish_at": "2026-12-26T18:00:00Z",
       "title": "Snacks at the Festival"
+    },
+    {
+      "kind": "card",
+      "file": "20261226-whatsthis-food.txt",
+      "publish_at": "2026-12-26T18:00:00Z"
     },
     {
       "kind": "short",
@@ -605,6 +635,11 @@
       "title": "Tea at the Cafe"
     },
     {
+      "kind": "card",
+      "file": "20261229-kanji-mei.txt",
+      "publish_at": "2026-12-29T18:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261229-shoes-inside.txt",
       "publish_at": "2026-12-29T22:00:00Z"
@@ -633,6 +668,11 @@
       "kind": "short",
       "file": "20261231-toshikoshi-soba.txt",
       "publish_at": "2026-12-31T14:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20261231-quiz-animals.txt",
+      "publish_at": "2026-12-31T18:00:00Z"
     },
     {
       "kind": "short",
@@ -669,6 +709,11 @@
       "kind": "short",
       "file": "20270102-hatsumoude.txt",
       "publish_at": "2027-01-02T14:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20270102-kanji-suki.txt",
+      "publish_at": "2027-01-02T18:00:00Z"
     },
     {
       "kind": "short",
@@ -716,6 +761,11 @@
       "publish_at": "2027-01-05T14:00:00Z"
     },
     {
+      "kind": "card",
+      "file": "20270105-twist-hatsuka.txt",
+      "publish_at": "2027-01-05T18:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20270105-urusai.txt",
       "publish_at": "2027-01-05T22:00:00Z"
@@ -746,6 +796,11 @@
       "publish_at": "2027-01-07T14:00:00Z"
     },
     {
+      "kind": "card",
+      "file": "20270107-kanji-mori.txt",
+      "publish_at": "2027-01-07T18:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20270107-daijoubu-polite.txt",
       "publish_at": "2027-01-07T22:00:00Z"
@@ -769,6 +824,11 @@
       "kind": "story",
       "file": "20270109-my-family.txt",
       "publish_at": "2027-01-09T11:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20270109-kanji-shinjiru.txt",
+      "publish_at": "2027-01-09T18:00:00Z"
     },
     {
       "kind": "story",

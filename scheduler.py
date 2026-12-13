@@ -8,14 +8,14 @@ moment. Renders and uploads can therefore happen days ahead of the publish date.
     python scheduler.py --dry-run  # only print what would happen
 
 schedule.json:  "paused": true stops everything.  "lookahead_hours" = how far ahead to prepare videos.
-Each item: kind (short | lesson | story), file (script name inside shorts/, lessons/ or stories/),
+Each item: kind (short | lesson | story | scene | card), file (script name inside shorts/, lessons/ or stories/),
 publish_at (UTC, YYYY-MM-DDTHH:MM:SSZ).  A video that already has docs/videos/<name>.youtube.txt is skipped.
 """
 import argparse, datetime as dt, json, os, shutil, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
-FOLDERS = {"short": "shorts", "lesson": "lessons", "story": "stories", "scene": "scenes"}
+FOLDERS = {"short": "shorts", "lesson": "lessons", "story": "stories", "scene": "scenes", "card": "cards"}
 SCENE_ENGINE = "jp"   # scene-style Shorts are rendered by tiny-scene-reels (checked out into scene-reels/ by the workflow)
 
 
@@ -34,6 +34,8 @@ def render(kind, script, outdir):
     cover = os.path.join(outdir, stem + ".thumbnail.png")
     if kind == "scene":
         return sh([sys.executable, os.path.join("scene-reels", "scene_reel.py"), SCENE_ENGINE, script, "-o", outdir, "--youtube"])
+    if kind == "card":      # learning cards (compound words, quiz, what's this, twist), rendered by tiny-scene-reels/cards
+        return sh([sys.executable, os.path.join("scene-reels", "cards", "card_reel.py"), SCENE_ENGINE, script, "-o", outdir, "--youtube"])
     if kind == "short":
         return sh([sys.executable, "short.py", script, "-o", outdir])
     if kind == "lesson":
