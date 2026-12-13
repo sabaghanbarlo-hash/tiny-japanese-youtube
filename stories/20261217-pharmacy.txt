@@ -7,7 +7,6 @@ scene: shop
 > Mika enters left to 18
 & Alex enters left to 82
 > the door closes
-Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > Hana enters right
 > Alex looks sad
 Hana: いらっしゃいませ。 どうしましたか。 | Welcome. What's wrong? | Irasshaimase. Dou shimashita ka.

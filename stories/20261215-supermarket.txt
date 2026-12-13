@@ -6,7 +6,6 @@ scene: shop
 > the door opens
 > Mika enters left to 18
 > the door closes
-Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > Mika holds a bag
 & Alex enters right
 Mika: きょうの ばんごはんは なににする？ | What shall we have for dinner tonight? | Kyou no bangohan wa nani ni suru?

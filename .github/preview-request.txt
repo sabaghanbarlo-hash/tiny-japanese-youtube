@@ -1,1 +1,3 @@
-stories/20261213-ordering-ramen.txt 15 40 jp_ordering_ramen_preview
+stories/20261222-taxi.txt 15 30 jp_taxi_street_preview
+stories/20261218-hobbies.txt 15 30 jp_hobbies_park_preview
+stories/20270106-hospital.txt 15 30 jp_hospital_clinic_preview

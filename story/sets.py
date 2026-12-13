@@ -502,3 +502,7 @@ _sets_more2.install()
 # ---- shop, restaurant, station: story/sets_more3.py
 import sets_more3 as _sets_more3
 _sets_more3.install()
+
+# ---- japan_street, market, city_park, clinic: story/sets_more4.py
+import sets_more4 as _sets_more4
+_sets_more4.install()

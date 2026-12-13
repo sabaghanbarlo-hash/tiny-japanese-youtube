@@ -1,8 +1,8 @@
 title: Japanese Conversation Practice: Buying New Year Groceries (JLPT N5) | Day 20
-scene: stall
+scene: market
 
 [story]
-@scene stall
+@scene market
 > Mika enters left
 & Alex enters right
 > Ono enters right

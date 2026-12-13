@@ -6,7 +6,6 @@ scene: shop
 > the door opens
 > Mika enters left to 18
 > the door closes
-Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > Mika holds a box
 & Alex enters right
 > Hana enters right

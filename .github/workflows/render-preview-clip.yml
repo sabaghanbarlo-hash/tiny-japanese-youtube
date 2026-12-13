@@ -1,6 +1,6 @@
 name: Render preview clip
-# Renders a short clip of a story (real voices, 960x540) and commits it to previews/ on the same branch.
-# Run it from the Actions tab (inputs below), or push a one-line .github/preview-request.txt:
+# Renders short clips of stories (real voices, 960x540) and commits them to previews/ on the same branch.
+# Run it from the Actions tab (inputs below), or push .github/preview-request.txt with one line per clip:
 #   <script path> <start seconds> <duration seconds> <output name>
 on:
   workflow_dispatch:
@@ -19,7 +19,7 @@ on:
         description: "Output name (previews/<name>.mp4)"
         default: "preview"
   push:
-    branches: [upgrade-scripts]
+    branches: ["rooms-*", "upgrade-scripts"]
     paths: [".github/preview-request.txt"]
 
 permissions:
@@ -28,7 +28,7 @@ permissions:
 jobs:
   clip:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,14 +47,20 @@ jobs:
           IN_DUR: ${{ github.event.inputs.dur }}
           IN_NAME: ${{ github.event.inputs.name }}
         run: |
-          if [ -n "$IN_SCRIPT" ]; then S="$IN_SCRIPT"; START="$IN_START"; DUR="$IN_DUR"; NAME="$IN_NAME";
-          else read S START DUR NAME < .github/preview-request.txt; fi
           mkdir -p previews
-          python story/render_clip.py "$S" "previews/$NAME.mp4" --start "$START" --dur "$DUR" --scale 0.5 --fps 15
-      - name: Commit the clip
+          if [ -n "$IN_SCRIPT" ]; then
+            python story/render_clip.py "$IN_SCRIPT" "previews/$IN_NAME.mp4" --start "$IN_START" --dur "$IN_DUR" --scale 0.5 --fps 15
+          else
+            while read -r S START DUR NAME; do
+              [ -z "$S" ] && continue
+              python story/render_clip.py "$S" "previews/$NAME.mp4" --start "$START" --dur "$DUR" --scale 0.5 --fps 15
+            done < .github/preview-request.txt
+          fi
+      - name: Commit the clips
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
           git add previews
-          git commit -m "Preview clip" || echo "nothing to commit"
+          git commit -m "Preview clips" || echo "nothing to commit"
+          git pull --rebase origin "${{ github.ref_name }}" || true
           git push
