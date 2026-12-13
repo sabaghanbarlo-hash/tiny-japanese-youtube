@@ -506,3 +506,7 @@ _sets_more3.install()
 # ---- japan_street, market, city_park, clinic: story/sets_more4.py
 import sets_more4 as _sets_more4
 _sets_more4.install()
+
+# ---- shrine, sushi bar, aquarium, zoo, museum, salon: story/sets_more5.py
+import sets_more5 as _sets_more5
+_sets_more5.install()
