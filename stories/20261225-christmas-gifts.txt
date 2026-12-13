@@ -3,8 +3,10 @@ scene: apartment
 
 [story]
 @scene apartment
-> Mika enters left
-& Alex enters right
+> the door opens
+> Mika enters left to 18
+& Alex enters left to 82
+> the door closes
 Mika: メリークリスマス、アレックス！ これ、プレゼントだよ。 | Merry Christmas, Alex! This is a present. | Meri kurisumasu, Arekkusu! Kore, purezento da yo.
 > Mika shows
 Alex: ありがとう！ あけても いい？ | Thanks! May I open it? | Arigatou! Akete mo ii?

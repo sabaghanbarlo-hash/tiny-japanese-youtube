@@ -1,9 +1,12 @@
 title: Japanese Conversation Practice: Shopping at a Supermarket (JLPT N5) | Day 5
-scene: store
+scene: shop
 
 [story]
-@scene store
-> Mika enters left
+@scene shop
+> the door opens
+> Mika enters left to 18
+> the door closes
+Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > Mika holds a bag
 & Alex enters right
 Mika: きょうの ばんごはんは なににする？ | What shall we have for dinner tonight? | Kyou no bangohan wa nani ni suru?

@@ -1,0 +1,60 @@
+name: Render preview clip
+# Renders a short clip of a story (real voices, 960x540) and commits it to previews/ on the same branch.
+# Run it from the Actions tab (inputs below), or push a one-line .github/preview-request.txt:
+#   <script path> <start seconds> <duration seconds> <output name>
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Story script path"
+        required: true
+        default: "stories/example.txt"
+      start:
+        description: "Start second"
+        default: "15"
+      dur:
+        description: "Duration in seconds"
+        default: "40"
+      name:
+        description: "Output name (previews/<name>.mp4)"
+        default: "preview"
+  push:
+    branches: [upgrade-scripts]
+    paths: [".github/preview-request.txt"]
+
+permissions:
+  contents: write
+
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install system packages
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+      - name: Render
+        env:
+          IN_SCRIPT: ${{ github.event.inputs.script }}
+          IN_START: ${{ github.event.inputs.start }}
+          IN_DUR: ${{ github.event.inputs.dur }}
+          IN_NAME: ${{ github.event.inputs.name }}
+        run: |
+          if [ -n "$IN_SCRIPT" ]; then S="$IN_SCRIPT"; START="$IN_START"; DUR="$IN_DUR"; NAME="$IN_NAME";
+          else read S START DUR NAME < .github/preview-request.txt; fi
+          mkdir -p previews
+          python story/render_clip.py "$S" "previews/$NAME.mp4" --start "$START" --dur "$DUR" --scale 0.5 --fps 15
+      - name: Commit the clip
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add previews
+          git commit -m "Preview clip" || echo "nothing to commit"
+          git push

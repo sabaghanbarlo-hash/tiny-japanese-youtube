@@ -3,8 +3,11 @@ scene: station
 
 [story]
 @scene station
-> Mika enters left
-& Alex enters right
+> the door opens
+> Mika enters left to 18
+& Alex enters left to 82
+> the door closes
+Yui: こんにちは。 | Hello. | Konnichiwa.
 > Alex looks confused
 Alex: きっぷの かいかたが わからない。 | I don't know how to buy a ticket. | Kippu no kaikata ga wakaranai.
 > Hana enters right
