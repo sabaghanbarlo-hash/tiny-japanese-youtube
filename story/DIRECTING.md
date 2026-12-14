@@ -184,3 +184,17 @@ Spots: inn = entrance, window, desk left, desk, desk right, stove, corridor. inn
 - Extra cast, off stage until used: Okami (innkeeper), Yui (staff), Haruka (guest), Takeshi (porter).
 - Directions before the first spoken line of a new @scene run in the OLD scene: open the door and enter AFTER someone has spoken in the new scene.
 - Preview without audio/video: python story/preview_frames.py story/examples/demo-snowy-inn.txt out --every 2.5  (or run the "Preview story frames" workflow).
+
+
+## Character business (story/actions_more.py)
+| Direction | What you see |
+|---|---|
+| `sweeps [for 6]` | a broom swings across the floor with dust puffs |
+| `wipes the counter [for 5]` | a cloth rubs the counter |
+| `pours tea [for 5]` | a teapot tips over a cup, steam rises |
+| `types [for 6]` | the back of a laptop on the counter, hands tapping |
+| `takes a selfie [for 5]` | phone at arm's length, peace sign, camera flash |
+| `holds a suitcase` / `luggage` | a rolling suitcase beside the character (hand it over with `gives suitcase to <name>`) |
+| `holds a tray` | a tray with a teapot and cups carried in front |
+
+All of them keep going while the next line is spoken (set the length with `for N`). Camera: `@camera wide | medium on <name> | close on <name> | two shot | pan to <name>`. See "Make it a real story" in DIRECTOR_PROMPT.md.
