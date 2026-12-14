@@ -28,9 +28,9 @@ EXPRS = {"neutral": "neutral", "confused": "confused", "puzzled": "confused", "n
 
 # ------------------------------------------------------------------ items
 EDIBLE = {"cotton_candy", "ice_cream", "popcorn", "onigiri", "crepe", "croissant", "sandwich", "apple", "tamagoyaki", "orange", "baguette"}
-ITEMS = {"cotton_candy", "ice_cream", "balloon", "ticket", "drink", "bag", "book", "popcorn", "plush", "umbrella", "phone", "broom", "box", "cake_box", "onigiri", "crepe", "croissant", "sandwich", "apple", "mug", "tamagoyaki", "orange", "baguette"}
-RIGPROPS = {"phone", "broom", "box", "cake_box"}     # drawn by rigsvg (move with the hands), not by _draw_item
-ITEM_ALIASES = {"cotton candy": "cotton_candy", "candyfloss": "cotton_candy", "candy floss": "cotton_candy",
+ITEMS = {"cotton_candy", "ice_cream", "balloon", "ticket", "drink", "bag", "book", "popcorn", "plush", "umbrella", "phone", "broom", "box", "cake_box", "onigiri", "crepe", "croissant", "sandwich", "apple", "mug", "tamagoyaki", "orange", "baguette", "suitcase", "tray"}
+RIGPROPS = {"phone", "broom", "box", "cake_box", "suitcase", "tray"}     # drawn by rigsvg (move with the hands), not by _draw_item
+ITEM_ALIASES = {"luggage": "suitcase", "baggage": "suitcase", "travel bag": "suitcase", "rolling suitcase": "suitcase", "tea tray": "tray", "serving tray": "tray", "tray of tea": "tray", "cotton candy": "cotton_candy", "candyfloss": "cotton_candy", "candy floss": "cotton_candy",
                 "fairy floss": "cotton_candy", "ice cream": "ice_cream", "icecream": "ice_cream", "ice-cream": "ice_cream",
                 "tickets": "ticket", "juice": "drink", "soda": "drink", "tea": "mug", "coffee": "mug", "cup": "mug", "hot chocolate": "mug", "rice ball": "onigiri", "riceball": "onigiri", "crêpe": "crepe", "pastry": "croissant", "sandwiches": "sandwich", "egg roll": "tamagoyaki", "egg rolls": "tamagoyaki", "tamagoyaki": "tamagoyaki", "oranges": "orange", "baguettes": "baguette", "bread stick": "baguette",
                 "shopping bag": "bag", "gift": "bag", "present": "bag", "teddy": "plush", "teddy bear": "plush",
@@ -232,6 +232,7 @@ for _v, _ws in {
     "chop": "chops chop slices slice dices dice cuts cut",
     "stir": "stirs stir mixes mix",
     "fry": "fries fry flips flip cooks cook bakes bake",
+    "sweep": "sweeps sweep", "wipe": "wipes wipe cleans clean polishes polish", "pour": "pours pour", "type": "types type",
 }.items():
     for _w in _ws.split():
         VERBS[_w] = _v
@@ -275,6 +276,12 @@ def parse_dir(text):
             arg = a.lower()
     elif verb == "hold" and re.search(r"phone.*\bear\b|\bear\b.*phone", arg, re.I):
         verb, arg = "phone", ""
+    elif verb == "hold" and re.match(r"^(a\s+|some\s+)?(selfie|photo|picture)s?\b", arg, re.I):
+        secs_, _r = _for_secs(re.sub(r"^(a\s+|some\s+)?(selfie|photo|picture)s?\s*", "", arg, flags=re.I))
+        verb, arg = "selfie", f"selfie|{secs_ or ''}"
+    elif verb in ("sweep", "wipe", "pour", "type", "selfie"):
+        secs_, arg2 = _for_secs(arg)
+        arg = f"{verb}|{secs_ or ''}"
     elif verb in ("hold", "buy"):
         arg = item_name(arg)
     elif verb in ("wear", "chop", "stir", "fry"):
@@ -693,6 +700,12 @@ class Stage:
             elif verb in ("chop", "stir", "fry"):
                 det, sec_ = arg.split("|"); secs = float(sec_) if sec_ else (5.0 if verb == "fry" else 4.5)
                 self.act[nm].append((t, t + secs, verb, det)); dur = max(dur, 0.8)
+            elif verb in ("sweep", "wipe", "pour", "type", "selfie"):
+                det, sec_ = arg.split("|"); secs = float(sec_) if sec_ else {"sweep": 5.0, "wipe": 4.5, "pour": 4.6, "type": 6.0, "selfie": 4.8}[verb]
+                self.act[nm].append((t, t + secs, verb, det))
+                if verb == "selfie":
+                    self.expr[nm].append((t, "happy"))
+                dur = max(dur, 0.8)
             elif verb == "wear":
                 g_, col_ = arg.split("|")
                 self.poof[nm].append(t); self.outfit[nm].append((t, g_, col_))

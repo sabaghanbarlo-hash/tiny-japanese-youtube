@@ -323,11 +323,15 @@ POSES = {
     "hold_box": dict(A=(236, 612), B=(324, 612)),
     "to_mouth": dict(B=(318, 444), tilt=-3),
 }
-PROP_HAND = {"phone", "broom"}          # attached to the right-screen forearm (move with the hand)
-PROP_FRONT = {"box", "cake_box"}        # carried in front of the body with both hands
+PROP_HAND = {"phone", "broom", "suitcase"}          # attached to the right-screen forearm (move with the hand)
+PROP_FRONT = {"box", "cake_box", "tray"}        # carried in front of the body with both hands
 
 
 def _prop_hand(p):
+    import actions_more as _AM
+    _r = _AM.prop_hand(p)
+    if _r:
+        return _r
     if p == "phone":
         return '<rect x="-17" y="82" width="34" height="64" rx="8" fill="#2c3245"/><rect x="-12" y="89" width="24" height="46" rx="4" fill="#a9dcff"/><circle cx="0" cy="141" r="2.5" fill="#6a728c"/>'
     if p == "broom":
@@ -337,6 +341,10 @@ def _prop_hand(p):
 
 
 def _prop_front(p):
+    import actions_more as _AM
+    _r = _AM.prop_front(p)
+    if _r:
+        return _r
     if p == "cake_box":
         return ('<rect x="204" y="560" width="152" height="82" rx="8" fill="#fff6f0" stroke="#e8c9c0" stroke-width="4"/>'
                 '<rect x="224" y="574" width="112" height="40" rx="6" fill="#ffd9e2"/><ellipse cx="280" cy="590" rx="30" ry="12" fill="#fff"/><circle cx="280" cy="578" r="7" fill="#e5484d"/>'
@@ -471,6 +479,10 @@ def meal_mouth(tr, T=2.5):
 
 def _act(kind, detail, tr, u, sk):
     """Props + hand targets for an action at tr seconds in (u = 0..1 progress). Returns dict(surface, tools, A, B)."""
+    import actions_more as _AM
+    _x = _AM.act_extra(kind, detail, tr, u, sk)
+    if _x is not None:
+        return _x
     wood, steel = H((176, 128, 84)), H((214, 218, 226))
     if kind == "chop":
         col, shape = VEG.get(detail, VEG["carrot"]); n = min(8, int(u*8.0)); cH = H(col); lH = H(_shade(col, 1.18))
