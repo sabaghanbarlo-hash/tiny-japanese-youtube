@@ -1,3 +1,2 @@
-stories/20270102-shrine-visit.txt 15 30 jp_shrine_preview
-stories/20270107-conveyor-sushi.txt 15 30 jp_sushi_bar_preview
-stories/20270110-aquarium.txt 15 30 jp_aquarium_preview
+story/examples/demo-story-cup-left-behind.txt 15 45 jp_cup_story_part1
+story/examples/demo-story-cup-left-behind.txt 62 45 jp_cup_story_part2

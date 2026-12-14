@@ -1,0 +1,73 @@
+title: The Cup Left Behind
+episode: 4
+scene: inn exterior
+
+[story]
+@weather snow
+@time sunset
+@camera wide
+> a car arrives
+> Haruka holds a suitcase
+> Haruka enters left to 30
+@camera close on Haruka
+> Haruka takes a selfie for 4
+Haruka: ついた！ ゆき、やばい！ | We made it! The snow is crazy! | Tsuita! Yuki, yabai!
+@camera wide
+> Haruka walks to inn
+@scene inn
+Yui: ぜんぜん「いいね」が ふえない… | My likes aren't growing at all... | Zenzen "iine" ga fuenai...
+> Yui walks to 20
+@camera medium on Yui
+> Yui sweeps for 4
+Okami: ゆいちゃん、それも しごとよ。 | Yui, that is work too. | Yui-chan, sore mo shigoto yo.
+@camera two shot
+> Okami types for 6
+> Yui looks worried
+> the door opens
+> Haruka enters left to entrance
+> the door closes
+Haruka: すみません、よやくした はるかです。 | Excuse me, I'm Haruka, I made a reservation. | Sumimasen, yoyaku shita Haruka desu.
+> Okami bows
+Okami: ようこそ。 おかみの きみこです。 | Welcome. I am Kimiko, the innkeeper. | Youkoso. Okami no Kimiko desu.
+> Yui walks to entrance
+Yui: おにもつ、おもちします。 | I'll carry your luggage. | Onimotsu, omochi shimasu.
+> Haruka gives suitcase to Yui
+> Yui holds a suitcase
+@camera close on Haruka
+Haruka: しゃしんを とっても いいですか？ | May I take a photo? | Shashin o tottemo ii desu ka?
+@camera wide
+> Okami nods
+Okami: ええ、どうぞ。 | Yes, go ahead. | Ee, douzo.
+@scene inn room
+Yui: こちらが おへやです。 | This is your room. | Kochira ga oheya desu.
+> Yui pours tea for 5
+> Haruka looks surprised
+Haruka: わあ、ふるくて かわいい！ | Wow, old and cute! | Waa, furukute kawaii!
+@camera close on Yui
+Yui: おちゃを どうぞ。 | Please have some tea. | Ocha o douzo.
+> Yui holds a tray
+@camera two shot
+> Haruka looks confused
+Haruka: あれ？ おちゃが ふたつ…？ | Huh? Two cups of tea...? | Are? Ocha ga futatsu...?
+> Yui looks happy
+Yui: ひとつは のみかけです。 ひとくち、どうぞ。 | One is half-drunk. Please take a sip. | Hitotsu wa nomikake desu. Hitokuchi, douzo.
+@camera close on Haruka
+> Haruka looks worried
+Haruka: ……だれの おちゃ ですか？ | ...Whose tea is it? | ...Dare no ocha desu ka?
+
+[vocab]
+vocab: ようこそ | welcome | youkoso
+example: ようこそ、おこしくださいました。 | Welcome, thank you for coming.
+vocab: のみかけ | half-drunk | nomikake
+example: これは のみかけの おちゃです。 | This is half-drunk tea.
+vocab: おにもつ | luggage | onimotsu
+example: おにもつ、おもちします。 | I'll carry your luggage.
+
+[grammar]
+grammar: Verb て-form + もいいですか | Use this to ask "May I...?"
+example: しゃしんを とっても いいですか？ | May I take a photo?
+example: ここに すわっても いいですか？ | May I sit here?
+
+[quiz]
+quiz: How do you ask "May I take a photo?" | しゃしんを とっても いいですか | しゃしんを とります | しゃしんが すき | A | て-form + もいいですか asks for permission.
+quiz: What does のみかけ describe? | half-drunk | very hot | brand new | A | のみかけ is something already partly drunk.
