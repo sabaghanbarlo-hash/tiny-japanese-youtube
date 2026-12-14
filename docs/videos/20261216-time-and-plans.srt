@@ -1,0 +1,49 @@
+1
+00:00:25,101 --> 00:00:27,857
+いらっしゃいませ。
+Welcome.
+
+2
+00:00:27,957 --> 00:00:31,961
+アレックス、あした なにを する？
+Alex, what are you doing tomorrow?
+
+3
+00:00:32,061 --> 00:00:35,753
+ごぜん じゅうじに がっこうが あります。
+I have school at ten in the morning.
+
+4
+00:00:35,853 --> 00:00:39,785
+がっこうは なんじに おわりますか。
+What time does school finish?
+
+5
+00:00:39,885 --> 00:00:43,025
+ごご さんじに おわります。
+It finishes at three in the afternoon.
+
+6
+00:00:43,125 --> 00:00:47,273
+じゃあ、よじに えいがを みに いこう。
+Then let's go see a movie at four.
+
+7
+00:00:48,673 --> 00:00:53,325
+いいね。 えいがは なんじからですか。
+Nice. What time does the movie start?
+
+8
+00:00:53,425 --> 00:00:56,349
+ごじはんからです。
+It starts at five thirty.
+
+9
+00:00:56,449 --> 00:01:00,045
+それまで ここで コーヒーを のもう。
+Until then let's drink coffee here.
+
+10
+00:01:03,545 --> 00:01:06,805
+あしたが たのしみだね。
+I'm looking forward to tomorrow.
