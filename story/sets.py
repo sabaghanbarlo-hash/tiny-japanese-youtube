@@ -510,3 +510,7 @@ _sets_more4.install()
 # ---- shrine, sushi bar, aquarium, zoo, museum, salon: story/sets_more5.py
 import sets_more5 as _sets_more5
 _sets_more5.install()
+
+# ---- dining tables (coffee shop, restaurant, sushi bar): story/sets_tables.py
+import sets_tables as _sets_tables
+_sets_tables.install()

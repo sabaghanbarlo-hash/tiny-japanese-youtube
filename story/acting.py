@@ -335,6 +335,8 @@ class Stage:
         self.dflt_face = {nm: (1 if self.home[nm] < W / 2 else -1) for nm in L.CHARS}
         mk = lambda: {nm: [] for nm in L.CHARS}
         self.moves, self.vis, self.expr, self.face = mk(), mk(), mk(), mk()
+        self.lanes = mk()                               # (t0, t1) of walks that cross someone: the walker uses the front lane
+        self._ex_order = []
         self.wave, self.hop, self.item, self.eat, self.rides = mk(), mk(), mk(), mk(), mk()
         self.umb = mk()                              # umbrella in hand (separate from the item slot)
         self.pose = mk()                             # (t0, t1, pose name): gestures held with a short ease in / out
@@ -361,6 +363,8 @@ class Stage:
                 for nm in whos:
                     if nm not in seen:
                         seen.add(nm)
+                        if L.CHARS[nm].get("extra"):
+                            self._ex_order.append(nm)
                         if verb == "enter":
                             self.start_vis[nm] = False
                             self.start_x[nm] = self._off(nm, "left" if self.home[nm] < self.W / 2 else "right")
@@ -371,6 +375,9 @@ class Stage:
                 seen.add(sp)
                 if L.CHARS[sp].get("extra"):
                     self.start_vis[sp] = True
+                    self._ex_order.append(sp)
+        import staging as _ST
+        _ST.spread_extras(self)
 
     def _off(self, nm, side):
         return -L.SPRITE_W if side == "left" else self.W + L.SPRITE_W
@@ -549,7 +556,8 @@ class Stage:
                     expr=self._last(self.expr[nm], t, "neutral"), face=face, mirror=(face != self.dflt_face[nm]),
                     item=item, bite=bite, eating=any(a <= t < b for a, b in self.eat[nm]), umb=self._last(self.umb[nm], t, False),
                     pose=self.pose_at(nm, t), back=self._last(self.back[nm], t, False),
-                    act=self.act_at(nm, t), outfit=self.outfit_at(nm, t), poof=self.poof_at(nm, t))
+                    act=self.act_at(nm, t), outfit=self.outfit_at(nm, t), poof=self.poof_at(nm, t),
+                    lane=__import__("staging").lane_at(self, nm, t))
 
     # -- compile directives into keyframes
     def _target(self, nm, arg, t):
@@ -583,9 +591,12 @@ class Stage:
                          f"or a spot of this scene: {spots}")
 
     def _move(self, nm, t, x1, dur=None, speed=SPEED):
+        import staging as _ST
         x0 = self.x_at(nm, t)
+        x1 = _ST.free_x(self, nm, t, x1)               # never end a walk on top of someone
         d = abs(x1 - x0)
         dur = dur or max(0.6, d / speed)
+        _ST.mark_lane(self, nm, t, t + dur, x0, x1)    # a walk through someone runs in the front lane
         self.moves[nm].append((t, t + dur, x0, x1))
         if d > 1:
             self.face[nm].append((t, 1 if x1 > x0 else -1))
@@ -674,7 +685,9 @@ class Stage:
                 dur = max(dur, 0.9)
             elif verb == "eat" and arg.startswith("meal:"):
                 kind_, sec_ = arg[5:].split("|"); secs = float(sec_) if sec_ else 7.5
-                self.act[nm].append((t, t + secs, "meal", kind_)); self.expr[nm].append((t, "happy")); dur = max(dur, 0.8)
+                import staging as _ST
+                wd, ns = _ST.station(self, nm, t, "eat")
+                self.act[nm].append((t + wd, t + wd + secs, "meal", kind_ + ns)); self.expr[nm].append((t + wd, "happy")); dur = max(dur, wd + 0.8)
             elif verb == "eat":
                 it, bite = self.item_at(nm, t)
                 if arg:
@@ -699,10 +712,15 @@ class Stage:
                     self.eat[nm].append((t, t + 1.8)); self.expr[nm].append((t, "happy")); dur = max(dur, 1.8)
             elif verb in ("chop", "stir", "fry"):
                 det, sec_ = arg.split("|"); secs = float(sec_) if sec_ else (5.0 if verb == "fry" else 4.5)
-                self.act[nm].append((t, t + secs, verb, det)); dur = max(dur, 0.8)
+                import staging as _ST
+                wd, ns = _ST.station(self, nm, t, "cook")
+                self.act[nm].append((t + wd, t + wd + secs, verb, det + ns)); dur = max(dur, wd + 0.8)
             elif verb in ("sweep", "wipe", "pour", "type", "selfie"):
                 det, sec_ = arg.split("|"); secs = float(sec_) if sec_ else {"sweep": 5.0, "wipe": 4.5, "pour": 4.6, "type": 6.0, "selfie": 4.8}[verb]
-                self.act[nm].append((t, t + secs, verb, det))
+                import staging as _ST
+                wd, ns = _ST.station(self, nm, t, "work") if verb in ("wipe", "pour", "type") else (0.0, "")
+                self.act[nm].append((t + wd, t + wd + secs, verb, det + ns))
+                dur = max(dur, wd)
                 if verb == "selfie":
                     self.expr[nm].append((t, "happy"))
                 dur = max(dur, 0.8)
@@ -1415,9 +1433,10 @@ def draw_characters(R, fr, seg, i, tt, who, mouth):
         if st["hop"] is not None:
             u, amp = st["hop"]
             bob += amp * math.sin(math.pi * u)
-        y0 = SOLE_Y - (s.height - _sole_pad(nm))           # sprite top when the soles are on the ground
+        y0 = SOLE_Y - (s.height - _sole_pad(nm)) + 34 * st.get("lane", 0.0)    # sprite top when the soles are on the ground (+ front lane)
         lay.append(dict(nm=nm, st=st, s=s, x=int(st["x"] - s.width // 2), y=int(y0 - bob), y0=int(y0),
                         cx=st["x"], mirror=st["mirror"], open=is_open, speaking=speaking))
+    lay.sort(key=lambda e: e["y0"])                       # whoever is closer to the camera is drawn last
     R._lay = {e["nm"]: dict(cx=e["cx"], fy=e["y"] + 0.42 * e["s"].height) for e in lay}      # where the camera aims (face / chest)
     shelters = AT.draw_umbrellas(fr, lay) if rainy else []
     markers = []

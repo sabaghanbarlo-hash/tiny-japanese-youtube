@@ -477,7 +477,7 @@ def meal_mouth(tr, T=2.5):
     return 2 if 0.28 <= ph < 0.40 else (1+int(tr*6) % 2 if 0.40 <= ph < 0.62 else 0)
 
 
-def _act(kind, detail, tr, u, sk):
+def _act_orig(kind, detail, tr, u, sk):
     """Props + hand targets for an action at tr seconds in (u = 0..1 progress). Returns dict(surface, tools, A, B)."""
     import actions_more as _AM
     _x = _AM.act_extra(kind, detail, tr, u, sk)
@@ -616,3 +616,12 @@ def render(name, c, mouth, blink, expr, walk, arm, held, t, w, h, pose=None, pk=
     s = svg(name, c, int(mouth), bool(blink), expr, int(walk), int(arm), bool(held), float(t), w, h, pose, pk, prop, back, act, outfit)
     if s is None: return None
     return Image.open(io.BytesIO(bytes(resvg_py.svg_to_bytes(svg_string=s, width=w, height=h)))).convert("RGBA")
+
+
+def _act(kind, detail, tr, u, sk):
+    """Wrapper: a detail ending in ~ns means the character stands at a real fixture, so the built-in counter / table block is not drawn."""
+    ns = isinstance(detail, str) and detail.endswith("~ns")
+    r = _act_orig(kind, detail[:-3] if ns else detail, tr, u, sk)
+    if ns and isinstance(r, dict):
+        r = dict(r); r["surface"] = ""
+    return r
