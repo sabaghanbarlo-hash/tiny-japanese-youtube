@@ -34,40 +34,68 @@ ACT_CLASS = {"chop": "cook", "stir": "cook", "fry": "cook", "meal": "eat", "wipe
 
 
 def _finals(stage, nm, t):
-    '''Where the others will be standing (their last scheduled position), if they are on stage.'''
-    out = []
+    '''{name: where it will be standing} for the others who are on stage at time t.'''
+    out = {}
     for o in stage.start_x:
-        if o == nm:
-            continue
-        v_final = stage.vis[o][-1][1] if stage.vis[o] else stage.start_vis[o]
-        if not (stage.vis_at(o, t) or v_final):
+        if o == nm or not stage.vis_at(o, t):
             continue
         fx = stage.moves[o][-1][3] if stage.moves[o] else stage.start_x[o]
         if -50 <= fx <= stage.W + 50:
-            out.append(fx)
+            out[o] = fx
     return out
 
 
+def solve(pref, W, g=GAP):
+    '''Positions for people in order, as close as possible to where they want to be, at least g apart, inside the screen.
+    pref: list of (key, x). Returns {key: x}. (Pool-adjacent-violators on x_i - i*g; shrinks g if the room is too small.)'''
+    pref = sorted(pref, key=lambda p: p[1]); n = len(pref)
+    if n == 0:
+        return {}
+    lo, hi = LO, W - HI_PAD
+    if n > 1:
+        g = min(g, (hi - lo) / (n - 1))
+    y = [p[1] - i * g for i, p in enumerate(pref)]
+    blocks = []                                            # [sum, count]
+    for v in y:
+        blocks.append([v, 1])
+        while len(blocks) > 1 and blocks[-2][0] / blocks[-2][1] > blocks[-1][0] / blocks[-1][1]:
+            s2, c2 = blocks.pop(); blocks[-1][0] += s2; blocks[-1][1] += c2
+    ys = []
+    for sm, c in blocks:
+        ys += [sm / c] * c
+    xs = [v + i * g for i, v in enumerate(ys)]
+    if xs[0] < lo:
+        d = lo - xs[0]; xs = [x + d for x in xs]
+    if xs[-1] > hi:
+        d = xs[-1] - hi; xs = [x - d for x in xs]
+    return {pref[i][0]: xs[i] for i in range(n)}
+
+
 def free_x(stage, nm, t, x1):
+    '''Where `nm` should end a walk that was aimed at x1, and which of the others have to step aside to make room: (x, {other: new_x}).'''
     W = stage.W
     if x1 < LO - 1 or x1 > W - HI_PAD + 1:          # walking off screen: leave alone
-        return x1
+        return x1, {}
     others = _finals(stage, nm, t)
     if not others:
-        return x1
+        return x1, {}
+    if all(abs(x1 - fx) >= GAP - 1 for fx in others.values()):
+        return x1, {}
     cur = stage.x_at(nm, t)
-    x = x1
+    x = x1                                            # first try: slide along to a free slot, on the side we came from
     for _ in range(8):
-        near = [fx for fx in others if abs(x - fx) < GAP - 1]
+        near = [fx for fx in others.values() if abs(x - fx) < GAP - 1]
         if not near:
-            return max(LO, min(W - HI_PAD, x))
+            return max(LO, min(W - HI_PAD, x)), {}
         fx = min(near, key=lambda f: abs(x - f))
-        side = 1 if (cur > fx or (cur == fx and x >= fx)) else -1        # stop on the side we came from
+        side = 1 if (cur > fx or (cur == fx and x >= fx)) else -1
         x = fx + side * GAP
         if x < LO or x > W - HI_PAD:
             x = fx - side * GAP
         x = max(LO, min(W - HI_PAD, x))
-    return x
+    pos = solve([(nm, x1)] + list(others.items()), W)   # no free slot: everybody shuffles aside a little
+    shifts = {o: v for o, v in pos.items() if o != nm and abs(v - others[o]) > 25}
+    return pos[nm], shifts
 
 
 def mark_lane(stage, nm, t0, t1, x0, x1):
@@ -97,23 +125,17 @@ def lane_at(stage, nm, t):
 
 
 def spread_extras(stage):
-    '''Extras that start on stage (they speak or act without entering) used to share one spot: spread them around the middle.'''
+    '''People who start on stage (the two leads, plus extras that speak or act without entering) used to be placed independently,
+    so extras all shared the centre. Lay everybody out together: leads near their usual places, extras around the middle.'''
     ex = [nm for nm in getattr(stage, "_ex_order", []) if stage.start_vis.get(nm)]
-    if not ex:
-        return
     W = stage.W
-    n = len(ex)
-    slots = [W / 2 + (i - (n - 1) / 2) * (GAP - 20) for i in range(n)]
-    mains = [stage.start_x[m] for m in stage.start_x if stage.start_vis[m] and m not in ex]
-    for nm, sx in zip(ex, slots):
-        x = sx
-        for _ in range(6):
-            near = [m for m in mains if abs(x - m) < GAP - 60]
-            if not near:
-                break
-            m = min(near, key=lambda a: abs(x - a))
-            x = m + (GAP if x >= m else -GAP)
-        stage.start_x[nm] = max(LO, min(W - HI_PAD, x))
+    pref = [(m, stage.start_x[m]) for m in stage.start_x if stage.start_vis[m] and m not in ex]
+    k = len(ex)
+    pref += [(nm, W / 2 + (i - (k - 1) / 2) * GAP) for i, nm in enumerate(ex)]
+    if len(pref) < 2:
+        return
+    for nm, x in solve(pref, W).items():
+        stage.start_x[nm] = x
 
 
 def station(stage, nm, t, cls):
@@ -127,7 +149,7 @@ def station(stage, nm, t, cls):
     others = _finals(stage, nm, t)
     pick = spots[0]
     for s in spots:
-        if all(abs(lm[s] * stage.W - fx) >= GAP - 1 for fx in others):
+        if all(abs(lm[s] * stage.W - fx) >= GAP - 1 for fx in others.values()):
             pick = s; break
     sx = lm[pick] * stage.W
     wd = 0.0

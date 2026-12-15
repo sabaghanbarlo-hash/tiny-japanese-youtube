@@ -590,10 +590,13 @@ class Stage:
         raise ValueError(f"don't know the place '{arg}' (scene: {self.scene}). Use left, center, right, home, 'next to Alex', a percent, "
                          f"or a spot of this scene: {spots}")
 
-    def _move(self, nm, t, x1, dur=None, speed=SPEED):
+    def _move(self, nm, t, x1, dur=None, speed=SPEED, _noadj=False):
         import staging as _ST
         x0 = self.x_at(nm, t)
-        x1 = _ST.free_x(self, nm, t, x1)               # never end a walk on top of someone
+        if not _noadj:
+            x1, shifts = _ST.free_x(self, nm, t, x1)   # never end a walk on top of someone; if the room is full, the others step aside
+            for o, nx in shifts.items():
+                self._move(o, t, nx, _noadj=True)
         d = abs(x1 - x0)
         dur = dur or max(0.6, d / speed)
         _ST.mark_lane(self, nm, t, t + dur, x0, x1)    # a walk through someone runs in the front lane
