@@ -12,32 +12,34 @@ def check(path):
     with tempfile.TemporaryDirectory() as tmp:
         B = L.build(path, "-12%", True, tmp)
     st = B["stage"]
-    segs = [s for s in B["segs"] if s["kind"] in ("story", "act")]
-    t0, t1 = segs[0]["start"], B["total"]
-    worst, bad_secs, when = 9999, 0.0, 0
-    t = t0
-    while t < t1:
-        vis = [(nm, st.x_at(nm, t)) for nm in L.CHARS if st.vis_at(nm, t) and 0 <= st.x_at(nm, t) <= L.W]
-        for i in range(len(vis)):
-            for j in range(i + 1, len(vis)):
-                if ST.lane_at(st, vis[i][0], t) > 0.5 or ST.lane_at(st, vis[j][0], t) > 0.5:
-                    continue                                   # one of them is passing in the front lane
-                d = abs(vis[i][1] - vis[j][1])
-                if d < worst:
-                    worst, when = d, t - t0
-                if d < 280:
-                    bad_secs += 0.25
-        t += 0.25
+    allsegs = B["segs"]
+    segs = [(sg, (allsegs[k + 1]["start"] if k + 1 < len(allsegs) else B["total"])) for k, sg in enumerate(allsegs) if sg["kind"] in ("story", "act")]
+    t0 = segs[0][0]["start"]
+    worst, bad_secs, when, pair = 9999, 0.0, 0, ""
+    for sg, tend in segs:
+        t = sg["start"]
+        while t < tend:
+            vis = [(nm, st.x_at(nm, t)) for nm in L.CHARS if st.vis_at(nm, t) and 0 <= st.x_at(nm, t) <= L.W]
+            for i in range(len(vis)):
+                for j in range(i + 1, len(vis)):
+                    if ST.lane_at(st, vis[i][0], t) > 0.5 or ST.lane_at(st, vis[j][0], t) > 0.5:
+                        continue                                   # one of them is passing in the front lane
+                    d = abs(vis[i][1] - vis[j][1])
+                    if d < worst:
+                        worst, when, pair = d, t - t0, f"{vis[i][0]}/{vis[j][0]}"
+                    if d < 280:
+                        bad_secs += 0.25
+            t += 0.25
     nofix = []
     for nm in L.CHARS:
         for a, b, kind, det in st.act[nm]:
             if kind in ST.ACT_CLASS and not str(det).endswith("~ns"):
                 nofix.append(f"{nm}:{kind}@{a - t0:.0f}s")
-    return worst, when, bad_secs, nofix
+    return worst, when, bad_secs, nofix, pair
 
 
 if __name__ == "__main__":
     for f in sys.argv[1:]:
-        w, when, bad, nofix = check(f)
+        w, when, bad, nofix, pair = check(f)
         flag = "OK  " if (w >= 280 or bad == 0) and not nofix else "WARN"
-        print(f"{flag} {os.path.basename(f):<46} closest {w:>5.0f}px at {when:>4.0f}s, {bad:>4.1f}s closer than 280px" + (f" | no fixture for: {', '.join(nofix)}" if nofix else ""))
+        print(f"{flag} {os.path.basename(f):<46} closest {w:>5.0f}px ({pair}) at {when:>4.0f}s, {bad:>4.1f}s closer than 280px" + (f" | no fixture for: {', '.join(nofix)}" if nofix else ""))
