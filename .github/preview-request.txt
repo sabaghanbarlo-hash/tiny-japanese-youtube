@@ -1,2 +1,3 @@
-story/examples/demo-story-cup-left-behind.txt 15 45 jp_cup_story_part1
-story/examples/demo-story-cup-left-behind.txt 62 45 jp_cup_story_part2
+stories/20261223-christmas-party-prep.txt 15 40 jp_fix_cooking_at_island
+stories/20261213-ordering-ramen.txt 15 40 jp_fix_eating_at_table
+story/examples/demo-story-cup-left-behind.txt 15 45 jp_fix_story_spacing
