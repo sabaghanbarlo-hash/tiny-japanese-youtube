@@ -104,6 +104,16 @@ Three places are drawn in full detail, with depth (people stand BEHIND the front
 - **Openings:** indoor rich places with a door (apartment, coffee shop, shop, restaurant, station, clinic, school room, sushi bar): use `> the door opens`, then `> Mika enters left to 18` and `& Alex enters left to 82` (Mika on the left, Alex on the right, at least 20% apart), then `> the door closes`. In the kitchen use `kitchen left` and `kitchen right` so both stand behind the island. Outdoor places (market, city park, shrine grounds, japan street) have no door: keep the plain `> Mika enters left` / `& Alex enters right`.
 - **Staff:** in shops, cafes, restaurants, stations and clinics the first spoken line is the staff greeting, which puts them behind the counter at once (Yui unless the script already has its own shopkeeper such as Hana or Ono; never both). For a market stall the vendor is the staff.
 
+# Make it a real story, not a conversation (follow this for every new script)
+The channel is judged against animated shows where everyone is *doing* something all the time. A script where two people stand still and talk is a failure. Write every script like this:
+1. **A small plot.** Every story has a want or a problem, a complication, and an ending hook or twist (a mystery, a surprise, a funny misunderstanding). The lesson (vocabulary and grammar) must come out of the plot, not replace it. Two or three places, 3-4 characters.
+2. **An action for every line.** Never put more than two spoken lines in a row without a direction. Each line should come with a gesture, a move, a prop or a reaction (the listener reacts, the speaker does something). Non-speaking characters keep busy (see Business below).
+3. **Business for everyone.** Staff and guests always have something to do while others talk. New actions you can use: `> Yui sweeps for 4`, `> Okami types for 6`, `> Yui wipes the counter for 3`, `> Yui pours tea for 5`, `> Haruka takes a selfie for 4` (peace sign and flash), `> Haruka holds a suitcase` (rolling suitcase beside her), `> Yui holds a tray`, plus phones, mugs, books, bags, boxes, brooms, cooking (chops, stirs, fries) and eating. Use `for N` to set seconds; the action keeps going while the next line is spoken. Hand things over with `> Haruka gives suitcase to Yui`.
+4. **Movement.** People walk to the place where something happens (`> Yui walks to 20`, `walks to desk`), arrive through doors (`> the door opens`), and use the whole room, not one spot. Staff stand outside the front-layer range when they need to be fully seen (sweeping), and behind it when serving.
+5. **Camera.** Start with `@camera wide` (establishing shot), use `@camera close on <name>` for emotional or funny lines and reveals, `@camera medium on <name>` when someone is busy, `@camera two shot` for dialogue, and go back to `@camera wide` when people move or a new place starts. At least six camera changes per story.
+6. **Open and close like a show.** Open outside (street, exterior) with an arrival (`> a car arrives`, a door opens), cut inside, and end on a hook line in a close-up.
+7. **Short lines.** One idea per line, spoken naturally, the way people really talk.
+
 # Exact format of the last three sections (the studio is strict about this)
 - Every line is ONE line. No numbering, no bullets, no bold, no blank lines inside a section.
 - `[vocab]`: `vocab: word | meaning | romaji` then, on the next line, `example: Japanese | English | romaji`.
@@ -232,6 +242,83 @@ example: ざぶとんを どうぞ。 | Please take a cushion.
 [quiz]
 quiz: What does よやく mean? | reservation | room | tea | A | よやく is a reservation.
 quiz: Which sentence offers tea? | おちゃを どうぞ。 | おちゃを ください。 | おちゃが ない。 | A | どうぞ offers something politely.
+```
+
+# Example 3 (a real story: establishing shot, camera cuts, business for everyone, a twist)
+```
+title: The Cup Left Behind
+episode: 4
+scene: inn exterior
+
+[story]
+@weather snow
+@time sunset
+@camera wide
+> a car arrives
+> Haruka holds a suitcase
+> Haruka enters left to 30
+@camera close on Haruka
+> Haruka takes a selfie for 4
+Haruka: ついた！ ゆき、やばい！ | We made it! The snow is crazy! | Tsuita! Yuki, yabai!
+@camera wide
+> Haruka walks to inn
+@scene inn
+Yui: ぜんぜん「いいね」が ふえない… | My likes aren't growing at all... | Zenzen "iine" ga fuenai...
+> Yui walks to 20
+@camera medium on Yui
+> Yui sweeps for 4
+Okami: ゆいちゃん、それも しごとよ。 | Yui, that is work too. | Yui-chan, sore mo shigoto yo.
+@camera two shot
+> Okami types for 6
+> Yui looks worried
+> the door opens
+> Haruka enters left to entrance
+> the door closes
+Haruka: すみません、よやくした はるかです。 | Excuse me, I'm Haruka, I made a reservation. | Sumimasen, yoyaku shita Haruka desu.
+> Okami bows
+Okami: ようこそ。 おかみの きみこです。 | Welcome. I am Kimiko, the innkeeper. | Youkoso. Okami no Kimiko desu.
+> Yui walks to entrance
+Yui: おにもつ、おもちします。 | I'll carry your luggage. | Onimotsu, omochi shimasu.
+> Haruka gives suitcase to Yui
+> Yui holds a suitcase
+@camera close on Haruka
+Haruka: しゃしんを とっても いいですか？ | May I take a photo? | Shashin o tottemo ii desu ka?
+@camera wide
+> Okami nods
+Okami: ええ、どうぞ。 | Yes, go ahead. | Ee, douzo.
+@scene inn room
+Yui: こちらが おへやです。 | This is your room. | Kochira ga oheya desu.
+> Yui pours tea for 5
+> Haruka looks surprised
+Haruka: わあ、ふるくて かわいい！ | Wow, old and cute! | Waa, furukute kawaii!
+@camera close on Yui
+Yui: おちゃを どうぞ。 | Please have some tea. | Ocha o douzo.
+> Yui holds a tray
+@camera two shot
+> Haruka looks confused
+Haruka: あれ？ おちゃが ふたつ…？ | Huh? Two cups of tea...? | Are? Ocha ga futatsu...?
+> Yui looks happy
+Yui: ひとつは のみかけです。 ひとくち、どうぞ。 | One is half-drunk. Please take a sip. | Hitotsu wa nomikake desu. Hitokuchi, douzo.
+@camera close on Haruka
+> Haruka looks worried
+Haruka: ……だれの おちゃ ですか？ | ...Whose tea is it? | ...Dare no ocha desu ka?
+
+[vocab]
+vocab: ようこそ | welcome | youkoso
+example: ようこそ、おこしくださいました。 | Welcome, thank you for coming.
+vocab: のみかけ | half-drunk | nomikake
+example: これは のみかけの おちゃです。 | This is half-drunk tea.
+vocab: おにもつ | luggage | onimotsu
+example: おにもつ、おもちします。 | I'll carry your luggage.
+
+[grammar]
+grammar: Verb て-form + もいいですか | Use this to ask "May I...?"
+example: しゃしんを とっても いいですか？ | May I take a photo?
+example: ここに すわっても いいですか？ | May I sit here?
+
+[quiz]
+quiz: How do you ask "May I take a photo?" | しゃしんを とっても いいですか | しゃしんを とります | しゃしんが すき | A | て-form + もいいですか asks for permission.
+quiz: What does のみかけ describe? | half-drunk | very hot | brand new | A | のみかけ is something already partly drunk.
 ```
 
 Now wait for my story idea. If it is missing a place, a lesson goal or a length, make a sensible choice instead of asking questions.

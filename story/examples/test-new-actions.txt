@@ -1,0 +1,31 @@
+title: Test of the new actions
+episode: 9
+scene: inn
+
+[story]
+@time day
+Okami: いらっしゃいませ。 | Welcome. | Irasshaimase.
+> Yui sweeps for 4
+> Okami types for 4
+> Yui looks happy
+> Haruka holds a suitcase
+> Haruka enters left to entrance
+> Haruka takes a selfie for 4
+Haruka: やばい！ ゆきが すごい！ | Wow! So much snow! | Yabai! Yuki ga sugoi!
+> Yui wipes the counter for 3
+> Yui pours tea for 4
+Yui: おちゃを どうぞ。 | Please have some tea. | Ocha o douzo.
+> Okami holds a tray
+> Okami walks to stove
+Okami: ごゆっくり どうぞ。 | Please relax. | Goyukkuri douzo.
+
+[vocab]
+vocab: ゆき | snow | yuki
+example: ゆきが ふって いる。 | It is snowing.
+
+[grammar]
+grammar: Noun + を どうぞ | Offer
+example: おちゃを どうぞ。 | Tea, please.
+
+[quiz]
+quiz: What does ゆき mean? | snow | rain | tea | A | ゆき is snow.
