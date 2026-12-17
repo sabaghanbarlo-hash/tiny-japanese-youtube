@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: Asking for Directions (JLPT N5) | Day 17
 scene: japan_street
 
 [story]
+@camera wide
 @scene japan_street
 > Mika enters left
 & Alex enters right
@@ -9,32 +10,53 @@ scene: japan_street
 Alex: ミカ、えきは どこですか。 | Mika, where is the station? | Mika, eki wa doko desu ka.
 > Mika shrugs
 Mika: わからない……。 ひとに きいて みよう。 | I don't know... Let's ask someone. | Wakaranai... Hito ni kiite miyou.
+> Alex nods
 > Sakamoto enters left
 & Sakamoto holds a broom
+> Alex bows
 Alex: すみません、えきは どこですか。 | Excuse me, where is the station? | Sumimasen, eki wa doko desu ka.
+@camera close on Sakamoto
 Sakamoto: えきですか。 まっすぐ いって ください。 | The station? Please go straight. | Eki desu ka. Massugu itte kudasai.
+> Alex nods
 > Sakamoto points right
+@camera two shot
 Sakamoto: あの しろい ビルの ところを みぎに まがって ください。 | Turn right at that white building. | Ano shiroi biru no tokoro o migi ni magatte kudasai.
 > Alex nods
+@camera close on Alex
 Alex: まっすぐ いって、みぎですね。 | Straight, then right. Right? | Massugu itte, migi desu ne.
+> Mika nods
+@camera two shot
+> Sakamoto points
 Sakamoto: そうです。 ここから あるいて ごふんぐらいです。 | That's right. It's about five minutes on foot. | Sou desu. Koko kara aruite gofun gurai desu.
 > Mika looks curious
+@camera close on Mika
 Mika: とおいですか。 | Is it far? | Tooi desu ka.
+> Alex nods
+@camera two shot
 Sakamoto: いいえ、ちかいですよ。 | No, it's close. | Iie, chikai desu yo.
 > Alex looks curious
+@camera close on Alex
 Alex: あの、ゆうびんきょくも ちかいですか。 | Um, is the post office close too? | Ano, yuubinkyoku mo chikai desu ka.
+> Mika nods
 > Sakamoto points right
+@camera two shot
 Sakamoto: ゆうびんきょくは ひだりです。 えきの となりです。 | The post office is on the left, next to the station. | Yuubinkyoku wa hidari desu. Eki no tonari desu.
 > Mika bows
 Mika: ありがとうございます！ たすかりました。 | Thank you! That helped a lot. | Arigatou gozaimasu! Tasukarimashita.
+> Alex looks happy
 > Sakamoto nods
 Sakamoto: きを つけて。 | Take care. | Ki o tsukete.
 > Sakamoto exits left
 > both walk to 80
 > Alex looks happy
+@camera wide
 Alex: あっ、しろい ビルだ！ ここを みぎだね。 | Oh, the white building! Right here. | A, shiroi biru da! Koko o migi da ne.
 > Mika cheers
+@camera close on Mika
 Mika: ほんとうだ！ えきが みえる！ | Yes! I can see the station! | Hontou da! Eki ga mieru!
+@camera wide
+> Mika waves
+> both exit right
 
 [vocab]
 vocab: まっすぐ | straight | massugu

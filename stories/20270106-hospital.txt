@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: At the Hospital (JLPT N5) | Day 27
 scene: clinic
 
 [story]
+@camera wide
 @scene clinic
 > the door opens
 > Mika enters left to 18
@@ -11,15 +12,26 @@ scene: clinic
 > Alex looks sad
 Hana: おなまえを おねがいします。 | Your name, please. | Onamae o onegaishimasu.
 Alex: アレックスです。 | It's Alex. | Arekkusu desu.
+> Mika nods
+@camera two shot
 Hana: きょうは どうしましたか。 | What's the matter today? | Kyou wa dou shimashita ka.
 Alex: おなかが いたいです。 きのうの よるから です。 | My stomach hurts. Since last night. | Onaka ga itai desu. Kinou no yoru kara desu.
+> Mika nods
 > Hana looks thinking
 Hana: ねつは ありますか。 | Do you have a fever? | Netsu wa arimasu ka.
 Alex: いいえ、ありません。 | No, I don't. | Iie, arimasen.
+> Mika nods
 Hana: ほけんしょうを みせて ください。 | Please show your insurance card. | Hokenshou o misete kudasai.
 > Alex shows
+@camera medium on Hana
 Hana: ありがとうございます。 では、こちらで おまちください。 | Thank you. Please wait over here. | Arigatou gozaimasu. Dewa, kochira de omachi kudasai.
+@camera close on Mika
 Mika: だいじょうぶ、すぐ よく なるよ。 | It's okay, you'll feel better soon. | Daijoubu, sugu yoku naru yo.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: おなか | stomach | onaka

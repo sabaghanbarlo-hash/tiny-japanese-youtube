@@ -2,21 +2,31 @@ title: Japanese Conversation Practice: Talking About the Weather (JLPT N5) | Day
 scene: japan_street
 
 [story]
+@camera wide
 @scene japan_street
 > Mika enters left
 & Alex enters right
 Mika: きょうは ずいぶん さむいね。 | It's very cold today. | Kyou wa zuibun samui ne.
 Alex: ほんとうに。 ゆきが ふるかもしれない。 | Really. It might snow. | Hontou ni. Yuki ga furu kamoshirenai.
 > Mika holds a mug
+@camera two shot
 Mika: あたたかい ココアを のんで いるよ。 | I'm drinking warm cocoa. | Atatakai kokoa o nonde iru yo.
 > Mika drinks
 Alex: いいな。 ぼくも のみたい。 | Nice. I want some too. | Ii na. Boku mo nomitai.
+> Mika nods
 Mika: てんきよほうでは、あしたは ゆきだって。 | The forecast says snow tomorrow. | Tenki yohou de wa, ashita wa yuki datte.
+@camera close on Alex
 Alex: ほんとう？ じゃあ、あたたかい ふくを きよう。 | Really? Then let's wear warm clothes. | Hontou? Jaa, atatakai fuku o kiyou.
+> Mika looks surprised
 > Alex puts on a blue coat
+@camera close on Mika
 Mika: そのコート、あたたかそう！ | That coat looks warm! | Sono kooto, atatakasou!
 Alex: うん、きのう かったんだ。 | Yeah, I bought it yesterday. | Un, kinou katta n da.
+> Mika nods
 Mika: バスが きたよ。 のろう。 | The bus is here. Let's get on. | Basu ga kita yo. Norou.
+@camera wide
+> Mika waves
+> both exit right
 
 [vocab]
 vocab: さむい | cold | samui

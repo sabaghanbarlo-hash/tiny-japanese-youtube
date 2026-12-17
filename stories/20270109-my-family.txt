@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: Talking About Your Family (JLPT N5) | Day
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Mika enters left to 18
@@ -10,13 +11,23 @@ scene: apartment
 > Sakamoto enters left
 Sakamoto: アレックスさんの ごかぞくは なんにんですか。 | Alex, how many people are in your family? | Arekkusu-san no gokazoku wa nannin desu ka.
 Alex: よにんです。 ちちと ははと いもうとが います。 | Four. My father, mother and younger sister. | Yonin desu. Chichi to haha to imouto ga imasu.
+> Mika nods
+@camera two shot
 Sakamoto: いもうとさんは なんさいですか。 | How old is your sister? | Imoutosan wa nansai desu ka.
 Alex: じゅうごさいです。 | She's fifteen. | Juugosai desu.
+> Mika nods
 Mika: わたしの かぞくは ごにんです。 あにも います。 | My family has five people. I have an older brother too. | Watashi no kazoku wa gonin desu. Ani mo imasu.
 Sakamoto: にぎやかですね。 | How lively. | Nigiyaka desu ne.
+> Mika nods
 > Sakamoto laughs
 Alex: さかもとさんの ごかぞくは？ | And your family, Mr. Sakamoto? | Sakamoto-san no gokazoku wa?
+@camera close on Sakamoto
 Sakamoto: わたしは ねこと ふたりぐらしです。 | I live with my cat, just the two of us. | Watashi wa neko to futarigurashi desu.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: かぞく | family | kazoku

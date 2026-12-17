@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: Making Mochi (JLPT N5) | Day 19
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Mika enters left to kitchen left
@@ -9,16 +10,31 @@ scene: apartment
 > the door closes
 > Ono enters right
 Ono: きょうは もちつきを しましょう。 | Today let's make mochi. | Kyou wa mochitsuki o shimashou.
+@camera close on Alex
 Alex: もちは どうやって つくりますか。 | How do you make mochi? | Mochi wa douyatte tsukurimasu ka.
+> Mika nods
+@camera two shot
 Ono: まず、もちごめを むします。 | First, steam the sticky rice. | Mazu, mochigome o mushimasu.
 > Ono stirs the porridge for 6
+@camera close on Mika
 Mika: ほかほかで おいしそう！ | Steaming hot and delicious-looking! | Hokahoka de oishisou!
+> Alex looks happy
+@camera two shot
+> Ono points
 Ono: つぎに、これを うすに いれて、つきます。 | Next, put it in the mortar and pound it. | Tsugi ni, kore o usu ni irete, tsukimasu.
 Alex: ぼくも やって みたい！ | I want to try too! | Boku mo yatte mitai!
+> Mika looks happy
 Ono: どうぞ。 ゆっくり、リズムよく ね。 | Go ahead. Slowly, with a rhythm. | Douzo. Yukkuri, rizumu yoku ne.
 > Alex looks excited
 Alex: よいしょ、よいしょ！ | Heave-ho, heave-ho! | Yoisho, yoisho!
+> Mika looks happy
+@camera close on Mika
 Mika: じょうず、じょうず！ | Great, great! | Jouzu, jouzu!
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: もち | mochi (rice cake) | mochi

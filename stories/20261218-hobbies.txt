@@ -2,23 +2,35 @@ title: Japanese Conversation Practice: Talking About Your Hobbies (JLPT N5) | Da
 scene: city_park
 
 [story]
+@camera wide
 @scene city_park
 > Mika enters left
 & Alex enters right
 > Sakamoto enters left
 Sakamoto: こんにちは。 いい てんきですね。 | Hello. Nice weather. | Konnichiwa. Ii tenki desu ne.
 Alex: こんにちは、さかもとさん。 | Hello, Mr. Sakamoto. | Konnichiwa, Sakamoto-san.
+> Mika nods
+@camera two shot
 Sakamoto: アレックスさんの しゅみは なんですか。 | Alex, what is your hobby? | Arekkusu-san no shumi wa nan desu ka.
 > Alex looks happy
 Alex: ぼくの しゅみは ギターです。 | My hobby is guitar. | Boku no shumi wa gitaa desu.
+> Mika nods
 Mika: わたしは りょうりが すきです。 | I like cooking. | Watashi wa ryouri ga suki desu.
 Sakamoto: ほう、いいですね。 わたしは さんぽが すきです。 | Oh, nice. I like walking. | Hou, ii desu ne. Watashi wa sanpo ga suki desu.
+> Mika nods
 Alex: まいにち あるきますか。 | Do you walk every day? | Mainichi arukimasu ka.
 Sakamoto: はい、あさと ばんに あるきます。 | Yes, in the morning and the evening. | Hai, asa to ban ni arukimasu.
+> Alex nods
 > Sakamoto laughs
+> Mika cheers
 Mika: すごい！ わたしは うんどうが にがてです。 | Wow! I'm not good at sports. | Sugoi! Watashi wa undou ga nigate desu.
 Alex: じゃあ、こんど いっしょに さんぽしましょう。 | Then let's take a walk together sometime. | Jaa, kondo issho ni sanpo shimashou.
+> Mika nods
+@camera close on Sakamoto
 Sakamoto: いいですね。 たのしみに しています。 | Sounds good. I'm looking forward to it. | Ii desu ne. Tanoshimi ni shite imasu.
+@camera wide
+> Mika waves
+> both exit right
 
 [vocab]
 vocab: しゅみ | hobby | shumi

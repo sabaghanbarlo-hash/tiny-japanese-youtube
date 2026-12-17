@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: Shopping at a Supermarket (JLPT N5) | Day
 scene: shop
 
 [story]
+@camera wide
 @scene shop
 > the door opens
 > Mika enters left to 18
@@ -10,18 +11,38 @@ scene: shop
 & Alex enters right
 Mika: きょうの ばんごはんは なににする？ | What shall we have for dinner tonight? | Kyou no bangohan wa nani ni suru?
 Alex: カレーが いいな。 | Curry sounds good. | Karee ga ii na.
+> Mika nods
+@camera two shot
 Mika: じゃあ、にんじんと たまねぎを かおう。 | Then let's buy carrots and onions. | Jaa, ninjin to tamanegi o kaou.
 > Hana enters right
+@camera wide
+> Alex bows
 Alex: すみません、にくは どこに ありますか。 | Excuse me, where is the meat? | Sumimasen, niku wa doko ni arimasu ka.
+> Mika nods
+@camera two shot
+> Hana points
 Hana: おにくは あちらの れいぞうこです。 | The meat is in the refrigerator case over there. | Oniku wa achira no reizouko desu.
 Mika: とりにくを にひゃく グラム ください。 | Two hundred grams of chicken, please. | Toriniku o nihyaku guramu kudasai.
+> Alex nods
 > Hana shows
 Hana: はい、どうぞ。 | Here you are. | Hai, douzo.
+@camera close on Alex
 Alex: これは いくらですか。 | How much is this? | Kore wa ikura desu ka.
+> Mika nods
+@camera two shot
 Hana: ごひゃくえんです。 きょうは とくばいですよ。 | It's 500 yen. It's on special today. | Gohyaku en desu. Kyou wa tokubai desu yo.
+@camera close on Mika
 Mika: やすい！ ふたつ ください。 | Cheap! Two, please. | Yasui! Futatsu kudasai.
+> Alex looks happy
+@camera two shot
 Hana: ふくろは いりますか。 | Do you need a bag? | Fukuro wa irimasu ka.
+@camera close on Mika
 Mika: いいえ、じぶんの ふくろが あります。 | No, I have my own bag. | Iie, jibun no fukuro ga arimasu.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: にく | meat | niku

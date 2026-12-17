@@ -1,27 +1,51 @@
 title: Japanese Conversation Practice: Telling the Time and Making Plans (JLPT N5) | Day 6
-scene: coffee_shop
+scene: japan_street
 
 [story]
+@camera wide
+> a car arrives
+> Mika enters left to 18
+& Alex enters left to 82
+Mika: ここだよ！ | Here it is! | Koko da yo!
+> both exit left
 @scene coffee_shop
+@camera two shot
+Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > the door opens
 > Mika enters left to 18
 & Alex enters left to 82
 > the door closes
-Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
+@camera wide
 Mika: アレックス、あした なにを する？ | Alex, what are you doing tomorrow? | Arekkusu, ashita nani o suru?
+> Alex nods
+> Yui wipes the counter for 4
+@camera two shot
 Alex: ごぜん じゅうじに がっこうが あります。 | I have school at ten in the morning. | Gozen juuji ni gakkou ga arimasu.
+@camera close on Mika
 Mika: がっこうは なんじに おわりますか。 | What time does school finish? | Gakkou wa nanji ni owarimasu ka.
+> Alex nods
+@camera two shot
 Alex: ごご さんじに おわります。 | It finishes at three in the afternoon. | Gogo sanji ni owarimasu.
+> Yui pours tea for 5
 Mika: じゃあ、よじに えいがを みに いこう。 | Then let's go see a movie at four. | Jaa, yoji ni eiga o mi ni ikou.
 > Alex looks thinking
 Alex: いいね。 えいがは なんじからですか。 | Nice. What time does the movie start? | Ii ne. Eiga wa nanji kara desu ka.
 Mika: ごじはんからです。 | It starts at five thirty. | Gojihan kara desu.
+> Alex nods
+> Yui types for 5
+> Alex points
 Alex: それまで ここで コーヒーを のもう。 | Until then let's drink coffee here. | Soremade koko de koohii o nomou.
 > Mika holds a mug
 > Alex holds a mug
 > Mika drinks
 > Alex drinks
+@camera close on Mika
 Mika: あしたが たのしみだね。 | I'm looking forward to tomorrow. | Ashita ga tanoshimi da ne.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: ごぜん | morning (a.m.) | gozen

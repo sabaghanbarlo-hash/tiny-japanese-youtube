@@ -2,22 +2,37 @@ title: Japanese Conversation Practice: Buying a Christmas Cake (JLPT N5) | Day 1
 scene: market
 
 [story]
+@camera wide
 @scene market
 > Mika enters left
 & Alex enters right
 > Ono enters right
 Ono: いらっしゃい！ クリスマスケーキは いかがですか。 | Welcome! How about a Christmas cake? | Irasshai! Kurisumasu keeki wa ikaga desu ka.
+@camera close on Alex
 Alex: いちごの ケーキは ありますか。 | Do you have a strawberry cake? | Ichigo no keeki wa arimasu ka.
+> Mika nods
+@camera two shot
 Ono: はい。 ごごうと ろくごうが あります。 | Yes. We have size 5 and size 6. | Hai. Gogou to rokugou ga arimasu.
+@camera close on Mika
 Mika: ごにんで たべます。 どちらが いいですか。 | Five people will eat it. Which is better? | Gonin de tabemasu. Dochira ga ii desu ka.
+> Alex nods
+@camera two shot
 Ono: ろくごうが いいですよ。 | Size 6 is good. | Rokugou ga ii desu yo.
 Alex: じゃあ、ろくごうを ください。 | Then, size 6, please. | Jaa, rokugou o kudasai.
+> Mika nods
 Ono: さんぜんごひゃくえんです。 | It's 3,500 yen. | Sanzen gohyaku en desu.
 > Ono shows
 > Alex holds a cake
+@camera medium on Ono
 Ono: はこに いれました。 メリークリスマス！ | I've put it in a box. Merry Christmas! | Hako ni iremashita. Meri kurisumasu!
+@camera two shot
+> Mika bows
 Mika: メリークリスマス！ ありがとうございます。 | Merry Christmas! Thank you. | Meri kurisumasu! Arigatou gozaimasu.
+@camera close on Alex
 Alex: あしたの パーティーが たのしみだね。 | I'm looking forward to tomorrow's party. | Ashita no paatii ga tanoshimi da ne.
+@camera wide
+> Mika waves
+> both exit right
 
 [vocab]
 vocab: いちご | strawberry | ichigo

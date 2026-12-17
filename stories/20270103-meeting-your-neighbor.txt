@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: Meeting Your Neighbor (JLPT N5) | Day 24
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Mika enters left to 18
@@ -11,13 +12,17 @@ scene: apartment
 > Alex looks worried
 Alex: ここが となりの さかもとさんの いえだね。 | This is our neighbor Mr. Sakamoto's home. | Koko ga tonari no Sakamoto-san no ie da ne.
 Mika: ちょっと きんちょうするね。 | I'm a little nervous. | Chotto kinchou suru ne.
+> Alex nods
 > Sakamoto enters left
 Sakamoto: はい、どちらさまですか。 | Yes, who is it? | Hai, dochira-sama desu ka.
 > Alex bows
 Alex: はじめまして。 となりに ひっこして きた アレックスです。 | Nice to meet you. I'm Alex, who just moved in next door. | Hajimemashite. Tonari ni hikkoshite kita Arekkusu desu.
+> Mika nods
+@camera two shot
 Alex: アメリカから きました。 どうぞ よろしく おねがいします。 | I came from America. Pleased to meet you. | Amerika kara kimashita. Douzo yoroshiku onegaishimasu.
 > Mika bows
 Mika: わたしは ミカです。 これ、つまらない ものですが、どうぞ。 | I'm Mika. This is just a small gift, please. | Watashi wa Mika desu. Kore, tsumaranai mono desu ga, douzo.
+> Alex nods
 > Mika shows
 > Sakamoto looks surprised
 Sakamoto: これは ごていねいに。 ありがとうございます。 | How thoughtful. Thank you very much. | Kore wa goteinei ni. Arigatou gozaimasu.
@@ -34,8 +39,15 @@ Sakamoto: アレックスさんは にほんごが じょうずですね。 | Al
 Alex: いいえ、まだまだです。 | No, I still have a long way to go. | Iie, mada mada desu.
 > Sakamoto laughs
 Sakamoto: ははは。 わからない ことが あったら、いつでも きいて ください。 | Haha. If there's anything you don't understand, ask me anytime. | Hahaha. Wakaranai koto ga attara, itsu demo kiite kudasai.
+> Alex nods
 > Mika bows
+@camera close on Mika
 Mika: ありがとうございます。 これから おせわに なります。 | Thank you. I'll be in your care from now on. | Arigatou gozaimasu. Korekara osewa ni narimasu.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: はじめまして | nice to meet you | hajimemashite
