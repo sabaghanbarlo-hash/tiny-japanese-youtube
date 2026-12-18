@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: Buying Souvenirs (JLPT N5) | Day 16
 scene: shop
 
 [story]
+@camera wide
 @scene shop
 > the door opens
 > Mika enters left to 18
@@ -9,16 +10,31 @@ scene: shop
 > the door closes
 > Hana enters right
 Alex: すみません、おみやげに いい ものは ありますか。 | Excuse me, do you have anything good for souvenirs? | Sumimasen, omiyage ni ii mono wa arimasu ka.
+@camera medium on Hana
 Hana: この おかしが ゆうめいですよ。 | These sweets are famous. | Kono okashi ga yuumei desu yo.
+> Alex nods
 > Hana shows
+@camera two shot
 Mika: おいしそう！ いくつ はいって いますか。 | Looks delicious! How many are in it? | Oishisou! Ikutsu haitte imasu ka.
 Hana: じゅっこ はいって います。 | There are ten. | Jukko haitte imasu.
+> Mika nods
 Alex: じゃあ、みっつ ください。 | Then three, please. | Jaa, mittsu kudasai.
+@camera close on Hana
 Hana: プレゼントようですか。 | Is it for a gift? | Purezento you desu ka.
+> Alex nods
+@camera two shot
 Alex: はい、おねがいします。 | Yes, please. | Hai, onegaishimasu.
 > Alex holds a bag
+@camera medium on Hana
 Hana: ふくろに いれますね。 ぜんぶで さんぜんえんです。 | I'll put them in a bag. The total is 3,000 yen. | Fukuro ni iremasu ne. Zenbu de sanzen en desu.
+> Alex nods
+@camera close on Mika
 Mika: ともだちが よろこぶね。 | Our friends will be happy. | Tomodachi ga yorokobu ne.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: おみやげ | souvenir | omiyage

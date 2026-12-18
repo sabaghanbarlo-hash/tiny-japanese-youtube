@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: At the Post Office (JLPT N5) | Day 11
 scene: shop
 
 [story]
+@camera wide
 @scene shop
 > the door opens
 > Mika enters left to 18
@@ -11,15 +12,28 @@ scene: shop
 > Hana enters right
 Hana: いらっしゃいませ。 | Welcome. | Irasshaimase.
 Mika: この にもつを アメリカまで おくりたいです。 | I'd like to send this package to America. | Kono nimotsu o Amerika made okuritai desu.
+> Alex nods
+@camera two shot
 Hana: ふなびんと こうくうびんが ありますが。 | We have surface mail and air mail. | Funabin to koukuubin ga arimasu ga.
+@camera close on Alex
 Alex: こうくうびんは いくらですか。 | How much is air mail? | Koukuubin wa ikura desu ka.
+> Mika nods
+@camera two shot
 Hana: ごせんえんです。 いっしゅうかんぐらいで つきます。 | 5,000 yen. It arrives in about a week. | Gosen en desu. Isshuukan gurai de tsukimasu.
 Mika: じゃあ、こうくうびんで おねがいします。 | Then air mail, please. | Jaa, koukuubin de onegaishimasu.
+> Alex nods
 > Hana shows
 Hana: こちらに じゅうしょを かいて ください。 | Please write the address here. | Kochira ni juusho o kaite kudasai.
 Alex: きってを ごまい ください。 | Five stamps, please. | Kitte o gomai kudasai.
+> Mika nods
 Hana: はい、どうぞ。 | Here you go. | Hai, douzo.
+@camera close on Mika
 Mika: クリスマスカードも おくります。 | I'll send a Christmas card too. | Kurisumasu kaado mo okurimasu.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: にもつ | package | nimotsu

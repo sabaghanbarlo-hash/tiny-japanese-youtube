@@ -2,23 +2,35 @@ title: Japanese Conversation Practice: Buying New Year Groceries (JLPT N5) | Day
 scene: market
 
 [story]
+@camera wide
 @scene market
 > Mika enters left
 & Alex enters right
 > Ono enters right
 Ono: いらっしゃい！ おしょうがつの ざいりょうは いかがですか。 | Welcome! How about ingredients for New Year? | Irasshai! Oshougatsu no zairyou wa ikaga desu ka.
 Mika: かまぼこと くろまめを ください。 | Kamaboko and black beans, please. | Kamaboko to kuromame o kudasai.
+> Alex nods
+@camera two shot
 Ono: はい、どうぞ。 みかんも やすいですよ。 | Here you go. The mandarin oranges are cheap too. | Hai, douzo. Mikan mo yasui desu yo.
 > Ono shows
 Alex: じゃあ、みかんを いつつ ください。 | Then five mandarin oranges, please. | Jaa, mikan o itsutsu kudasai.
+> Mika nods
 Ono: ぜんぶで ごひゃくえんです。 | The total is 500 yen. | Zenbu de gohyaku en desu.
 > Alex holds an orange
+@camera close on Alex
 Alex: ありがとう。 ここで ひとつ たべても いいですか。 | Thanks. May I eat one here? | Arigatou. Koko de hitotsu tabete mo ii desu ka.
+> Mika nods
+@camera two shot
 Ono: どうぞ、どうぞ。 | Please do. | Douzo, douzo.
 > Alex eats an orange
 > wait 4
 Alex: あまい！ | Sweet! | Amai!
+> Mika looks happy
+@camera close on Mika
 Mika: よい おとしを おむかえください。 | Have a good new year. | Yoi otoshi o omukae kudasai.
+@camera wide
+> Mika waves
+> both exit right
 
 [vocab]
 vocab: おしょうがつ | New Year | oshougatsu

@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: New Year's Eve Soba (JLPT N5) | Day 21
 scene: restaurant
 
 [story]
+@camera wide
 @scene restaurant
 > the door opens
 > Mika enters left to 18
@@ -10,17 +11,32 @@ scene: restaurant
 > Ono enters right
 Ono: いらっしゃいませ。 としこしそばですか。 | Welcome. Toshikoshi soba? | Irasshaimase. Toshikoshi soba desu ka.
 Alex: はい、ふたつ おねがいします。 | Yes, two, please. | Hai, futatsu onegaishimasu.
+> Mika nods
+> Ono wipes the counter for 4
+@camera two shot
 Mika: としこしそばは どうして たべますか。 | Why do we eat toshikoshi soba? | Toshikoshi soba wa doushite tabemasu ka.
 Ono: そばのように ながく いきられますように、という いみです。 | It means we hope to live long like soba. | Soba no you ni nagaku ikiraremasu you ni, to iu imi desu.
+> Mika nods
 Alex: なるほど！ | I see! | Naruhodo!
 > Ono shows
 Ono: おまたせしました。 | Sorry to keep you waiting. | Omatase shimashita.
 > Mika eats ramen for 8
 > Alex eats ramen for 8
+@camera close on Mika
 Mika: いただきます！ | Let's eat! | Itadakimasu!
+> Ono stirs soup for 5
 Alex: あたたかくて おいしい！ | Warm and delicious! | Atatakakute oishii!
+> Mika looks happy
+@camera two shot
 Ono: よい おとしを！ | Have a good new year! | Yoi otoshi o!
+@camera close on Mika
+> Mika bows
 Mika: ことしも ありがとうございました。 | Thank you for this year too. | Kotoshi mo arigatou gozaimashita.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: そば | soba noodles | soba

@@ -2,21 +2,30 @@ title: Japanese Conversation Practice: Visiting a Shrine (JLPT N5) | Day 23
 scene: shrine_grounds
 
 [story]
+@camera wide
 @scene shrine_grounds
 > Mika enters left
 & Alex enters right
 Alex: ひとが おおいね！ | There are so many people! | Hito ga ooi ne!
 Mika: はつもうでだから。 まず、てを あらおう。 | It's the first shrine visit of the year. First let's wash our hands. | Hatsumoude da kara. Mazu, te o araou.
 > Alex looks curious
+@camera two shot
 Alex: どうやって おまいりしますか。 | How do we pray? | Douyatte omairi shimasu ka.
 Mika: おさいせんを いれて、にれい、にはく、いちれい。 | Put in a coin, bow twice, clap twice, bow once. | Osaisen o irete, nirei, nihaku, ichirei.
 > Mika bows
 > Alex bows
 Alex: ねがいごとは なに？ | What's your wish? | Negaigoto wa nani?
+@camera close on Mika
 Mika: ひみつ！ アレックスは？ | Secret! And you? | Himitsu! Arekkusu wa?
+> Alex looks happy
+@camera two shot
 Alex: にほんごが じょうずに なりますように。 | May my Japanese get better. | Nihongo ga jouzu ni narimasu you ni.
 > Mika laughs
+@camera close on Mika
 Mika: きっと なれるよ。 おみくじも ひこう。 | You surely will. Let's draw a fortune too. | Kitto nareru yo. Omikuji mo hikou.
+@camera wide
+> Mika waves
+> both exit right
 
 [vocab]
 vocab: おまいり | worship / visit | omairi

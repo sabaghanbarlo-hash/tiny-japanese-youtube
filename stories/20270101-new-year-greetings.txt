@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: Happy New Year Greetings (JLPT N5) | Day 
 scene: japan_street
 
 [story]
+@camera wide
 @scene japan_street
 > Mika enters left
 & Alex enters right
@@ -10,14 +11,22 @@ scene: japan_street
 Sakamoto: あけまして おめでとうございます。 | Happy New Year. | Akemashite omedetou gozaimasu.
 > Mika bows
 Mika: あけまして おめでとうございます。 ことしも よろしく おねがいします。 | Happy New Year. Please treat me well this year too. | Akemashite omedetou gozaimasu. Kotoshi mo yoroshiku onegaishimasu.
+> Alex nods
+@camera two shot
 Alex: ぼくも ことしも よろしく おねがいします。 | Me too. Please treat me well this year as well. | Boku mo kotoshi mo yoroshiku onegaishimasu.
 Sakamoto: アレックスさんは にほんで はじめての おしょうがつですね。 | Alex, this is your first New Year in Japan. | Arekkusu-san wa Nihon de hajimete no oshougatsu desu ne.
+> Alex nods
 Alex: はい。 とても たのしみです。 | Yes. I'm really looking forward to it. | Hai. Totemo tanoshimi desu.
 Sakamoto: これ、おとしだまです。 | This is otoshidama (New Year money). | Kore, otoshidama desu.
+> Alex nods
 > Sakamoto shows
 Alex: えっ、ぼくに ですか？ | What, for me? | E, boku ni desu ka?
+@camera close on Sakamoto
 Sakamoto: はい。 ことしも いい としに なりますように。 | Yes. May this be a good year. | Hai. Kotoshi mo ii toshi ni narimasu you ni.
 > Alex bows
+@camera wide
+> Mika waves
+> both exit right
 
 [vocab]
 vocab: あけまして おめでとうございます | Happy New Year | akemashite omedetou gozaimasu

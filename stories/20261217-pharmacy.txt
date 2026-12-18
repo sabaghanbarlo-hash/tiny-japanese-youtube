@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: At the Pharmacy (JLPT N5) | Day 7
 scene: shop
 
 [story]
+@camera wide
 @scene shop
 > the door opens
 > Mika enters left to 18
@@ -11,17 +12,31 @@ scene: shop
 > Alex looks sad
 Hana: いらっしゃいませ。 どうしましたか。 | Welcome. What's wrong? | Irasshaimase. Dou shimashita ka.
 Alex: あたまが いたいです。 それから、のども いたいです。 | I have a headache. And my throat hurts too. | Atama ga itai desu. Sorekara, nodo mo itai desu.
+> Mika nods
+@camera two shot
 Hana: ねつは ありますか。 | Do you have a fever? | Netsu wa arimasu ka.
 Alex: すこし あります。 | A little. | Sukoshi arimasu.
+> Mika nods
 > Hana thinks
 Hana: では、この くすりを どうぞ。 | Then please take this medicine. | Dewa, kono kusuri o douzo.
 > Hana shows
 Hana: しょくごに のんで ください。 | Please take it after meals. | Shokugo ni nonde kudasai.
 Mika: いちにちに なんかい のみますか。 | How many times a day should he take it? | Ichinichi ni nankai nomimasu ka.
+@camera medium on Hana
 Hana: いちにちに さんかいです。 | Three times a day. | Ichinichi ni sankai desu.
+> Mika nods
+@camera two shot
+> Alex bows
 Alex: ありがとうございます。 いくらですか。 | Thank you. How much is it? | Arigatou gozaimasu. Ikura desu ka.
 Hana: せんにひゃくえんです。 おだいじに。 | It's 1,200 yen. Take care. | Sen nihyaku en desu. Odaijini.
+> Alex nods
+@camera close on Mika
 Mika: ゆっくり やすんでね。 | Rest well. | Yukkuri yasunde ne.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: くすり | medicine | kusuri

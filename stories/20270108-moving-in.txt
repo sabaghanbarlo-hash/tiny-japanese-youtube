@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: Moving Into a New Room (JLPT N5) | Day 29
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Mika enters left to 18
@@ -9,13 +10,26 @@ scene: apartment
 > Mika holds a box
 & Alex enters right
 Alex: ひっこしが やっと おわったね。 | The move is finally over. | Hikkoshi ga yatto owatta ne.
+@camera close on Mika
 Mika: この はこは どこに おきますか。 | Where should I put this box? | Kono hako wa doko ni okimasu ka.
+> Alex nods
+@camera two shot
 Alex: つくえの うえに おいて ください。 | Please put it on the desk. | Tsukue no ue ni oite kudasai.
 > Mika shows
 Mika: ベッドは あの かべの ちかくに しよう。 | Let's put the bed near that wall. | Beddo wa ano kabe no chikaku ni shiyou.
+> Alex nods
+> Alex cheers
 Alex: いいね。 テーブルは まどの よこに おこう。 | Good. Let's put the table beside the window. | Ii ne. Teeburu wa mado no yoko ni okou.
 Mika: ひろくて あかるい へやだね。 | It's a spacious, bright room. | Hirokute akarui heya da ne.
+> Alex nods
+@camera close on Alex
+> Alex points
 Alex: うん。 ここで いい いちねんに なりそう。 | Yeah. It feels like it'll be a good year here. | Un. Koko de ii ichinen ni narisou.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: ひっこし | moving house | hikkoshi

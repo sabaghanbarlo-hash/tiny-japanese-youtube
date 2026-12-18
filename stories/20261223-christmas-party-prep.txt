@@ -2,22 +2,38 @@ title: Japanese Conversation Practice: Planning a Christmas Party (JLPT N5) | Da
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Mika enters left to kitchen left
 & Alex enters left to kitchen right
 > the door closes
 Mika: あさって クリスマスパーティーを しよう！ | Let's have a Christmas party the day after tomorrow! | Asatte kurisumasu paatii o shiyou!
+@camera close on Alex
 Alex: いいね！ なんにん ぐらい くる？ | Nice! About how many people will come? | Ii ne! Nannin gurai kuru?
+> Mika looks happy
+@camera two shot
 Mika: ごにんぐらい。 さかもとさんも よぶよ。 | About five. I'll invite Mr. Sakamoto too. | Gonin gurai. Sakamoto-san mo yobu yo.
+@camera close on Alex
 Alex: りょうりは なにを つくる？ | What shall we cook? | Ryouri wa nani o tsukuru?
+> Mika nods
+@camera two shot
 Mika: サラダと スープ。 まず、やさいを きるね。 | Salad and soup. First I'll cut the vegetables. | Sarada to suupu. Mazu, yasai o kiru ne.
 > Mika chops tomatoes for 6
 Alex: ぼくは スープを つくる。 | I'll make the soup. | Boku wa suupu o tsukuru.
+> Mika nods
 > Alex stirs the soup for 6
+@camera close on Mika
 Mika: いい におい！ | What a good smell! | Ii nioi!
 Alex: ケーキは かって くるよ。 | I'll buy the cake. | Keeki wa katte kuru yo.
+> Mika nods
+> Mika bows
 Mika: ありがとう。 たのしい パーティーに なりそう！ | Thanks. It's going to be a fun party! | Arigatou. Tanoshii paatii ni narisou!
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: パーティー | party | paatii

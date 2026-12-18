@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: Exchanging Christmas Gifts (JLPT N5) | Da
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Mika enters left to 18
@@ -9,18 +10,32 @@ scene: apartment
 > the door closes
 Mika: メリークリスマス、アレックス！ これ、プレゼントだよ。 | Merry Christmas, Alex! This is a present. | Meri kurisumasu, Arekkusu! Kore, purezento da yo.
 > Mika shows
+@camera close on Alex
 Alex: ありがとう！ あけても いい？ | Thanks! May I open it? | Arigatou! Akete mo ii?
+> Mika looks happy
+@camera two shot
 Mika: どうぞ。 | Go ahead. | Douzo.
+@camera close on Alex
 Alex: わあ、あたたかい マフラーだ！ | Wow, a warm scarf! | Waa, atatakai mafuraa da!
+> Mika looks happy
 > Alex puts on a red scarf
 > wait 2
+@camera two shot
 Mika: にあうよ。 いろも すてき。 | It suits you. The color is great too. | Niau yo. Iro mo suteki.
 Alex: ぼくからも プレゼントが あるよ。 | I have a present for you too. | Boku kara mo purezento ga aru yo.
+> Mika nods
 > Alex shows
 Alex: はい、てぶくろ。 | Here, gloves. | Hai, tebukuro.
 > Mika looks happy
 Mika: うれしい！ ちょうど ほしかったの。 | I'm so happy! I wanted these. | Ureshii! Choudo hoshikatta no.
+> Alex looks happy
+@camera close on Alex
 Alex: メリークリスマス、ミカ。 | Merry Christmas, Mika. | Meri kurisumasu, Mika.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: プレゼント | present | purezento

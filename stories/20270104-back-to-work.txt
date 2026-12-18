@@ -1,24 +1,43 @@
 title: Japanese Conversation Practice: Back to Work After the Holidays (JLPT N5) | Day 25
-scene: coffee_shop
+scene: japan_street
 
 [story]
+@camera wide
+> a car arrives
+> Mika enters left to 18
+& Alex enters left to 82
+Mika: ここだよ！ | Here it is! | Koko da yo!
+> both exit left
 @scene coffee_shop
+@camera two shot
+Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
 > the door opens
 > Mika enters left to 18
 & Alex enters left to 82
 > the door closes
-Yui: いらっしゃいませ。 | Welcome. | Irasshaimase.
+@camera wide
 Mika: あけまして おめでとうございます。 きょうから しごとですね。 | Happy New Year. Work starts again today. | Akemashite omedetou gozaimasu. Kyou kara shigoto desu ne.
+> Alex nods
+> Yui wipes the counter for 4
+@camera two shot
 Alex: おやすみは どうでしたか。 | How was your vacation? | Oyasumi wa dou deshita ka.
 Mika: とても よかったです。 かぞくと いっしょに すごしました。 | It was great. I spent it with my family. | Totemo yokatta desu. Kazoku to issho ni sugoshimashita.
+> Alex nods
 Alex: ぼくは はつもうでに いきました。 | I went to the first shrine visit. | Boku wa hatsumoude ni ikimashita.
+> Yui pours tea for 5
 > Mika holds a mug
 > Alex holds a mug
 Mika: コーヒーを のみながら、きょうの よていを かくにんしましょう。 | Let's check today's schedule while drinking coffee. | Koohii o nominagara, kyou no yotei o kakunin shimashou.
 > Mika drinks
 > Alex drinks
 Alex: きょうは ごごに かいぎが あります。 | There's a meeting this afternoon. | Kyou wa gogo ni kaigi ga arimasu.
+@camera close on Mika
 Mika: じゃあ、ことしも がんばりましょう。 | Then let's do our best this year too. | Jaa, kotoshi mo ganbarimashou.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: しごと | work | shigoto

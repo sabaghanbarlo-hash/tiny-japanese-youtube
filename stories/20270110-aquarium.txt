@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: A Day at the Aquarium (JLPT N5) | Day 31
 scene: aquarium_hall
 
 [story]
+@camera wide
 @scene aquarium_hall
 > Mika enters left
 & Alex enters right
@@ -9,12 +10,22 @@ scene: aquarium_hall
 > Alex holds a ticket
 Mika: すいぞくかんの チケットを かったよ。 | I bought the aquarium tickets. | Suizokukan no chiketto o katta yo.
 Alex: ありがとう。 みて、おおきい さかな！ | Thanks. Look, a huge fish! | Arigatou. Mite, ookii sakana!
+> Mika looks happy
+@camera two shot
 Mika: ほんとうだ。 あっちに ペンギンも いるよ。 | You're right. There are penguins over there too. | Hontou da. Acchi ni pengin mo iru yo.
 > Alex looks excited
+@camera close on Alex
 Alex: かわいい！ ペンギンは なにを たべますか。 | Cute! What do penguins eat? | Kawaii! Pengin wa nani o tabemasu ka.
+> Mika looks happy
+@camera two shot
 Mika: さかなを たべます。 | They eat fish. | Sakana o tabemasu.
 Alex: ぼくも おなかが すいた。 おひるごはんに しよう。 | I'm hungry too. Let's have lunch. | Boku mo onaka ga suita. Ohirugohan ni shiyou.
+> Mika nods
+@camera close on Mika
 Mika: そのまえに、しゃしんを とろう！ | Before that, let's take a photo! | Sono mae ni, shashin o torou!
+@camera wide
+> Mika waves
+> both exit right
 
 [vocab]
 vocab: すいぞくかん | aquarium | suizokukan

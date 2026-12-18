@@ -2,6 +2,7 @@ title: Japanese Conversation Practice: Conveyor Belt Sushi (JLPT N5) | Day 28
 scene: sushi_bar
 
 [story]
+@camera wide
 @scene sushi_bar
 > the door opens
 > Mika enters left to 18
@@ -10,15 +11,30 @@ scene: sushi_bar
 > Hana enters right
 Hana: いらっしゃいませ。 おふたりさまですか。 | Welcome. Two people? | Irasshaimase. Ofutarisama desu ka.
 Mika: はい、ふたりです。 | Yes, two. | Hai, futari desu.
+> Alex nods
+> Hana wipes the counter for 4
+@camera two shot
+> Alex cheers
 Alex: すごい！ おすしが まわって いる！ | Wow! The sushi is going around! | Sugoi! Osushi ga mawatte iru!
 Mika: すきな おさらを とって たべるんだよ。 | You take the plates you like and eat. | Suki na osara o totte taberu n da yo.
+> Alex nods
 Alex: サーモンを とって みよう。 | Let me try taking salmon. | Saamon o totte miyou.
+> Hana types for 5
 > Alex eats sushi for 8
 > Mika eats sushi for 8
 Alex: おいしい！ とろっと して いる！ | Delicious! It's so melt-in-your-mouth! | Oishii! Torotto shite iru!
+> Mika looks happy
 Mika: おちゃも のんでね。 | Drink some tea too. | Ocha mo nonde ne.
+@camera medium on Hana
 Hana: ごちゅうもんは タッチパネルで どうぞ。 | Please order on the touch panel. | Gochuumon wa tacchi paneru de douzo.
+> Mika nods
+@camera close on Alex
 Alex: じゃあ、えびを ふたつ おねがいします。 | Then two shrimp, please. | Jaa, ebi o futatsu onegaishimasu.
+@camera wide
+> Mika waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: おすし | sushi | osushi
