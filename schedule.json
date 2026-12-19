@@ -478,6 +478,11 @@
     },
     {
       "kind": "short",
+      "file": "20261221-christmas-tree.txt",
+      "publish_at": "2026-12-21T12:00:00Z"
+    },
+    {
+      "kind": "short",
       "file": "20261221-hospital.txt",
       "publish_at": "2026-12-21T14:00:00Z"
     },
@@ -490,6 +495,11 @@
       "kind": "story",
       "file": "20261222-taxi.txt",
       "publish_at": "2026-12-22T11:00:00Z"
+    },
+    {
+      "kind": "short",
+      "file": "20261222-kentucky-christmas.txt",
+      "publish_at": "2026-12-22T12:00:00Z"
     },
     {
       "kind": "short",
@@ -510,6 +520,11 @@
       "kind": "story",
       "file": "20261223-christmas-party-prep.txt",
       "publish_at": "2026-12-23T11:00:00Z"
+    },
+    {
+      "kind": "short",
+      "file": "20261223-christmas-illumination.txt",
+      "publish_at": "2026-12-23T12:00:00Z"
     },
     {
       "kind": "short",
@@ -610,6 +625,11 @@
     },
     {
       "kind": "short",
+      "file": "20261228-mansion-is-apartment.txt",
+      "publish_at": "2026-12-28T12:00:00Z"
+    },
+    {
+      "kind": "short",
       "file": "20261228-yoi-otoshi.txt",
       "publish_at": "2026-12-28T14:00:00Z"
     },
@@ -648,6 +668,11 @@
       "kind": "story",
       "file": "20261230-new-year-groceries.txt",
       "publish_at": "2026-12-30T11:00:00Z"
+    },
+    {
+      "kind": "short",
+      "file": "20261230-viking-restaurant.txt",
+      "publish_at": "2026-12-30T12:00:00Z"
     },
     {
       "kind": "short",
@@ -739,6 +764,11 @@
       "kind": "story",
       "file": "20270104-back-to-work.txt",
       "publish_at": "2027-01-04T11:00:00Z"
+    },
+    {
+      "kind": "short",
+      "file": "20270104-cunning-is-cheating.txt",
+      "publish_at": "2027-01-04T12:00:00Z"
     },
     {
       "kind": "short",

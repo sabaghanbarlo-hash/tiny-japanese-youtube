@@ -1,0 +1,23 @@
+title: “Christmas Tree” in Japanese? It’s NOT 木!
+scene: park
+
+[story]
+Alex: クリスマスツリーはにほんごでなに？ | What's "Christmas tree" in Japanese?
+Mika: クリスマスツリーだよ。 | It's "kurisumasu tsurii."
+Alex: えっ！えいごとおなじ！ | What! That's the same as English!
+Mika: そう。ほんもののきは「き」。クリスマスは「ツリー」だよ。 | Yep. A real tree is "ki." At Christmas, it's "tsurii."
+Alex: 「き」じゃないの？！ | It's not "ki"?!
+Mika: うん！ツリーはえいごからきたことばだよ。 | Right! "Tsurii" is a word that came from English.
+Alex: ふしぎ！クリスマスツリーはクリスマスツリー！ | So strange! A Christmas tree is a "Christmas tree"!
+Mika: そう！きれいでしょう？ | Yep! Pretty, right?
+
+[vocab]
+vocab: クリスマスツリー | Christmas tree
+example: クリスマスツリー、きれい！ | The Christmas tree is pretty!
+vocab: き | tree
+example: おおきい きだね。 | It's a big tree.
+vocab: きれい | pretty
+example: きれいな ツリーだね。 | What a pretty tree.
+
+[quiz]
+quiz: How do people in Japan say “Christmas tree”? | クリスマスのき | クリスマスツリー | クリスマスいし | B | Tsurii comes from the English word “tree.”

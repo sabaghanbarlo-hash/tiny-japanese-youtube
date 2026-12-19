@@ -1,0 +1,23 @@
+title: “Mansion” in Japanese Is NOT a Mansion!
+scene: park
+
+[story]
+Alex: ミカのマンション、おおきいでしょう？ | Your mansion must be huge, right?
+Mika: ううん、ちいさいよ。 | No, it's small.
+Alex: マンションなのに？！ | Even though it's a "manshon"?!
+Mika: にほんではマンションはアパートのことだよ。 | In Japan, "manshon" means an apartment.
+Alex: アパート？！おしろじゃないの？ | An apartment?! Not a castle?
+Mika: ふふ、ちがうよ。おおきいいえは「おやしき」。 | Haha, no. A big mansion is "oyashiki."
+Alex: そうか！マンションはちいさい！ | I see! A "manshon" is small!
+Mika: そう！わたしのマンションにきて！ | Yep! Come to my apartment!
+
+[vocab]
+vocab: マンション | apartment (condo-style)
+example: わたしの マンション | my apartment
+vocab: おやしき | mansion, big house
+example: おおきい おやしきだね。 | What a big mansion.
+vocab: ちいさい | small
+example: ちいさい へやです。 | It's a small room.
+
+[quiz]
+quiz: In Japan, what is a マンション? | a castle | a huge house | an apartment | C | Manshon is an apartment. A big mansion is oyashiki.
