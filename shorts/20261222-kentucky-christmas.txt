@@ -1,0 +1,23 @@
+title: What Do Japanese People Eat at Christmas? (Not Turkey!)
+scene: shop
+
+[story]
+Alex: クリスマスのばんごはんはなに？ | What's for Christmas dinner?
+Mika: ケンタッキー！ | Kentucky!
+Alex: ケンタッキー？！アメリカの？ | Kentucky?! The place in America?
+Mika: ちがうよ！フライドチキン！ | No! Fried chicken!
+Alex: ターキーじゃないの？ | Not turkey?
+Mika: ターキーはあまりたべないよ。みんなケンタッキーをよやくする！ | We don't eat much turkey. Everyone reserves KFC!
+Alex: えー！クリスマスはケンタッキー！ | Wow! Christmas means Kentucky!
+Mika: そう！ばんごはんはケンタッキーだよ！ | Yep! Dinner is Kentucky!
+
+[vocab]
+vocab: ばんごはん | dinner
+example: ばんごはんは なに？ | What's for dinner?
+vocab: フライドチキン | fried chicken
+example: フライドチキンが すき！ | I like fried chicken!
+vocab: よやく | reservation
+example: よやく しました。 | I made a reservation.
+
+[quiz]
+quiz: What do many people in Japan eat at Christmas? | ターキー | ケンタッキー | おすし | B | Fried chicken from KFC is a well-known Christmas tradition in Japan.
