@@ -477,6 +477,11 @@
       "publish_at": "2026-12-21T11:00:00Z"
     },
     {
+      "kind": "card",
+      "file": "20261221-glue-christmas-tree.txt",
+      "publish_at": "2026-12-21T12:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261221-hospital.txt",
       "publish_at": "2026-12-21T14:00:00Z"
@@ -490,6 +495,11 @@
       "kind": "story",
       "file": "20261222-taxi.txt",
       "publish_at": "2026-12-22T11:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20261222-glue-snowman.txt",
+      "publish_at": "2026-12-22T12:00:00Z"
     },
     {
       "kind": "short",
@@ -510,6 +520,11 @@
       "kind": "story",
       "file": "20261223-christmas-party-prep.txt",
       "publish_at": "2026-12-23T11:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20261223-glue-reindeer.txt",
+      "publish_at": "2026-12-23T12:00:00Z"
     },
     {
       "kind": "short",
@@ -609,6 +624,11 @@
       "publish_at": "2026-12-28T11:00:00Z"
     },
     {
+      "kind": "card",
+      "file": "20261228-glue-ice-cream.txt",
+      "publish_at": "2026-12-28T12:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261228-yoi-otoshi.txt",
       "publish_at": "2026-12-28T14:00:00Z"
@@ -648,6 +668,11 @@
       "kind": "story",
       "file": "20261230-new-year-groceries.txt",
       "publish_at": "2026-12-30T11:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20261230-glue-daijoubu.txt",
+      "publish_at": "2026-12-30T12:00:00Z"
     },
     {
       "kind": "short",
@@ -724,6 +749,11 @@
       "kind": "story",
       "file": "20270103-meeting-your-neighbor.txt",
       "publish_at": "2027-01-03T11:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20270103-glue-nekojita.txt",
+      "publish_at": "2027-01-03T12:00:00Z"
     },
     {
       "kind": "short",
