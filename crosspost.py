@@ -49,7 +49,7 @@ def candidates():
             for l in get(raw(name)).text.splitlines():
                 if l.strip() and l.strip() not in stems:
                     stems.append(l.strip())
-        return [dict(stem=s, post_at=None, video=[raw(f"output/{s}.mp4")], caption=[raw(f"output/{s}.caption.txt")]) for s in reversed(stems) if s not in SKIP]
+        return [dict(stem=s, post_at=None, video=[raw(f"output/{s}.mp4")], caption=[raw(p) for p in (f"output/{s}.caption.txt", f"stories/{s}.caption", f"bank-mistake/{s}.caption", f"bank-practice/{s}.caption")]) for s in reversed(stems) if s not in SKIP]
     hdr = {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"} if os.environ.get("GITHUB_TOKEN") else {}
     listing = get(f"https://api.github.com/repos/{OWNER}/{SRC}/contents/queue", headers=hdr).json()
     out = []
@@ -74,7 +74,7 @@ def metadata(stem, caption):
     lines = caption.splitlines() if caption else []
     head = re.sub(r"[\s\U0001F300-\U0001FAFF\u2600-\u27BF\U0001F1E6-\U0001F1FF]+$", "", lines[0]).strip() if lines else ""
     if not head:   # no caption: build a readable title from the file name (drops a leading timestamp like 202611261710-)
-        words = re.sub(r"^(?:[a-z]{1,3}-)?\d+-", "", stem).replace("-", " ").strip()
+        words = re.sub(r"^(?:[a-z]{1,3}-)?\d+[a-z]?-", "", stem).replace("-", " ").strip()
         head = f"How to say \u201c{words}\u201d in {upload.LANG_NAME}" if words else stem
     title = upload.clean(head, 88) + " #Shorts"
     body = (caption or head).strip()
