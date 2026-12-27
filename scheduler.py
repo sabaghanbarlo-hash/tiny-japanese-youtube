@@ -15,7 +15,7 @@ import argparse, datetime as dt, json, os, shutil, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
-FOLDERS = {"short": "shorts", "lesson": "lessons", "story": "stories", "scene": "scenes", "card": "cards"}
+FOLDERS = {"short": "shorts", "lesson": "lessons", "story": "stories", "scene": "scenes", "card": "cards", "day": "scene-reels/scenes/day/jp"}
 SCENE_ENGINE = "jp"   # scene-style Shorts are rendered by tiny-scene-reels (checked out into scene-reels/ by the workflow)
 
 
@@ -32,6 +32,8 @@ def render(kind, script, outdir):
     os.makedirs(outdir, exist_ok=True)
     stem = os.path.basename(script)[:-4]
     cover = os.path.join(outdir, stem + ".thumbnail.png")
+    if kind == "day":       # daily lesson Shorts, rendered by tiny-scene-reels/lesson_reel.py
+        return sh([sys.executable, os.path.join("scene-reels", "lesson_reel.py"), script, "-o", outdir])
     if kind == "scene":
         return sh([sys.executable, os.path.join("scene-reels", "scene_reel.py"), SCENE_ENGINE, script, "-o", outdir, "--youtube"])
     if kind == "card":      # learning cards (compound words, quiz, what's this, twist), rendered by tiny-scene-reels/cards
