@@ -193,3 +193,12 @@ Every day: Short A at 14:00 UTC (9:00 ET), Short B at 22:00 UTC (17:00 ET). Firs
 
 ### Native-speaker check
 The Japanese is AI-written and not native-verified. Worth a look first: Alex/Mika's "anata" lesson (20261206-anata), the "urusai", "gomen to your boss" and "tsumaranai gift" scripts, and the "hai, hai" script. Edit the file before its upload date or change `publish_at`.
+
+## Daily lesson videos (YouTube Shorts)
+
+| Date | Time (UTC) | Video |
+|---|---|---|
+| 2026-12-29 | 17:00 | Day 1: morning routine |
+| 2026-12-30 | 17:00 | Day 2: ordering at a café |
+
+To add more: write a script in tiny-scene-reels/scenes/day/ and add its date to `schedule.json`.
