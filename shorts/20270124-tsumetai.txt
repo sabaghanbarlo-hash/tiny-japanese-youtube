@@ -1,0 +1,18 @@
+title: "Samui" Water Is Wrong! Say This Instead
+scene: restaurant
+
+[story]
+Mika: さむい みずを ください。 | (cold-weather water)
+Alex: みずは さむくないよ。 | Water isn't "samui".
+Alex: つめたい みずを ください。 | Cold water, please.
+Mika: つめたい みずを ください。 | Cold water, please.
+
+[vocab]
+vocab: つめたい みずを ください。 | Cold water, please.
+example: つめたい みずを ください。 | Cold water, please.
+
+[quiz]
+quiz: Which one is right? | さむい みずを ください。 | つめたい みずを ください。 | みずは さむくないよ。 | B | "つめたい みずを ください。" means Cold water, please.
+
+[ending]
+Mika and Alex: またね！ | See you!

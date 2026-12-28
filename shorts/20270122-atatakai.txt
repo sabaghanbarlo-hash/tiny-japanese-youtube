@@ -1,0 +1,18 @@
+title: Hot or Warm? Don't Order the Wrong Coffee
+scene: cafe
+
+[story]
+Mika: あつい コーヒーを ください。 | A very hot coffee, please.
+Alex: あつすぎるよ？ | Won't that be too hot?
+Alex: あたたかい コーヒーを ください。 | A warm coffee, please.
+Mika: あたたかい コーヒーを ください。 | A warm coffee, please.
+
+[vocab]
+vocab: あたたかい コーヒーを ください。 | A warm coffee, please.
+example: あたたかい コーヒーを ください。 | A warm coffee, please.
+
+[quiz]
+quiz: Which one is right? | あつい コーヒーを ください。 | あたたかい コーヒーを ください。 | あつすぎるよ？ | B | "あたたかい コーヒーを ください。" means A warm coffee, please.
+
+[ending]
+Mika and Alex: またね！ | See you!

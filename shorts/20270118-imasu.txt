@@ -1,0 +1,18 @@
+title: Never Say "Arimasu" for a Person!
+scene: park
+
+[story]
+Mika: あそこに せんせいが あります。 | The teacher is there (as an object).
+Alex: ものじゃないよ！ | Not a thing!
+Alex: あそこに せんせいが います。 | The teacher is over there.
+Mika: あそこに せんせいが います。 | The teacher is over there.
+
+[vocab]
+vocab: あそこに せんせいが います。 | The teacher is over there.
+example: あそこに せんせいが います。 | The teacher is over there.
+
+[quiz]
+quiz: Which one is right? | あそこに せんせいが あります。 | あそこに せんせいが います。 | ものじゃないよ！ | B | "あそこに せんせいが います。" means The teacher is over there.
+
+[ending]
+Mika and Alex: またね！ | See you!

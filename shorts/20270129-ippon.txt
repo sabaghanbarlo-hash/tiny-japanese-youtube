@@ -1,0 +1,18 @@
+title: One Bottle in Japanese: Not "Ichihon"!
+scene: restaurant
+
+[story]
+Alex: ビールを いちほん ください。 | One beer, please. (wrong)
+Mika: いちほん？ | Ichihon?
+Mika: ビールを いっぽん ください。 | One beer, please.
+Alex: ビールを いっぽん ください。 | One beer, please.
+
+[vocab]
+vocab: ビールを いっぽん ください。 | One beer, please.
+example: ビールを いっぽん ください。 | One beer, please.
+
+[quiz]
+quiz: Which one is right? | ビールを いちほん ください。 | ビールを いっぽん ください。 | いちほん？ | B | "ビールを いっぽん ください。" means One beer, please.
+
+[ending]
+Mika and Alex: またね！ | See you!

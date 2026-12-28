@@ -1,0 +1,18 @@
+title: One Long Vowel Turns a Man Into a Grandpa
+scene: park
+
+[story]
+Alex: おじいさん、こんにちは！ | Hello, grandpa!
+Mika: まだ わかいよ！ | I'm still young!
+Mika: おじさん、こんにちは！ | Hello, sir!
+Alex: おじさん、こんにちは！ | Hello, sir!
+
+[vocab]
+vocab: おじさん、こんにちは！ | Hello, sir!
+example: おじさん、こんにちは！ | Hello, sir!
+
+[quiz]
+quiz: Which one is right? | おじいさん、こんにちは！ | おじさん、こんにちは！ | まだ わかいよ！ | B | "おじさん、こんにちは！" means Hello, sir!
+
+[ending]
+Mika and Alex: またね！ | See you!

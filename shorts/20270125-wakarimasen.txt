@@ -1,0 +1,18 @@
+title: I Don't Know vs I Don't Understand in Japanese
+scene: classroom
+
+[story]
+Alex: しつもんが しりません。 | (wrong verb)
+Mika: ちがうよ！ | No!
+Mika: しつもんが わかりません。 | I don't understand the question.
+Alex: しつもんが わかりません。 | I don't understand the question.
+
+[vocab]
+vocab: しつもんが わかりません。 | I don't understand the question.
+example: しつもんが わかりません。 | I don't understand the question.
+
+[quiz]
+quiz: Which one is right? | しつもんが しりません。 | しつもんが わかりません。 | ちがうよ！ | B | "しつもんが わかりません。" means I don't understand the question.
+
+[ending]
+Mika and Alex: またね！ | See you!

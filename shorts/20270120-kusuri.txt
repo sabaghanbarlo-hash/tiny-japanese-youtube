@@ -1,0 +1,18 @@
+title: You Don't "Eat" Medicine in Japanese
+scene: home
+
+[story]
+Mika: くすりを たべます。 | I eat medicine.
+Alex: たべるの？ | You eat it?
+Alex: くすりを のみます。 | I take medicine.
+Mika: くすりを のみます。 | I take medicine.
+
+[vocab]
+vocab: くすりを のみます。 | I take medicine.
+example: くすりを のみます。 | I take medicine.
+
+[quiz]
+quiz: Which one is right? | くすりを たべます。 | くすりを のみます。 | たべるの？ | B | "くすりを のみます。" means I take medicine.
+
+[ending]
+Mika and Alex: またね！ | See you!

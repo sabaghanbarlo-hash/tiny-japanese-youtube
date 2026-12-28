@@ -1,0 +1,46 @@
+title: Japanese Conversation Practice: Looking for a Book | Day 32
+scene: bookstore
+
+[story]
+@camera wide
+@scene bookstore
+@camera two shot
+Mika: すみません、ほんを さがしています。 | Excuse me, I'm looking for a book. | Sumimasen, hon o sagashite imasu.
+> Alex nods
+@camera close on Alex
+Alex: どんな ほんですか。 | What kind of book? | Donna hon desu ka.
+> Mika nods
+@camera two shot
+Mika: にほんごの ほんです。 | A Japanese language book. | Nihongo no hon desu.
+> Alex nods
+@camera close on Alex
+Alex: こちらに あります。 | It's over here. | Kochira ni arimasu.
+> Mika nods
+@camera two shot
+Mika: これは いくらですか。 | How much is this? | Kore wa ikura desu ka.
+> Alex nods
+@camera close on Alex
+Alex: せんえんです。 | It's one thousand yen. | Sen en desu.
+> Mika nods
+@camera wide
+> Mika waves
+
+[vocab]
+vocab: ほん | book | hon
+example: すみません、ほんを さがしています。 | Excuse me, I'm looking for a book.
+vocab: さがす | to look for | sagasu
+example: すみません、ほんを さがしています。 | Excuse me, I'm looking for a book.
+vocab: いくら | how much | ikura
+example: これは いくらですか。 | How much is this?
+
+[grammar]
+grammar: Noun + を さがしています | Say what you are looking for
+example: すみません、ほんを さがしています。 | Excuse me, I'm looking for a book.
+
+[quiz]
+quiz: What does ほん mean? | book | to look for | how much | A | ほん means book.
+quiz: What does さがす mean? | book | to look for | how much | B | さがす means to look for.
+quiz: What does いくら mean? | book | to look for | how much | C | いくら means how much.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

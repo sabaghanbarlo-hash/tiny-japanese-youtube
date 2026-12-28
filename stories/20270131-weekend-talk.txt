@@ -1,0 +1,46 @@
+title: Japanese Conversation Practice: How Was Your Weekend? | Day 34
+scene: cafe
+
+[story]
+@camera wide
+@scene cafe
+@camera two shot
+Mika: しゅうまつは なにを しましたか。 | What did you do on the weekend? | Shuumatsu wa nani o shimashita ka.
+> Alex nods
+@camera close on Alex
+Alex: こうえんに いきました。 | I went to the park. | Kouen ni ikimashita.
+> Mika nods
+@camera two shot
+Mika: てんきは どうでしたか。 | How was the weather? | Tenki wa dou deshita ka.
+> Alex nods
+@camera close on Alex
+Alex: さむかったです。 | It was cold. | Samukatta desu.
+> Mika nods
+@camera two shot
+Mika: でも、たのしかったです。 | But it was fun. | Demo, tanoshikatta desu.
+> Alex nods
+@camera close on Alex
+Alex: よかったですね。 | That's nice. | Yokatta desu ne.
+> Mika nods
+@camera wide
+> Mika waves
+
+[vocab]
+vocab: しゅうまつ | weekend | shuumatsu
+example: しゅうまつは なにを しましたか。 | What did you do on the weekend?
+vocab: こうえん | park | kouen
+example: こうえんに いきました。 | I went to the park.
+vocab: たのしい | fun | tanoshii
+example: でも、たのしかったです。 | But it was fun.
+
+[grammar]
+grammar: Verb + ました | Talk about what you did
+example: しゅうまつは なにを しましたか。 | What did you do on the weekend?
+
+[quiz]
+quiz: What does しゅうまつ mean? | weekend | park | fun | A | しゅうまつ means weekend.
+quiz: What does こうえん mean? | weekend | park | fun | B | こうえん means park.
+quiz: What does たのしい mean? | weekend | park | fun | C | たのしい means fun.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

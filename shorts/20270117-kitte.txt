@@ -1,0 +1,18 @@
+title: Don't Ask for a "Kite" at the Post Office!
+scene: store
+
+[story]
+Alex: きてを ください！ | (a garbled word)
+Mika: きて？ | Kite?
+Mika: きってを ください。 | A stamp, please.
+Alex: きってを ください。 | A stamp, please.
+
+[vocab]
+vocab: きってを ください。 | A stamp, please.
+example: きってを ください。 | A stamp, please.
+
+[quiz]
+quiz: Which one is right? | きてを ください！ | きってを ください。 | きて？ | B | "きってを ください。" means A stamp, please.
+
+[ending]
+Mika and Alex: またね！ | See you!

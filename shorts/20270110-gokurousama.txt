@@ -1,0 +1,18 @@
+title: Never Say "Gokurousama" to Your Boss!
+scene: station
+
+[story]
+Mika: ぶちょう、ごくろうさまです！ | Boss, good work! (said downward)
+Alex: ええっ！ | What!
+Alex: おつかれさまです。 | Thank you for your work.
+Mika: おつかれさまです。 | Thank you for your work.
+
+[vocab]
+vocab: おつかれさまです。 | Thank you for your work.
+example: おつかれさまです。 | Thank you for your work.
+
+[quiz]
+quiz: Which one is right? | ぶちょう、ごくろうさまです！ | おつかれさまです。 | ええっ！ | B | "おつかれさまです。" means Thank you for your work.
+
+[ending]
+Mika and Alex: またね！ | See you!

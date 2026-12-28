@@ -1,892 +1,1102 @@
 {
-  "_readme": "scheduler.py prepares everything listed here. paused=true stops it. lookahead_hours = how far ahead to render/upload. publish_at is UTC. Edit a publish_at or remove an item to change the plan; items whose docs/videos/<name>.youtube.txt exists are skipped.",
-  "paused": false,
-  "lookahead_hours": 48,
-  "min_lead_minutes": 20,
-  "items": [
-    {
-      "kind": "short",
-      "file": "20261102-kudasai-sounds-too-direct.txt",
-      "publish_at": "2026-11-02T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261103-stop-saying-sayonara.txt",
-      "publish_at": "2026-11-03T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261104-three-ways-to-say-excuse-me.txt",
-      "publish_at": "2026-11-04T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261106-daijoubu-yes-and-no.txt",
-      "publish_at": "2026-11-06T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261107-where-is-the-station.txt",
-      "publish_at": "2026-11-07T16:00:00Z"
-    },
-    {
-      "kind": "lesson",
-      "file": "20261108-ordering-at-a-cafe.txt",
-      "publish_at": "2026-11-08T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261109-stop-saying-watashi-wa.txt",
-      "publish_at": "2026-11-09T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261110-stop-saying-konnichiwa-at-night.txt",
-      "publish_at": "2026-11-10T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261111-three-ways-to-say-im-sorry.txt",
-      "publish_at": "2026-11-11T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261113-itadakimasu-is-not-thank-you.txt",
-      "publish_at": "2026-11-13T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261114-how-much-is-this.txt",
-      "publish_at": "2026-11-14T16:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261115-a-night-at-the-festival.txt",
-      "publish_at": "2026-11-15T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261116-hai-doesnt-always-mean-yes.txt",
-      "publish_at": "2026-11-16T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261117-three-ways-to-say-delicious.txt",
-      "publish_at": "2026-11-17T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261118-shrine-dont-touch.txt",
-      "publish_at": "2026-11-18T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261118-my-japanese-is-not-good-yet.txt",
-      "publish_at": "2026-11-18T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261119-are-you-full.txt",
-      "publish_at": "2026-11-19T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261120-textbook-vs-real-ramen.txt",
-      "publish_at": "2026-11-20T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261120-chotto-can-mean-no.txt",
-      "publish_at": "2026-11-20T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261121-anime-hero-never-give-up.txt",
-      "publish_at": "2026-11-21T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261121-where-is-the-toilet.txt",
-      "publish_at": "2026-11-21T16:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261122-anime-villain-too-slow.txt",
-      "publish_at": "2026-11-22T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261123-thank-you-friend-teacher-boss.txt",
-      "publish_at": "2026-11-23T14:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261123-the-wrong-train.txt",
-      "publish_at": "2026-11-23T18:00:00Z",
-      "title": "The Wrong Train"
-    },
-    {
-      "kind": "short",
-      "file": "20261123-suki-can-sound-like-a-confession.txt",
-      "publish_at": "2026-11-23T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261124-water-please-in-japanese.txt",
-      "publish_at": "2026-11-24T14:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261124-a-new-haircut.txt",
-      "publish_at": "2026-11-24T18:00:00Z",
-      "title": "A New Haircut"
-    },
-    {
-      "kind": "short",
-      "file": "20261124-how-to-say-im-full.txt",
-      "publish_at": "2026-11-24T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261125-two-polite-ways-to-say-no.txt",
-      "publish_at": "2026-11-25T14:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261125-mika-has-a-cold.txt",
-      "publish_at": "2026-11-25T18:00:00Z",
-      "title": "Mika Has a Cold"
-    },
-    {
-      "kind": "short",
-      "file": "20261125-three-ways-to-say-yes.txt",
-      "publish_at": "2026-11-25T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261126-at-the-convenience-store.txt",
-      "publish_at": "2026-11-26T22:00:00Z",
-      "title": "At the Convenience Store"
-    },
-    {
-      "kind": "story",
-      "file": "20261127-weekend-plans.txt",
-      "publish_at": "2026-11-27T17:00:00Z",
-      "title": "Weekend Plans"
-    },
-    {
-      "kind": "short",
-      "file": "20261127-stop-saying-kawaii-for-everything.txt",
-      "publish_at": "2026-11-27T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261128-count-to-ten-in-japanese.txt",
-      "publish_at": "2026-11-28T16:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261128-cooking-curry-together.txt",
-      "publish_at": "2026-11-28T20:00:00Z",
-      "title": "Cooking Curry Together"
-    },
-    {
-      "kind": "story",
-      "file": "20261129-alexs-umbrella.txt",
-      "publish_at": "2026-11-29T15:00:00Z",
-      "title": "Alex's Umbrella"
-    },
-    {
-      "kind": "story",
-      "file": "20261130-where-is-my-package.txt",
-      "publish_at": "2026-11-30T14:00:00Z",
-      "title": "Where Is My Package?"
-    },
-    {
-      "kind": "story",
-      "file": "20261201-alexs-first-tamagoyaki.txt",
-      "publish_at": "2026-12-01T15:00:00Z",
-      "title": "Alex's First Tamagoyaki"
-    },
-    {
-      "kind": "story",
-      "file": "20261202-sakamotos-cat.txt",
-      "publish_at": "2026-12-02T12:00:00Z",
-      "title": "Mr. Sakamoto's Cat"
-    },
-    {
-      "kind": "story",
-      "file": "20261203-study-night.txt",
-      "publish_at": "2026-12-03T22:00:00Z",
-      "title": "Study Night"
-    },
-    {
-      "kind": "story",
-      "file": "20261204-a-present-for-mom.txt",
-      "publish_at": "2026-12-04T17:00:00Z",
-      "title": "A Present for Mom"
-    },
-    {
-      "kind": "story",
-      "file": "20261205-first-snow.txt",
-      "publish_at": "2026-12-05T20:00:00Z",
-      "title": "First Snow"
-    },
-    {
-      "kind": "short",
-      "file": "20261206-card-payment.txt",
-      "publish_at": "2026-12-06T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261206-anata.txt",
-      "publish_at": "2026-12-06T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261207-english-menu.txt",
-      "publish_at": "2026-12-07T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261207-chopsticks-rice.txt",
-      "publish_at": "2026-12-07T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261208-one-more.txt",
-      "publish_at": "2026-12-08T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261208-sumimasen-thanks.txt",
-      "publish_at": "2026-12-08T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261209-no-bag.txt",
-      "publish_at": "2026-12-09T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261209-mazui.txt",
-      "publish_at": "2026-12-09T22:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261210-seat-free.txt",
-      "publish_at": "2026-12-10T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261210-kekkou.txt",
-      "publish_at": "2026-12-10T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261211-ordering-coffee.txt",
-      "publish_at": "2026-12-11T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261211-hot-drink.txt",
-      "publish_at": "2026-12-11T14:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261211-convenience-store.txt",
-      "publish_at": "2026-12-11T18:00:00Z",
-      "title": "At the Convenience Store"
-    },
-    {
-      "kind": "short",
-      "file": "20261211-yabai.txt",
-      "publish_at": "2026-12-11T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261212-hotel-check-in.txt",
-      "publish_at": "2026-12-12T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261212-slowly.txt",
-      "publish_at": "2026-12-12T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261212-ittekimasu.txt",
-      "publish_at": "2026-12-12T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261213-ordering-ramen.txt",
-      "publish_at": "2026-12-13T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261213-exit.txt",
-      "publish_at": "2026-12-13T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261213-osaki-ni.txt",
-      "publish_at": "2026-12-13T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261214-train-ticket.txt",
-      "publish_at": "2026-12-14T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261214-closing-time.txt",
-      "publish_at": "2026-12-14T14:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261214-ramen-shop.txt",
-      "publish_at": "2026-12-14T18:00:00Z",
-      "title": "At the Ramen Shop"
-    },
-    {
-      "kind": "short",
-      "file": "20261214-konbini-chopsticks.txt",
-      "publish_at": "2026-12-14T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261215-supermarket.txt",
-      "publish_at": "2026-12-15T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261215-recommend.txt",
-      "publish_at": "2026-12-15T14:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261215-kanji-iwa.txt",
-      "publish_at": "2026-12-15T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261215-hai-hai.txt",
-      "publish_at": "2026-12-15T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261216-time-and-plans.txt",
-      "publish_at": "2026-12-16T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261216-this-one.txt",
-      "publish_at": "2026-12-16T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261216-naruhodo.txt",
-      "publish_at": "2026-12-16T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261217-pharmacy.txt",
-      "publish_at": "2026-12-17T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261217-wifi.txt",
-      "publish_at": "2026-12-17T14:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261217-trying-on-a-sweater.txt",
-      "publish_at": "2026-12-17T18:00:00Z",
-      "title": "Trying on a Sweater"
-    },
-    {
-      "kind": "card",
-      "file": "20261217-whatsthis-drinks.txt",
-      "publish_at": "2026-12-17T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261217-gochisousama.txt",
-      "publish_at": "2026-12-17T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261218-hobbies.txt",
-      "publish_at": "2026-12-18T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261218-ticket-counter.txt",
-      "publish_at": "2026-12-18T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261218-christmas-plans.txt",
-      "publish_at": "2026-12-18T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261219-weather-talk.txt",
-      "publish_at": "2026-12-19T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261219-spicy.txt",
-      "publish_at": "2026-12-19T14:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261219-quiz-verbs.txt",
-      "publish_at": "2026-12-19T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261219-douzo-doumo.txt",
-      "publish_at": "2026-12-19T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261220-buying-clothes.txt",
-      "publish_at": "2026-12-20T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261220-photo-please.txt",
-      "publish_at": "2026-12-20T14:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261220-conveyor-belt-sushi.txt",
-      "publish_at": "2026-12-20T18:00:00Z",
-      "title": "At the Sushi Restaurant"
-    },
-    {
-      "kind": "short",
-      "file": "20261220-first-snow.txt",
-      "publish_at": "2026-12-20T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261221-post-office.txt",
-      "publish_at": "2026-12-21T11:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261221-glue-christmas-tree.txt",
-      "publish_at": "2026-12-21T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261221-hospital.txt",
-      "publish_at": "2026-12-21T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261221-gomen-boss.txt",
-      "publish_at": "2026-12-21T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261222-taxi.txt",
-      "publish_at": "2026-12-22T11:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261222-glue-snowman.txt",
-      "publish_at": "2026-12-22T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261222-sneeze-cold.txt",
-      "publish_at": "2026-12-22T14:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261222-twist-yoji.txt",
-      "publish_at": "2026-12-22T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261222-eeto.txt",
-      "publish_at": "2026-12-22T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261223-christmas-party-prep.txt",
-      "publish_at": "2026-12-23T11:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261223-glue-reindeer.txt",
-      "publish_at": "2026-12-23T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261223-xmas-cake.txt",
-      "publish_at": "2026-12-23T14:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261223-making-curry.txt",
-      "publish_at": "2026-12-23T18:00:00Z",
-      "title": "Making Curry at Home"
-    },
-    {
-      "kind": "short",
-      "file": "20261223-kfc-christmas.txt",
-      "publish_at": "2026-12-23T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261224-christmas-cake.txt",
-      "publish_at": "2026-12-24T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261224-merry-christmas.txt",
-      "publish_at": "2026-12-24T14:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261224-kanji-hayashi.txt",
-      "publish_at": "2026-12-24T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261224-tsumaranai.txt",
-      "publish_at": "2026-12-24T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261225-christmas-gifts.txt",
-      "publish_at": "2026-12-25T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261225-got-for-christmas.txt",
-      "publish_at": "2026-12-25T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261225-tanoshimi.txt",
-      "publish_at": "2026-12-25T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261226-souvenirs.txt",
-      "publish_at": "2026-12-26T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261226-osewa.txt",
-      "publish_at": "2026-12-26T14:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261226-festival-snacks.txt",
-      "publish_at": "2026-12-26T18:00:00Z",
-      "title": "Snacks at the Festival"
-    },
-    {
-      "kind": "card",
-      "file": "20261226-whatsthis-food.txt",
-      "publish_at": "2026-12-26T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261226-osouji.txt",
-      "publish_at": "2026-12-26T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261227-asking-for-directions.txt",
-      "publish_at": "2026-12-27T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261227-bonenkai.txt",
-      "publish_at": "2026-12-27T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261227-akemashite-too-early.txt",
-      "publish_at": "2026-12-27T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261228-year-end-cleaning.txt",
-      "publish_at": "2026-12-28T11:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261228-glue-ice-cream.txt",
-      "publish_at": "2026-12-28T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261228-yoi-otoshi.txt",
-      "publish_at": "2026-12-28T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261228-ganbatte.txt",
-      "publish_at": "2026-12-28T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261229-making-mochi.txt",
-      "publish_at": "2026-12-29T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261229-taxi.txt",
-      "publish_at": "2026-12-29T14:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261229-tea-at-the-cafe.txt",
-      "publish_at": "2026-12-29T18:00:00Z",
-      "title": "Tea at the Cafe"
-    },
-    {
-      "kind": "card",
-      "file": "20261229-kanji-mei.txt",
-      "publish_at": "2026-12-29T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261229-shoes-inside.txt",
-      "publish_at": "2026-12-29T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261230-new-year-groceries.txt",
-      "publish_at": "2026-12-30T11:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261230-glue-daijoubu.txt",
-      "publish_at": "2026-12-30T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261230-need-help.txt",
-      "publish_at": "2026-12-30T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261230-osechi.txt",
-      "publish_at": "2026-12-30T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261231-toshikoshi-soba-story.txt",
-      "publish_at": "2026-12-31T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261231-toshikoshi-soba.txt",
-      "publish_at": "2026-12-31T14:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261231-quiz-animals.txt",
-      "publish_at": "2026-12-31T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261231-joya-no-kane.txt",
-      "publish_at": "2026-12-31T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270101-new-year-greetings.txt",
-      "publish_at": "2027-01-01T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270101-happy-new-year.txt",
-      "publish_at": "2027-01-01T14:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20270101-rainy-day.txt",
-      "publish_at": "2027-01-01T18:00:00Z",
-      "title": "A Rainy Day"
-    },
-    {
-      "kind": "short",
-      "file": "20270101-otoshidama.txt",
-      "publish_at": "2027-01-01T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270102-shrine-visit.txt",
-      "publish_at": "2027-01-02T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270102-hatsumoude.txt",
-      "publish_at": "2027-01-02T14:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20270102-kanji-suki.txt",
-      "publish_at": "2027-01-02T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270102-omikuji-daikichi.txt",
-      "publish_at": "2027-01-02T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270103-meeting-your-neighbor.txt",
-      "publish_at": "2027-01-03T11:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20270103-glue-nekojita.txt",
-      "publish_at": "2027-01-03T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270103-kotatsu.txt",
-      "publish_at": "2027-01-03T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270103-new-year-goal.txt",
-      "publish_at": "2027-01-03T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270104-back-to-work.txt",
-      "publish_at": "2027-01-04T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270104-fukubukuro.txt",
-      "publish_at": "2027-01-04T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270104-mata-kondo.txt",
-      "publish_at": "2027-01-04T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270105-lost-and-found.txt",
-      "publish_at": "2027-01-05T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270105-coin-locker.txt",
-      "publish_at": "2027-01-05T14:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20270105-twist-hatsuka.txt",
-      "publish_at": "2027-01-05T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270105-urusai.txt",
-      "publish_at": "2027-01-05T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270106-hospital.txt",
-      "publish_at": "2027-01-06T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270106-sumimasen-three.txt",
-      "publish_at": "2027-01-06T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270106-chopsticks-rice.txt",
-      "publish_at": "2027-01-06T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270107-conveyor-sushi.txt",
-      "publish_at": "2027-01-07T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270107-anata-boss.txt",
-      "publish_at": "2027-01-07T14:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20270107-kanji-mori.txt",
-      "publish_at": "2027-01-07T18:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270107-daijoubu-polite.txt",
-      "publish_at": "2027-01-07T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270108-moving-in.txt",
-      "publish_at": "2027-01-08T11:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270108-itadakimasu.txt",
-      "publish_at": "2027-01-08T14:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270108-ojama-shimasu.txt",
-      "publish_at": "2027-01-08T22:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270109-my-family.txt",
-      "publish_at": "2027-01-09T11:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20270109-kanji-shinjiru.txt",
-      "publish_at": "2027-01-09T18:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270110-aquarium.txt",
-      "publish_at": "2027-01-10T11:00:00Z"
-    },
-    {
-      "kind": "day",
-      "file": "day-01-morning.txt",
-      "publish_at": "2026-12-29T17:00:00Z"
-    },
-    {
-      "kind": "day",
-      "file": "day-02-cafe.txt",
-      "publish_at": "2026-12-30T17:00:00Z"
-    }
-  ],
-  "held_items": [
-    {
-      "kind": "lesson",
-      "file": "20261122-asking-for-directions.txt",
-      "publish_at": "2026-11-22T14:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261129-shopping-in-town.txt",
-      "publish_at": "2026-11-29T14:00:00Z"
-    }
-  ],
-  "held_note": "Held on 17 Nov 2026 for the growth test (see PLAN.md). scheduler.py ignores this list. To publish one again, move it back into items and set a new publish_at."
+ "_readme": "scheduler.py prepares everything listed here. paused=true stops it. lookahead_hours = how far ahead to render/upload. publish_at is UTC. Edit a publish_at or remove an item to change the plan; items whose docs/videos/<name>.youtube.txt exists are skipped.",
+ "paused": false,
+ "lookahead_hours": 48,
+ "min_lead_minutes": 20,
+ "items": [
+  {
+   "kind": "short",
+   "file": "20261102-kudasai-sounds-too-direct.txt",
+   "publish_at": "2026-11-02T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261103-stop-saying-sayonara.txt",
+   "publish_at": "2026-11-03T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261104-three-ways-to-say-excuse-me.txt",
+   "publish_at": "2026-11-04T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261106-daijoubu-yes-and-no.txt",
+   "publish_at": "2026-11-06T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261107-where-is-the-station.txt",
+   "publish_at": "2026-11-07T16:00:00Z"
+  },
+  {
+   "kind": "lesson",
+   "file": "20261108-ordering-at-a-cafe.txt",
+   "publish_at": "2026-11-08T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261109-stop-saying-watashi-wa.txt",
+   "publish_at": "2026-11-09T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261110-stop-saying-konnichiwa-at-night.txt",
+   "publish_at": "2026-11-10T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261111-three-ways-to-say-im-sorry.txt",
+   "publish_at": "2026-11-11T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261113-itadakimasu-is-not-thank-you.txt",
+   "publish_at": "2026-11-13T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261114-how-much-is-this.txt",
+   "publish_at": "2026-11-14T16:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261115-a-night-at-the-festival.txt",
+   "publish_at": "2026-11-15T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261116-hai-doesnt-always-mean-yes.txt",
+   "publish_at": "2026-11-16T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261117-three-ways-to-say-delicious.txt",
+   "publish_at": "2026-11-17T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261118-shrine-dont-touch.txt",
+   "publish_at": "2026-11-18T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261118-my-japanese-is-not-good-yet.txt",
+   "publish_at": "2026-11-18T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261119-are-you-full.txt",
+   "publish_at": "2026-11-19T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261120-textbook-vs-real-ramen.txt",
+   "publish_at": "2026-11-20T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261120-chotto-can-mean-no.txt",
+   "publish_at": "2026-11-20T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261121-anime-hero-never-give-up.txt",
+   "publish_at": "2026-11-21T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261121-where-is-the-toilet.txt",
+   "publish_at": "2026-11-21T16:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261122-anime-villain-too-slow.txt",
+   "publish_at": "2026-11-22T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261123-thank-you-friend-teacher-boss.txt",
+   "publish_at": "2026-11-23T14:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261123-the-wrong-train.txt",
+   "publish_at": "2026-11-23T18:00:00Z",
+   "title": "The Wrong Train"
+  },
+  {
+   "kind": "short",
+   "file": "20261123-suki-can-sound-like-a-confession.txt",
+   "publish_at": "2026-11-23T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261124-water-please-in-japanese.txt",
+   "publish_at": "2026-11-24T14:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261124-a-new-haircut.txt",
+   "publish_at": "2026-11-24T18:00:00Z",
+   "title": "A New Haircut"
+  },
+  {
+   "kind": "short",
+   "file": "20261124-how-to-say-im-full.txt",
+   "publish_at": "2026-11-24T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261125-two-polite-ways-to-say-no.txt",
+   "publish_at": "2026-11-25T14:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261125-mika-has-a-cold.txt",
+   "publish_at": "2026-11-25T18:00:00Z",
+   "title": "Mika Has a Cold"
+  },
+  {
+   "kind": "short",
+   "file": "20261125-three-ways-to-say-yes.txt",
+   "publish_at": "2026-11-25T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261126-at-the-convenience-store.txt",
+   "publish_at": "2026-11-26T22:00:00Z",
+   "title": "At the Convenience Store"
+  },
+  {
+   "kind": "story",
+   "file": "20261127-weekend-plans.txt",
+   "publish_at": "2026-11-27T17:00:00Z",
+   "title": "Weekend Plans"
+  },
+  {
+   "kind": "short",
+   "file": "20261127-stop-saying-kawaii-for-everything.txt",
+   "publish_at": "2026-11-27T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261128-count-to-ten-in-japanese.txt",
+   "publish_at": "2026-11-28T16:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261128-cooking-curry-together.txt",
+   "publish_at": "2026-11-28T20:00:00Z",
+   "title": "Cooking Curry Together"
+  },
+  {
+   "kind": "story",
+   "file": "20261129-alexs-umbrella.txt",
+   "publish_at": "2026-11-29T15:00:00Z",
+   "title": "Alex's Umbrella"
+  },
+  {
+   "kind": "story",
+   "file": "20261130-where-is-my-package.txt",
+   "publish_at": "2026-11-30T14:00:00Z",
+   "title": "Where Is My Package?"
+  },
+  {
+   "kind": "story",
+   "file": "20261201-alexs-first-tamagoyaki.txt",
+   "publish_at": "2026-12-01T15:00:00Z",
+   "title": "Alex's First Tamagoyaki"
+  },
+  {
+   "kind": "story",
+   "file": "20261202-sakamotos-cat.txt",
+   "publish_at": "2026-12-02T12:00:00Z",
+   "title": "Mr. Sakamoto's Cat"
+  },
+  {
+   "kind": "story",
+   "file": "20261203-study-night.txt",
+   "publish_at": "2026-12-03T22:00:00Z",
+   "title": "Study Night"
+  },
+  {
+   "kind": "story",
+   "file": "20261204-a-present-for-mom.txt",
+   "publish_at": "2026-12-04T17:00:00Z",
+   "title": "A Present for Mom"
+  },
+  {
+   "kind": "story",
+   "file": "20261205-first-snow.txt",
+   "publish_at": "2026-12-05T20:00:00Z",
+   "title": "First Snow"
+  },
+  {
+   "kind": "short",
+   "file": "20261206-card-payment.txt",
+   "publish_at": "2026-12-06T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261206-anata.txt",
+   "publish_at": "2026-12-06T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261207-english-menu.txt",
+   "publish_at": "2026-12-07T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261207-chopsticks-rice.txt",
+   "publish_at": "2026-12-07T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261208-one-more.txt",
+   "publish_at": "2026-12-08T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261208-sumimasen-thanks.txt",
+   "publish_at": "2026-12-08T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261209-no-bag.txt",
+   "publish_at": "2026-12-09T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261209-mazui.txt",
+   "publish_at": "2026-12-09T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261210-seat-free.txt",
+   "publish_at": "2026-12-10T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261210-kekkou.txt",
+   "publish_at": "2026-12-10T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261211-ordering-coffee.txt",
+   "publish_at": "2026-12-11T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261211-hot-drink.txt",
+   "publish_at": "2026-12-11T14:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261211-convenience-store.txt",
+   "publish_at": "2026-12-11T18:00:00Z",
+   "title": "At the Convenience Store"
+  },
+  {
+   "kind": "short",
+   "file": "20261211-yabai.txt",
+   "publish_at": "2026-12-11T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261212-hotel-check-in.txt",
+   "publish_at": "2026-12-12T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261212-slowly.txt",
+   "publish_at": "2026-12-12T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261212-ittekimasu.txt",
+   "publish_at": "2026-12-12T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261213-ordering-ramen.txt",
+   "publish_at": "2026-12-13T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261213-exit.txt",
+   "publish_at": "2026-12-13T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261213-osaki-ni.txt",
+   "publish_at": "2026-12-13T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261214-train-ticket.txt",
+   "publish_at": "2026-12-14T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261214-closing-time.txt",
+   "publish_at": "2026-12-14T14:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261214-ramen-shop.txt",
+   "publish_at": "2026-12-14T18:00:00Z",
+   "title": "At the Ramen Shop"
+  },
+  {
+   "kind": "short",
+   "file": "20261214-konbini-chopsticks.txt",
+   "publish_at": "2026-12-14T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261215-supermarket.txt",
+   "publish_at": "2026-12-15T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261215-recommend.txt",
+   "publish_at": "2026-12-15T14:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261215-kanji-iwa.txt",
+   "publish_at": "2026-12-15T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261215-hai-hai.txt",
+   "publish_at": "2026-12-15T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261216-time-and-plans.txt",
+   "publish_at": "2026-12-16T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261216-this-one.txt",
+   "publish_at": "2026-12-16T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261216-naruhodo.txt",
+   "publish_at": "2026-12-16T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261217-pharmacy.txt",
+   "publish_at": "2026-12-17T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261217-wifi.txt",
+   "publish_at": "2026-12-17T14:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261217-trying-on-a-sweater.txt",
+   "publish_at": "2026-12-17T18:00:00Z",
+   "title": "Trying on a Sweater"
+  },
+  {
+   "kind": "card",
+   "file": "20261217-whatsthis-drinks.txt",
+   "publish_at": "2026-12-17T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261217-gochisousama.txt",
+   "publish_at": "2026-12-17T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261218-hobbies.txt",
+   "publish_at": "2026-12-18T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261218-ticket-counter.txt",
+   "publish_at": "2026-12-18T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261218-christmas-plans.txt",
+   "publish_at": "2026-12-18T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261219-weather-talk.txt",
+   "publish_at": "2026-12-19T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261219-spicy.txt",
+   "publish_at": "2026-12-19T14:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261219-quiz-verbs.txt",
+   "publish_at": "2026-12-19T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261219-douzo-doumo.txt",
+   "publish_at": "2026-12-19T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261220-buying-clothes.txt",
+   "publish_at": "2026-12-20T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261220-photo-please.txt",
+   "publish_at": "2026-12-20T14:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261220-conveyor-belt-sushi.txt",
+   "publish_at": "2026-12-20T18:00:00Z",
+   "title": "At the Sushi Restaurant"
+  },
+  {
+   "kind": "short",
+   "file": "20261220-first-snow.txt",
+   "publish_at": "2026-12-20T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261221-post-office.txt",
+   "publish_at": "2026-12-21T11:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261221-glue-christmas-tree.txt",
+   "publish_at": "2026-12-21T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261221-hospital.txt",
+   "publish_at": "2026-12-21T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261221-gomen-boss.txt",
+   "publish_at": "2026-12-21T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261222-taxi.txt",
+   "publish_at": "2026-12-22T11:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261222-glue-snowman.txt",
+   "publish_at": "2026-12-22T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261222-sneeze-cold.txt",
+   "publish_at": "2026-12-22T14:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261222-twist-yoji.txt",
+   "publish_at": "2026-12-22T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261222-eeto.txt",
+   "publish_at": "2026-12-22T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261223-christmas-party-prep.txt",
+   "publish_at": "2026-12-23T11:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261223-glue-reindeer.txt",
+   "publish_at": "2026-12-23T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261223-xmas-cake.txt",
+   "publish_at": "2026-12-23T14:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261223-making-curry.txt",
+   "publish_at": "2026-12-23T18:00:00Z",
+   "title": "Making Curry at Home"
+  },
+  {
+   "kind": "short",
+   "file": "20261223-kfc-christmas.txt",
+   "publish_at": "2026-12-23T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261224-christmas-cake.txt",
+   "publish_at": "2026-12-24T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261224-merry-christmas.txt",
+   "publish_at": "2026-12-24T14:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261224-kanji-hayashi.txt",
+   "publish_at": "2026-12-24T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261224-tsumaranai.txt",
+   "publish_at": "2026-12-24T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261225-christmas-gifts.txt",
+   "publish_at": "2026-12-25T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261225-got-for-christmas.txt",
+   "publish_at": "2026-12-25T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261225-tanoshimi.txt",
+   "publish_at": "2026-12-25T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261226-souvenirs.txt",
+   "publish_at": "2026-12-26T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261226-osewa.txt",
+   "publish_at": "2026-12-26T14:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261226-festival-snacks.txt",
+   "publish_at": "2026-12-26T18:00:00Z",
+   "title": "Snacks at the Festival"
+  },
+  {
+   "kind": "card",
+   "file": "20261226-whatsthis-food.txt",
+   "publish_at": "2026-12-26T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261226-osouji.txt",
+   "publish_at": "2026-12-26T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261227-asking-for-directions.txt",
+   "publish_at": "2026-12-27T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261227-bonenkai.txt",
+   "publish_at": "2026-12-27T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261227-akemashite-too-early.txt",
+   "publish_at": "2026-12-27T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261228-year-end-cleaning.txt",
+   "publish_at": "2026-12-28T11:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261228-glue-ice-cream.txt",
+   "publish_at": "2026-12-28T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261228-yoi-otoshi.txt",
+   "publish_at": "2026-12-28T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261228-ganbatte.txt",
+   "publish_at": "2026-12-28T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261229-making-mochi.txt",
+   "publish_at": "2026-12-29T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261229-taxi.txt",
+   "publish_at": "2026-12-29T14:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261229-tea-at-the-cafe.txt",
+   "publish_at": "2026-12-29T18:00:00Z",
+   "title": "Tea at the Cafe"
+  },
+  {
+   "kind": "card",
+   "file": "20261229-kanji-mei.txt",
+   "publish_at": "2026-12-29T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261229-shoes-inside.txt",
+   "publish_at": "2026-12-29T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261230-new-year-groceries.txt",
+   "publish_at": "2026-12-30T11:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261230-glue-daijoubu.txt",
+   "publish_at": "2026-12-30T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261230-need-help.txt",
+   "publish_at": "2026-12-30T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261230-osechi.txt",
+   "publish_at": "2026-12-30T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261231-toshikoshi-soba-story.txt",
+   "publish_at": "2026-12-31T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261231-toshikoshi-soba.txt",
+   "publish_at": "2026-12-31T14:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261231-quiz-animals.txt",
+   "publish_at": "2026-12-31T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261231-joya-no-kane.txt",
+   "publish_at": "2026-12-31T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270101-new-year-greetings.txt",
+   "publish_at": "2027-01-01T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270101-happy-new-year.txt",
+   "publish_at": "2027-01-01T14:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20270101-rainy-day.txt",
+   "publish_at": "2027-01-01T18:00:00Z",
+   "title": "A Rainy Day"
+  },
+  {
+   "kind": "short",
+   "file": "20270101-otoshidama.txt",
+   "publish_at": "2027-01-01T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270102-shrine-visit.txt",
+   "publish_at": "2027-01-02T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270102-hatsumoude.txt",
+   "publish_at": "2027-01-02T14:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270102-kanji-suki.txt",
+   "publish_at": "2027-01-02T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270102-omikuji-daikichi.txt",
+   "publish_at": "2027-01-02T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270103-meeting-your-neighbor.txt",
+   "publish_at": "2027-01-03T11:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270103-glue-nekojita.txt",
+   "publish_at": "2027-01-03T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270103-kotatsu.txt",
+   "publish_at": "2027-01-03T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270103-new-year-goal.txt",
+   "publish_at": "2027-01-03T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270104-back-to-work.txt",
+   "publish_at": "2027-01-04T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270104-fukubukuro.txt",
+   "publish_at": "2027-01-04T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270104-mata-kondo.txt",
+   "publish_at": "2027-01-04T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270105-lost-and-found.txt",
+   "publish_at": "2027-01-05T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270105-coin-locker.txt",
+   "publish_at": "2027-01-05T14:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270105-twist-hatsuka.txt",
+   "publish_at": "2027-01-05T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270105-urusai.txt",
+   "publish_at": "2027-01-05T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270106-hospital.txt",
+   "publish_at": "2027-01-06T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270106-sumimasen-three.txt",
+   "publish_at": "2027-01-06T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270106-chopsticks-rice.txt",
+   "publish_at": "2027-01-06T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270107-conveyor-sushi.txt",
+   "publish_at": "2027-01-07T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270107-anata-boss.txt",
+   "publish_at": "2027-01-07T14:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270107-kanji-mori.txt",
+   "publish_at": "2027-01-07T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270107-daijoubu-polite.txt",
+   "publish_at": "2027-01-07T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270108-moving-in.txt",
+   "publish_at": "2027-01-08T11:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270108-itadakimasu.txt",
+   "publish_at": "2027-01-08T14:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270108-ojama-shimasu.txt",
+   "publish_at": "2027-01-08T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270109-my-family.txt",
+   "publish_at": "2027-01-09T11:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270109-kanji-shinjiru.txt",
+   "publish_at": "2027-01-09T18:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270110-aquarium.txt",
+   "publish_at": "2027-01-10T11:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-01-morning.txt",
+   "publish_at": "2026-12-29T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-02-cafe.txt",
+   "publish_at": "2026-12-30T17:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270112-1ni.txt",
+   "publish_at": "2027-01-12T18:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270114-karada.txt",
+   "publish_at": "2027-01-14T18:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270116-suki2.txt",
+   "publish_at": "2027-01-16T18:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270119-glue-oyu.txt",
+   "publish_at": "2027-01-19T18:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270121-otona.txt",
+   "publish_at": "2027-01-21T18:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270123-naku.txt",
+   "publish_at": "2027-01-23T18:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270126-jouzu.txt",
+   "publish_at": "2027-01-26T18:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270128-glue-onigiri.txt",
+   "publish_at": "2027-01-28T18:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270130-otoko.txt",
+   "publish_at": "2027-01-30T18:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270110-gokurousama.txt",
+   "publish_at": "2027-01-10T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270111-kawaii-kowai.txt",
+   "publish_at": "2027-01-11T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270113-biyouin.txt",
+   "publish_at": "2027-01-13T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270115-ojisan.txt",
+   "publish_at": "2027-01-15T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270117-kitte.txt",
+   "publish_at": "2027-01-17T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270118-imasu.txt",
+   "publish_at": "2027-01-18T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270120-kusuri.txt",
+   "publish_at": "2027-01-20T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270122-atatakai.txt",
+   "publish_at": "2027-01-22T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270124-tsumetai.txt",
+   "publish_at": "2027-01-24T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270125-wakarimasen.txt",
+   "publish_at": "2027-01-25T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270127-futari.txt",
+   "publish_at": "2027-01-27T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270129-ippon.txt",
+   "publish_at": "2027-01-29T22:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270131-hatachi.txt",
+   "publish_at": "2027-01-31T22:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270117-bookstore.txt",
+   "publish_at": "2027-01-17T11:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270124-lunch-plans.txt",
+   "publish_at": "2027-01-24T11:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270131-weekend-talk.txt",
+   "publish_at": "2027-01-31T11:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-03-the-particle-wa.txt",
+   "publish_at": "2027-01-01T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-04-the-word-desu.txt",
+   "publish_at": "2027-01-03T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-05-questions-with-ka.txt",
+   "publish_at": "2027-01-04T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-06-the-particle-no.txt",
+   "publish_at": "2027-01-06T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-07-ni-for-time.txt",
+   "publish_at": "2027-01-08T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-08-de-for-actions.txt",
+   "publish_at": "2027-01-10T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-09-arimasu-and-imasu.txt",
+   "publish_at": "2027-01-11T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-10-saying-you-like-things.txt",
+   "publish_at": "2027-01-13T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-11-yes-and-no-verbs.txt",
+   "publish_at": "2027-01-15T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-12-the-past-with-mashita.txt",
+   "publish_at": "2027-01-17T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-13-this-that-that-over-there.txt",
+   "publish_at": "2027-01-18T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-14-me-too-with-mo.txt",
+   "publish_at": "2027-01-20T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-15-and-with-the-word-to.txt",
+   "publish_at": "2027-01-22T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-16-from-and-until.txt",
+   "publish_at": "2027-01-24T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-17-asking-for-things.txt",
+   "publish_at": "2027-01-25T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-18-i-want-to-with-tai.txt",
+   "publish_at": "2027-01-27T17:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-19-not-cold-was-cold.txt",
+   "publish_at": "2027-01-29T17:00:00Z"
+  }
+ ],
+ "held_items": [
+  {
+   "kind": "lesson",
+   "file": "20261122-asking-for-directions.txt",
+   "publish_at": "2026-11-22T14:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261129-shopping-in-town.txt",
+   "publish_at": "2026-11-29T14:00:00Z"
+  }
+ ],
+ "held_note": "Held on 17 Nov 2026 for the growth test (see PLAN.md). scheduler.py ignores this list. To publish one again, move it back into items and set a new publish_at."
 }

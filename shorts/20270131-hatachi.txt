@@ -1,0 +1,18 @@
+title: Saying Age 20 in Japanese Is Different
+scene: cafe
+
+[story]
+Alex: にじゅっさいです！ | I'm twenty! (unusual)
+Mika: とくべつな ことばが あるよ。 | There's a special word.
+Mika: はたちです。 | I'm twenty.
+Alex: はたちです。 | I'm twenty.
+
+[vocab]
+vocab: はたちです。 | I'm twenty.
+example: はたちです。 | I'm twenty.
+
+[quiz]
+quiz: Which one is right? | にじゅっさいです！ | はたちです。 | とくべつな ことばが あるよ。 | B | "はたちです。" means I'm twenty.
+
+[ending]
+Mika and Alex: またね！ | See you!

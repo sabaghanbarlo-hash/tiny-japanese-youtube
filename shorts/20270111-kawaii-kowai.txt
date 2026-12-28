@@ -1,0 +1,18 @@
+title: Cute or Scary? One Sound Changes It in Japanese
+scene: park
+
+[story]
+Alex: この いぬ、こわい！ | This dog is scary!
+Mika: こわい？ | Scary?
+Mika: この いぬ、かわいい！ | This dog is cute!
+Alex: この いぬ、かわいい！ | This dog is cute!
+
+[vocab]
+vocab: この いぬ、かわいい！ | This dog is cute!
+example: この いぬ、かわいい！ | This dog is cute!
+
+[quiz]
+quiz: Which one is right? | この いぬ、こわい！ | この いぬ、かわいい！ | こわい？ | B | "この いぬ、かわいい！" means This dog is cute!
+
+[ending]
+Mika and Alex: またね！ | See you!

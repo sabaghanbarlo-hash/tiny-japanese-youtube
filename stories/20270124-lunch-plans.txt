@@ -1,0 +1,46 @@
+title: Japanese Conversation Practice: Making Lunch Plans | Day 33
+scene: classroom
+
+[story]
+@camera wide
+@scene classroom
+@camera two shot
+Mika: いっしょに ひるごはんを たべませんか。 | Shall we eat lunch together? | Issho ni hirugohan o tabemasen ka.
+> Alex nods
+@camera close on Alex
+Alex: いいですね。 | That sounds good. | Ii desu ne.
+> Mika nods
+@camera two shot
+Mika: なにが たべたいですか。 | What do you want to eat? | Nani ga tabetai desu ka.
+> Alex nods
+@camera close on Alex
+Alex: ラーメンが たべたいです。 | I want to eat ramen. | Raamen ga tabetai desu.
+> Mika nods
+@camera two shot
+Mika: じゃあ、じゅうにじに いきましょう。 | Then let's go at twelve. | Jaa, juuniji ni ikimashou.
+> Alex nods
+@camera close on Alex
+Alex: はい、たのしみです。 | Yes, I'm looking forward to it. | Hai, tanoshimi desu.
+> Mika nods
+@camera wide
+> Mika waves
+
+[vocab]
+vocab: ひるごはん | lunch | hirugohan
+example: いっしょに ひるごはんを たべませんか。 | Shall we eat lunch together?
+vocab: いっしょに | together | issho ni
+example: いっしょに ひるごはんを たべませんか。 | Shall we eat lunch together?
+vocab: たのしみ | looking forward | tanoshimi
+example: はい、たのしみです。 | Yes, I'm looking forward to it.
+
+[grammar]
+grammar: Verb + ませんか | Invite someone politely
+example: いっしょに ひるごはんを たべませんか。 | Shall we eat lunch together?
+
+[quiz]
+quiz: What does ひるごはん mean? | lunch | together | looking forward | A | ひるごはん means lunch.
+quiz: What does いっしょに mean? | lunch | together | looking forward | B | いっしょに means together.
+quiz: What does たのしみ mean? | lunch | together | looking forward | C | たのしみ means looking forward.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!

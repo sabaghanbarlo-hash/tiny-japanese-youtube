@@ -1,0 +1,18 @@
+title: "Two People" in Japanese Isn't "Ninin"
+scene: restaurant
+
+[story]
+Alex: ににんです！ | Two people! (wrong)
+Mika: ににん？ | Ninin?
+Mika: ふたりです。 | Two people.
+Alex: ふたりです。 | Two people.
+
+[vocab]
+vocab: ふたりです。 | Two people.
+example: ふたりです。 | Two people.
+
+[quiz]
+quiz: Which one is right? | ににんです！ | ふたりです。 | ににん？ | B | "ふたりです。" means Two people.
+
+[ending]
+Mika and Alex: またね！ | See you!
