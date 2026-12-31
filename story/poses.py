@@ -1,0 +1,74 @@
+"""Held body poses. Script line before dialogue: @pose Alex bed cast | Mika sit   (lasts until changed, '@pose Alex stand', or a new scene)."""
+from PIL import Image, ImageDraw
+
+WORDS = ("stand", "sit", "bed", "cast", "crutches")
+CAST, EDGE = (250, 250, 246), (170, 170, 176)
+
+
+def parse(text, chars, current):
+    new = dict(current)
+    for part in text.split("|"):
+        name, *words = part.split()
+        name = name.capitalize()
+        if name not in chars or not words or any(w not in WORDS for w in words):
+            raise ValueError(f"@pose NAME {' / '.join(WORDS)} (got '{part.strip()}')")
+        if words == ["stand"]:
+            new.pop(name, None)
+        else:
+            new[name] = tuple(words)
+    return new
+
+
+def draw(sprite, words):
+    """Return the posed sprite (RGBA), same bottom line as the standing one."""
+    s = sprite.crop(sprite.getbbox())
+    w, h = s.size
+    if "bed" in words:
+        W, H = int(w * 1.7), int(h * 0.82)
+        out = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
+        d.rounded_rectangle((0, H * .25, W * .08, H), 20, fill=(150, 160, 176))                      # headboard
+        d.rounded_rectangle((0, H * .66, W, H * .84), 24, fill=(238, 244, 248), outline=EDGE, width=4)
+        for x in (W * .06, W * .92):
+            d.rectangle((x, H * .84, x + W * .025, H), fill=(150, 160, 176))
+        d.rounded_rectangle((W * .08, H * .45, W * .34, H * .7), 50, fill=(255, 255, 255), outline=EDGE, width=4)
+        top = s.crop((0, 0, w, int(h * .62)))
+        out.alpha_composite(top, (int(W * .04), int(H * .7 - top.height)))                           # head and chest, propped up
+        d.rounded_rectangle((W * .3, H * .55, W * (.7 if "cast" in words else .97), H * .72), 40, fill=(150, 196, 220))
+        if "cast" in words:
+            d.line((W * .66, H * .63, W * .9, H * .45), fill=CAST, width=int(h * .11))
+            d.line((W * .86, H * .48, W * .86, H * .05), fill=EDGE, width=6)                        # sling
+            d.ellipse((W * .88, H * .39, W * .95, H * .49), fill=(250, 214, 190))                   # toes
+        return out
+    out = Image.new("RGBA", (int(w * 1.6), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
+    ox = int(w * .3)
+
+    def cast(a, b):
+        d.line((*a, *b), fill=(90, 90, 100), width=int(h * .13))
+        d.line((*a, *b), fill=CAST, width=int(h * .13) - 10)
+        d.ellipse((b[0] - 22, b[1] - 22, b[0] + 30, b[1] + 22), fill=(250, 214, 190), outline=(90, 90, 100), width=4)
+    if "sit" in words:
+        out.alpha_composite(s.crop((0, 0, w, int(h * .68))), (ox, int(h * .12)))
+        for k, x in enumerate((ox + w * .26, ox + w * .54)):
+            if k == 1 and "cast" in words:
+                cast((x + w * .1, h * .82), (ox + w * 1.1, h * .9))
+                continue
+            d.rounded_rectangle((x, h * .76, x + w * .2, h * .97), 30, fill=(96, 112, 150))
+            d.ellipse((x - w * .02, h * .94, x + w * .23, h), fill=(96, 66, 60))
+        return out
+    out.alpha_composite(s, (ox, 0))
+    if "cast" in words:
+        cast((ox + w * .64, h * .72), (ox + w * .68, h * .95))
+    if "crutches" in words:
+        for x, dx in ((ox - w * .02, -w * .2), (ox + w * 1.02, w * .2)):
+            d.line((x, h * .52, x + dx, h - 6), fill=(90, 90, 100), width=20)
+            d.line((x - 40, h * .52, x + 40, h * .52), fill=(90, 90, 100), width=26)
+    return out
+
+
+def sofa(d, xs, floor):
+    """One shared couch behind everyone who is sitting."""
+    x0, x1 = min(xs) - 230, max(xs) + 230
+    d.rounded_rectangle((x0, floor - 330, x1, floor - 40), 60, fill=(198, 112, 96))
+    d.rounded_rectangle((x0, floor - 130, x1, floor - 30), 40, fill=(222, 138, 118))
+    for x in (x0 - 30, x1 - 50):
+        d.rounded_rectangle((x, floor - 210, x + 80, floor - 20), 36, fill=(176, 94, 80))

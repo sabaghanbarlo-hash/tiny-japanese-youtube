@@ -18,6 +18,7 @@ Same characters and look as the Tiny Japanese Reels project, but landscape.
 import argparse, asyncio, bisect, functools, glob, math, os, random, re, subprocess, sys, tempfile, time, wave
 import numpy as np
 import phone_screen
+import poses
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS, SR = 1920, 1080, 24, 24000
@@ -485,6 +486,7 @@ def parse_script(path):
     pending_scene = None
     pending_dirs = []
     pending_phone = None
+    held = {}
     for n, raw in enumerate(A.normalize(open(path, encoding="utf-8").read()).split("\n"), 1):
         s = raw.strip()
         if not s or s.startswith("#"):
@@ -514,6 +516,7 @@ def parse_script(path):
                 if pending_dirs:
                     pending_dirs.append(("scene", sc))
                 pending_scene = sc
+                held = {}
                 continue
             m = re.match(r"^@(weather|time)\s+(.+)$", s, re.I)
             if m:
@@ -528,6 +531,13 @@ def parse_script(path):
                 if m[1].capitalize() not in CHARS:
                     die(f"line {n}: unknown phone owner '{m[1]}'")
                 pending_phone = (m[1].capitalize(), (m[2] or "").strip())
+                continue
+            m = re.match(r"^@pose\s+(.+)$", s, re.I)
+            if m:
+                try:
+                    held = poses.parse(m[1], CHARS, held)
+                except ValueError as e:
+                    die(f"line {n}: {e}")
                 continue
             m = re.match(r"^@camera\s+(.+)$", s, re.I)
             if m:
@@ -560,6 +570,7 @@ def parse_script(path):
                 pending_dirs = []
             if tag:
                 ln["tag"] = tag
+            ln["poses"] = held
             if pending_phone:
                 ln["phone"], pending_phone = pending_phone, None
             (story if sec == "story" else ending).append(ln)

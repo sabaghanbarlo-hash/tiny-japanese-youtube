@@ -9,7 +9,7 @@ import lesson as L
 
 MODELS = [os.environ.get("GEMINI_MODEL") or "gemini-flash-latest", "gemini-flash-lite-latest"]
 SPOKEN = re.compile(r"^[A-Za-z]+(?:\s+(?:and|&)\s+[A-Za-z]+)?\s*[:：]")
-ALLOWED = re.compile(r"^(>|&|@scene |@camera |@phone |@weather |@time )")
+ALLOWED = re.compile(r"^(>|&|@scene |@camera |@phone |@pose |@weather |@time )")
 
 
 def split(text):
@@ -83,6 +83,8 @@ if __name__ == "__main__":
     a = argparse.ArgumentParser(); a.add_argument("script"); a.add_argument("-o", "--out", required=True); o = a.parse_args()
     text = open(o.script, encoding="utf-8").read()
     try:
+        if "\n@pose " in text:
+            raise RuntimeError("hand-staged story (@pose)")
         new = direct(text)
         print("directed by Gemini")
     except Exception as e:
