@@ -1,0 +1,37 @@
+title: Japanese Conversation Practice: Visiting Alex in the Hospital (JLPT N5) | Day 22
+scene: hospital
+
+[story]
+Mika: アレックスさん、こんにちは。 だいじょうぶですか。 | Hello, Alex. Are you okay? | Arekkusu-san, konnichiwa. Daijoubu desu ka.
+Alex: ミカさん、きてくれて ありがとう。 | Mika, thank you for coming. | Mika-san, kite kurete arigatou.
+Mika: あしを どうしましたか。 | What happened to your leg? | Ashi o doushimashita ka.
+Alex: サッカーで あしを おって しまいました。 | I broke my leg playing soccer. | Sakkaa de ashi o otte shimaimashita.
+Mika: それは たいへんでしたね。 いたみますか。 | That must have been tough. Does it hurt? | Sore wa taihen deshita ne. Itamimasu ka.
+Alex: いまは もう いたくないですよ。 | It doesn't hurt anymore now. | Ima wa mou itakunai desu yo.
+Hana: しつれいします。 あたたかい おちゃを どうぞ。 | Excuse me. Here is some warm tea. | Shitsurei shimasu. Atatakai ocha o douzo.
+Alex: かんごしさん、ありがとうございます。 | Nurse, thank you very much. | Kangoshi-san, arigatou gozaimasu.
+Hana: きょうは ゆっくり やすんで くださいね。 | Please rest well today. | Kyou wa yukkuri yasunde kudasai ne.
+Mika: わたしも おちゃを いただきます。 | I will have some tea too. | Watashi mo ocha o itadakimasu.
+Alex: あたたかい おちゃは おちつきますね。 | Warm tea is calming, isn't it? | Atatakai ocha wa ochitsukimasu ne.
+Mika: はやく よくなって くださいね。 | Please get well soon. | Hayaku yoku natte kudasai ne.
+Alex: ありがとう、がんばります！ | Thank you, I'll do my best! | Arigatou, gambarimasu!
+
+[vocab]
+vocab: あし | leg / foot | ashi
+example: あしが いたいです。 | My leg hurts. | Ashi ga itai desu.
+vocab: かんごし | nurse | kangoshi
+example: しんせつな かんごしさん | a kind nurse | shinsetsu na kangoshi-san
+vocab: やすむ | to rest | yasumu
+example: きょうは やすみます。 | I will rest today. | Kyou wa yasumimasu.
+
+[grammar]
+grammar: Verb [Te-form] + ください | Please do ...
+example: ゆっくり やすんで ください。 | Please rest well. | Yukkuri yasunde kudasai.
+
+[quiz]
+quiz: What does あし mean? | leg | hand | head | A | あし means leg or foot.
+quiz: What did Hana the nurse bring? | tea | soup | medicine | A | Hana brought tea (おちゃ).
+quiz: How did Alex injure his leg? | playing soccer | falling off a bicycle | running | A | Alex broke his leg playing soccer (サッカーで).
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!
