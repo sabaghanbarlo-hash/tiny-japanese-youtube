@@ -1,0 +1,54 @@
+# directed
+title: Japanese Conversation Practice: Alex Breaks His Leg (JLPT N5) | Day 22
+scene: bedroom
+
+[story]
+@scene hospital
+@pose Alex bed cast | Mika sit
+> Mika enters left
+> Mika walks to center
+> Mika looks worried
+Mika: あしは だいじょうぶですか。 | Is your leg okay? | Ashi wa daijoubu desu ka.
+Alex: ざんねんです。けがを しました。 | Too bad. I got injured. | Zannen desu. Kega o shimashita.
+> Mika exits left
+> Alex exits right
+@scene bedroom
+@pose Alex bed cast
+> Hana enters right
+> Hana walks to 70
+> Hana holds a tray
+> Hana pours tea for 5
+Hana: おちゃを いれました。のんでください。 | I made tea. Please drink. | Ocha o iremashita. Nonde kudasai.
+Alex: ありがとう！あたたかい おちゃですね。 | Thank you! It is warm tea. | Arigatou! Atatakai ocha desu ne.
+@pose Alex bed cast
+> Alex holds a mug
+> Alex drinks
+Mika: ゆっくり やすんで ください。 | Please rest slowly. | Yukkuri yasunde kudasai.
+Alex: おいしいです。げんきに なります。 | It is delicious. I am getting well. | Oishii desu. Genki ni narimasu.
+@pose Alex bed cast
+> Mika enters left
+> Mika walks to center
+> Mika looks happy
+> Hana nods
+Hana: はやく よくなると いいですね。 | I hope you get well soon. | Hayaku yoku naru to ii desu ne.
+Alex: はい、がんばります。 | Yes, I will do my best. | Hai, gambarimasu.
+
+[vocab]
+vocab: けが | injury | kega
+example: けがを しました。 | I got injured. | Kega o shimashita.
+vocab: おちゃ | tea | ocha
+example: おちゃを のみます。 | I drink tea. | Ocha o nomimasu.
+vocab: やすむ | to rest | yasumu
+example: ゆっくり やすみます。 | I rest slowly. | Yukkuri yasumimasu.
+
+[grammar]
+grammar: Verb + と いいですね | Use this to express a hope or wish for someone else.
+example: はやく よくなると いいですね。 | I hope you get well soon. | Hayaku yoku naru to ii desu ne.
+
+[quiz]
+quiz: What did Alex break? | leg | arm | hand | A | Alex broke his leg.
+quiz: What did Hana bring? | tea | water | juice | A | Hana brought tea.
+quiz: What does けが mean? | injury | food | tea | A | けが means injury.
+
+[ending]
+Mika and Hana: またね！ | See you again! | Mata ne!
