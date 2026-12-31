@@ -196,7 +196,7 @@ def set_thumbnail(token, video_id, path):
         return "no thumbnail file"
     with open(path, "rb") as f:
         r = requests.post(f"{UPLOAD_API}/thumbnails/set?videoId={video_id}&uploadType=media", data=f.read(), timeout=120,
-                          headers={"Authorization": f"Bearer {token}", "Content-Type": "image/png"})
+                          headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg" if path.endswith(".jpg") else "image/png"})
     if r.status_code == 200:
         return "set"
     return f"not set ({r.status_code}): the channel may need phone verification for custom thumbnails"

@@ -83,6 +83,50 @@ def metadata(stem, caption):
     return title, desc
 
 
+def cover_bytes(stem):
+    """The Reel's designed cover from the Instagram repo; posted French items are looked up in its history."""
+    path = f"{'output' if KIND == 'jp' else 'queue/videos'}/{stem}.jpg"
+    r = first_ok([raw(path)])
+    if r is None:
+        hdr = {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"} if os.environ.get("GITHUB_TOKEN") else {}
+        commits = get(f"https://api.github.com/repos/{OWNER}/{SRC}/commits", params={"path": path}, headers=hdr).json()
+        for c in reversed(commits if isinstance(commits, list) else []):
+            r = first_ok([f"https://raw.githubusercontent.com/{OWNER}/{SRC}/{c['sha']}/{path}"])
+            if r is not None:
+                break
+    return r.content if r is not None else None
+
+
+def fix_thumbnails(limit=4):
+    """Put a thumbnail on any uploaded video that does not have one yet (a few per run, to respect YouTube limits)."""
+    token, done = None, 0
+    for p in sorted(glob.glob(os.path.join(MARKERS, "*.youtube.txt")), reverse=True):
+        text = open(p, encoding="utf-8").read()
+        name = os.path.basename(p)[:-len(".youtube.txt")]
+        vid = re.search(r"youtu\.be/([\w-]+)", text)
+        if not vid or re.search(r"^thumbnail: (set|unavailable)", text, re.M) or (not name.startswith("xp-") and "thumbnail:" not in text):
+            continue
+        if name.startswith("xp-"):
+            data = cover_bytes(name[3:])
+            img = os.path.join(tempfile.gettempdir(), name + ".jpg")
+            if data:
+                open(img, "wb").write(data)
+        else:
+            img = os.path.join(MARKERS, name + ".thumbnail.png")
+            data = os.path.exists(img)
+        if data:
+            token = token or upload.access_token()
+            result = upload.set_thumbnail(token, vid.group(1), img)
+        else:
+            result = "unavailable"
+        print(f"{name}: thumbnail {result}")
+        text = re.sub(r"^thumbnail:.*\n?", "", text, flags=re.M)
+        open(p, "w", encoding="utf-8").write(text + f"thumbnail: {result}\n")
+        done += 1
+        if done >= limit or "429" in result:
+            break
+
+
 def main():
     only = os.environ.get("ONLY_STEM", "").strip()
     dry = os.environ.get("DRY_RUN") == "1"
@@ -131,3 +175,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    if os.environ.get("DRY_RUN") != "1":
+        fix_thumbnails()

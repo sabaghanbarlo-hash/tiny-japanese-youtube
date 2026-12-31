@@ -53,7 +53,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p docs/videos
-          git add docs/videos/xp-*.youtube.txt 2>/dev/null || true
+          git add docs/videos/*.youtube.txt 2>/dev/null || true
           git commit -m "Cross-post: record uploads" || exit 0
           for i in 1 2 3 4 5 6; do
             git pull --rebase origin main && git push origin HEAD:main && break
