@@ -11,7 +11,7 @@ schedule.json:  "paused": true stops everything.  "lookahead_hours" = how far ah
 Each item: kind (short | lesson | story | scene | card), file (script name inside shorts/, lessons/ or stories/),
 publish_at (UTC, YYYY-MM-DDTHH:MM:SSZ).  A video that already has docs/videos/<name>.youtube.txt is skipped.
 """
-import argparse, datetime as dt, json, os, shutil, subprocess, sys
+import argparse, datetime as dt, json, os, shutil, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
@@ -45,7 +45,12 @@ def render(kind, script, outdir):
         if rc == 0 and sh([sys.executable, "story/make_cover.py", script, cover]) != 0:
             sh([sys.executable, "thumb.py", script, cover])
         return rc
-    rc = sh([sys.executable, "story/lesson.py", script, "-o", outdir])
+    staged = os.path.join(tempfile.mkdtemp(), os.path.basename(script))     # same name, so output files keep their names
+    if sh([sys.executable, "story/director.py", script, "-o", staged]) != 0:
+        staged = script
+    rc = sh([sys.executable, "story/lesson.py", staged, "-o", outdir])
+    if rc != 0 and staged != script:
+        rc = sh([sys.executable, "story/lesson.py", script, "-o", outdir])
     if rc == 0:
         sh([sys.executable, "story/make_cover.py", script, cover])
     return rc
