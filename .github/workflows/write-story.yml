@@ -1,0 +1,46 @@
+name: Write a new story
+
+on:
+  workflow_dispatch:
+    inputs:
+      idea:
+        description: "What happens in the story? One line."
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install system packages
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+      - name: Write and stage the story
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IDEA: ${{ github.event.inputs.idea }}
+        run: python story/writer.py "$IDEA"
+      - name: Render preview
+        env:
+          STRICT_VOICE: "1"
+        run: python story/lesson.py drafts/$(ls -t drafts | head -1) -o output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview-video
+          path: output/
+      - name: Save the draft script
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add drafts
+          git commit -m "Add story draft"
+          git pull --rebase origin ${{ github.ref_name }}
+          git push

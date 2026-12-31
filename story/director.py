@@ -28,14 +28,14 @@ def assemble(head, lines, tail, plan):
     return head + "[story]\n" + "\n".join(out) + "\n\n" + tail
 
 
-def ask(prompt):
+def ask(prompt, timeout=90):
     err = None
     for model in MODELS:
         for wait in (0, 15):
             time.sleep(wait)
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=90,
+                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=timeout,
                                   json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json"}})
                 if r.ok:
                     return json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
@@ -87,7 +87,7 @@ if __name__ == "__main__":
     a = argparse.ArgumentParser(); a.add_argument("script"); a.add_argument("-o", "--out", required=True); o = a.parse_args()
     text = open(o.script, encoding="utf-8").read()
     try:
-        if "\n@pose " in text:
+        if "\n@pose " in text or text.startswith("# directed"):
             raise RuntimeError("hand-staged story (@pose)")
         new = direct(text)
         print("directed by Gemini")
