@@ -53,6 +53,10 @@ Use ONLY commands documented in this guide:
 {guide}
 Extra command: "@phone NAME" (optional "@phone NAME | incoming message in Japanese") placed before a spoken line shows a close-up
 of NAME's hand holding a phone, sending that line as a chat message. Use it once or twice, on a line that could be a text message.
+Extra command: "@pose NAME words" holds a body pose until changed or until the next @scene. Words: sit (on a couch), bed (lying in bed),
+cast (broken leg in a cast), crutches, stand (back to normal). Combine people with "|", e.g. "@pose Alex bed cast | Mika sit".
+Whenever the dialogue says or implies someone is sitting, resting, in bed, injured or on crutches, you MUST show it with @pose
+(repeat it after every @scene where it still applies). Never use these poses when the dialogue does not call for them.
 Scenes available: {', '.join(L.SCENES)}.
 Rules: use 2 or 3 different places; when changing place, the characters exit, then "@scene x", then enter. Give characters something to do
 in most gaps. Every line must make sense where it is spoken: lines about this room, this food or this shop stay in that place.
