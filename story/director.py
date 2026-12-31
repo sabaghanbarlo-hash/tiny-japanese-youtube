@@ -31,7 +31,7 @@ def assemble(head, lines, tail, plan):
 def ask(prompt, timeout=90):
     err = None
     for model in MODELS:
-        for wait in (0, 15):
+        for wait in (0, 20, 60, 120):
             time.sleep(wait)
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
