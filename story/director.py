@@ -69,9 +69,13 @@ Spoken lines:
     for attempt in range(3):
         res = ask(prompt)
         try:
-            new = assemble(head, lines, tail, {int(p["before"]): p["directions"] for p in res["plan"]})
-            if len({l for l in new.split("\n") if l.startswith("@scene")}) < 2 or "\n@phone " not in new:
-                raise ValueError("too flat: need at least 2 different @scene places and at least 1 @phone close-up")
+            plan = {}
+            for p in res["plan"]:
+                plan.setdefault(int(p["before"]), []).extend(p["directions"])
+            new = assemble(head, lines, tail, plan)
+            places = {l.split()[1] for l in new.split("\n") if l.startswith(("@scene ", "scene:")) and len(l.split()) > 1}
+            if len(places) < 2:
+                raise ValueError("too flat: use at least 2 different places (add '@scene x' lines)")
             with tempfile.TemporaryDirectory() as tmp:
                 f = os.path.join(tmp, "s.txt")
                 open(f, "w", encoding="utf-8").write(new)
