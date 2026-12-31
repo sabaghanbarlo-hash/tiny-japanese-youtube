@@ -1,0 +1,67 @@
+"""Hard logic rules for a staged story. fix() repairs what it can and returns the problems it cannot."""
+import re
+
+MOVE = r"(?:enters?|exits?|walks?|runs?|leaves?|goes|go|hops?|cheers?)"
+DIR = re.compile(r"^([>&])\s*(.+?)\s+(" + MOVE + r")\b(.*)$", re.I)
+SAY = re.compile(r"^([A-Za-z]+(?:\s+(?:and|&)\s+[A-Za-z]+)?)\s*[:：]")
+
+
+def fix(text, chars):
+    head, rest = text.split("[story]", 1)
+    m = re.search(r"^\[(vocab|grammar|quiz|ending)\]", rest, re.M)
+    body, tail = (rest[:m.start()], rest[m.start():]) if m else (rest, "")
+    present = {n for n, c in chars.items() if not c.get("extra")}
+    held, hurt, out, problems = {}, {}, [], []
+
+    def pose_line():
+        return "@pose " + " | ".join(f"{n} {' '.join(w)}" for n, w in held.items())
+
+    for raw in body.split("\n"):
+        s = raw.strip()
+        if s.startswith("@scene "):
+            out.append(s)
+            held = dict(hurt)                    # an injury travels to the next place
+            if held:
+                out.append(pose_line())
+            continue
+        if s.startswith("@pose "):
+            for part in s[6:].split("|"):
+                name, *words = part.split()
+                name = name.capitalize()
+                if name in hurt:
+                    if words == ["stand"]:
+                        words = ["cast", "crutches"]
+                    elif "cast" not in words:
+                        words = words + ["cast"]
+                if words == ["stand"]:
+                    held.pop(name, None)
+                else:
+                    held[name] = words
+                    present.add(name)
+                    if "cast" in words or "bed" in words:
+                        hurt[name] = words
+            if held:
+                out.append(pose_line())
+                continue
+        d = DIR.match(s)
+        if d:
+            names = [n for n in chars if re.search(rf"\b{n}\b", d[2], re.I)]
+            if re.match(r"(both|everyone|all)\b", d[2], re.I):
+                names = sorted(present)
+            free = [n for n in names if n not in hurt or "crutches" in held.get(n, [])]
+            if names and not free:
+                continue                         # an injured character cannot walk
+            if names and free != names:
+                s = f"{d[1]} {' and '.join(free)} {d[3]}{d[4]}"
+            verb = d[3].lower()
+            if verb.startswith("enter"):
+                present.update(free)
+            elif verb.startswith(("exit", "leave")):
+                present.difference_update(free)
+        said = SAY.match(s)
+        if said:
+            for n in re.split(r"\s+(?:and|&)\s+", said[1]):
+                if n.capitalize() in chars and n.capitalize() not in present:
+                    problems.append(f"{n} speaks but is not in the room: '{s.split('|')[0].strip()}'")
+        out.append(s)
+    return head + "[story]\n" + "\n".join(out).strip("\n") + "\n\n" + tail, problems

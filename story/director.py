@@ -6,6 +6,7 @@ import requests
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import lesson as L
+import continuity
 
 MODELS = [os.environ.get("GEMINI_MODEL") or "gemini-flash-latest", "gemini-flash-lite-latest"]
 SPOKEN = re.compile(r"^[A-Za-z]+(?:\s+(?:and|&)\s+[A-Za-z]+)?\s*[:：]")
@@ -45,6 +46,15 @@ def ask(prompt, timeout=90):
     raise RuntimeError(err)
 
 
+def review(script):
+    """A second, strict read: does what we SEE agree with what is SAID?"""
+    return ask("""You are a strict continuity editor. Read this staged animation script (@ and > lines are what viewers see).
+List every logical contradiction: an injured or sick person walking or leaving; a speaker or listener missing from the room;
+a place that changes with no reason given in the dialogue; a room that does not match the situation (a hospital patient shown at home);
+an action that disagrees with the line. Ignore matters of taste. Return JSON {"problems": ["..."]} (empty list if none).
+""" + script.split("[vocab]")[0]).get("problems", [])
+
+
 def direct(text):
     head, lines, tail = split(text)
     guide = open(os.path.join(HERE, "DIRECTING.md"), encoding="utf-8").read()
@@ -58,9 +68,9 @@ cast (broken leg in a cast), crutches, stand (back to normal). Combine people wi
 Whenever the dialogue says or implies someone is sitting, resting, in bed, injured or on crutches, you MUST show it with @pose
 (repeat it after every @scene where it still applies). Never use these poses when the dialogue does not call for them.
 Scenes available: {', '.join(L.SCENES)}.
-Rules: use 2 or 3 different places; when changing place, the characters exit, then "@scene x", then enter. Give characters something to do
-in most gaps. Every line must make sense where it is spoken: lines about this room, this food or this shop stay in that place.
-If no line fits a second place, put the other place before the first line (a silent arrival, e.g. on the street) or after the last line.
+LOGIC COMES FIRST. Change place only when the dialogue gives a reason; staying in one place is correct if the talk stays there.
+A patient in hospital stays in the hospital scene. An injured person never walks, exits or leaves without crutches.
+Everyone who speaks must be in the room. Every line must make sense where it is spoken. Give the others something to do.
 Return JSON {{"plan": [{{"before": <line index>, "directions": ["> Mika enters left", ...]}}]}}. Index {len(lines)} means after the last line.
 Old staging script (replace its staging):
 {text.split('[vocab]')[0]}
@@ -73,9 +83,10 @@ Spoken lines:
             for p in res["plan"]:
                 plan.setdefault(int(p["before"]), []).extend(p["directions"])
             new = assemble(head, lines, tail, plan)
-            places = {l.split()[1] for l in new.split("\n") if l.startswith(("@scene ", "scene:")) and len(l.split()) > 1}
-            if len(places) < 2:
-                raise ValueError("too flat: use at least 2 different places (add '@scene x' lines)")
+            new, problems = continuity.fix(new, L.CHARS)
+            problems += review(new)
+            if problems:
+                raise ValueError("logic errors: " + "; ".join(problems))
             with tempfile.TemporaryDirectory() as tmp:
                 f = os.path.join(tmp, "s.txt")
                 open(f, "w", encoding="utf-8").write(new)

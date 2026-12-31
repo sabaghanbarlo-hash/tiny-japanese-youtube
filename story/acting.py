@@ -815,6 +815,10 @@ def story_line(tr, stage, mark, ln, prev):
                 flush(cur)
                 cur = it[1]
                 group = []
+                for nm in ln.get("poses", {}):            # posed people are already there, they do not walk in
+                    if not stage.vis_at(nm, tr.t):
+                        stage.moves[nm].append((tr.t, tr.t, stage.x_at(nm, tr.t), stage.home[nm]))
+                        stage.vis[nm].append((tr.t, True))
             elif it[0] in ("weather", "time"):
                 flush(cur)
                 stage.set_atmos(it[0], it[1])
@@ -1445,7 +1449,7 @@ def draw_characters(R, fr, seg, i, tt, who, mouth):
     if sitters:
         L.poses.sofa(ImageDraw.Draw(fr), [e["cx"] for e in sitters], max(e["y"] + e["s"].getbbox()[3] for e in sitters))
     for e in lay:
-        if e["nm"] in held and not e["st"]["walking"]:
+        if e["nm"] in held and (not e["st"]["walking"] or "crutches" in held[e["nm"]]):
             new = L.poses.draw(e["s"], held[e["nm"]])
             bottom = e["y"] + e["s"].getbbox()[3]
             e.update(s=new, x=int(e["cx"] - new.width // 2), y=int(bottom - new.height))

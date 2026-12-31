@@ -26,7 +26,8 @@ The speakers are {', '.join(n for n in L.CHARS)} (use the two leads unless a gue
 Do NOT write any lines starting with @ or > or &.
 The animation can show: walking, entering and leaving, changing place ({', '.join(L.SCENES)}), phone calls and chat messages, holding items,
 cooking, eating, drinking, pouring tea, carrying a tray, gestures and feelings, sitting on a couch, lying in bed, a leg cast, crutches.
-Keep the events to these. List any event you still need that is not in that list.
+Logic matters most: every move to a new place and every new person arriving must be explained in a spoken line,
+and nobody does what their condition makes impossible. Keep the events to these. List any event you still need that is not in that list.
 Return JSON {{"script": "<the whole file>", "cannot_show": ["..."]}}"""
     for attempt in range(3):
         res = D.ask(prompt, timeout=180)
