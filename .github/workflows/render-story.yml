@@ -28,6 +28,12 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk
       - name: Install Python packages
         run: pip install -r requirements.txt
+      - name: Gemini director
+        if: ${{ github.event.inputs.story != '' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          STORY: ${{ github.event.inputs.story }}
+        run: python story/director.py "stories/$STORY" -o "stories/$STORY"
       - name: Render
         env:
           STRICT_VOICE: "1"

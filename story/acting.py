@@ -1439,6 +1439,16 @@ def draw_characters(R, fr, seg, i, tt, who, mouth):
         y0 = SOLE_Y - (s.height - _sole_pad(nm)) + 34 * st.get("lane", 0.0)    # sprite top when the soles are on the ground (+ front lane)
         lay.append(dict(nm=nm, st=st, s=s, x=int(st["x"] - s.width // 2), y=int(y0 - bob), y0=int(y0),
                         cx=st["x"], mirror=st["mirror"], open=is_open, speaking=speaking))
+    held = next((s2["line"].get("poses", {}) for s2 in reversed(B["segs"]) if s2["kind"] == "story" and s2["start"] <= tt
+                 and s2.get("scene") == scene), {})
+    sitters = [e for e in lay if "sit" in held.get(e["nm"], ()) and not e["st"]["walking"]]
+    if sitters:
+        L.poses.sofa(ImageDraw.Draw(fr), [e["cx"] for e in sitters], max(e["y"] + e["s"].getbbox()[3] for e in sitters))
+    for e in lay:
+        if e["nm"] in held and not e["st"]["walking"]:
+            new = L.poses.draw(e["s"], held[e["nm"]])
+            bottom = e["y"] + e["s"].getbbox()[3]
+            e.update(s=new, x=int(e["cx"] - new.width // 2), y=int(bottom - new.height))
     lay.sort(key=lambda e: e["y0"])                       # whoever is closer to the camera is drawn last
     R._lay = {e["nm"]: dict(cx=e["cx"], fy=e["y"] + 0.42 * e["s"].height) for e in lay}      # where the camera aims (face / chest)
     shelters = AT.draw_umbrellas(fr, lay) if rainy else []

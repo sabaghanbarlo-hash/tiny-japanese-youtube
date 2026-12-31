@@ -1,0 +1,94 @@
+"""Gemini adds staging (places, actions, camera, phone close-ups) to a story. Dialogue and lessons are never changed.
+Usage: python story/director.py stories/x.txt -o out.txt   (needs GEMINI_API_KEY; on any failure the original is copied)"""
+import argparse, json, os, re, sys, tempfile, time
+import requests
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import lesson as L
+
+MODELS = [os.environ.get("GEMINI_MODEL") or "gemini-flash-latest", "gemini-flash-lite-latest"]
+SPOKEN = re.compile(r"^[A-Za-z]+(?:\s+(?:and|&)\s+[A-Za-z]+)?\s*[:：]")
+ALLOWED = re.compile(r"^(>|&|@scene |@camera |@phone |@pose |@weather |@time )")
+
+
+def split(text):
+    head, rest = text.split("[story]", 1)
+    m = re.search(r"^\[(vocab|grammar|quiz|ending)\]", rest, re.M)
+    body, tail = (rest[:m.start()], rest[m.start():]) if m else (rest, "")
+    return head, [s.strip() for s in body.split("\n") if SPOKEN.match(s.strip())], tail
+
+
+def assemble(head, lines, tail, plan):
+    out = []
+    for i, line in enumerate(lines + [None]):
+        out += [d.strip() for d in plan.get(i, []) if ALLOWED.match(d.strip()) and "\n" not in d.strip()]
+        if line:
+            out.append(line)
+    return head + "[story]\n" + "\n".join(out) + "\n\n" + tail
+
+
+def ask(prompt):
+    err = None
+    for model in MODELS:
+        for wait in (0, 15):
+            time.sleep(wait)
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, timeout=90,
+                                  json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json"}})
+                if r.ok:
+                    return json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+                err = f"{model}: {r.status_code}"
+            except (requests.RequestException, ValueError, KeyError) as e:
+                err = f"{model}: {type(e).__name__}"
+    raise RuntimeError(err)
+
+
+def direct(text):
+    head, lines, tail = split(text)
+    guide = open(os.path.join(HERE, "DIRECTING.md"), encoding="utf-8").read()
+    prompt = f"""You direct a short animated language-lesson story. Make it feel like animation, not two people talking.
+Use ONLY commands documented in this guide:
+{guide}
+Extra command: "@phone NAME" (optional "@phone NAME | incoming message in Japanese") placed before a spoken line shows a close-up
+of NAME's hand holding a phone, sending that line as a chat message. Use it once or twice, on a line that could be a text message.
+Scenes available: {', '.join(L.SCENES)}.
+Rules: use 2 or 3 different places; when changing place, the characters exit, then "@scene x", then enter. Give characters something to do
+in most gaps. Every line must make sense where it is spoken: lines about this room, this food or this shop stay in that place.
+If no line fits a second place, put the other place before the first line (a silent arrival, e.g. on the street) or after the last line.
+Return JSON {{"plan": [{{"before": <line index>, "directions": ["> Mika enters left", ...]}}]}}. Index {len(lines)} means after the last line.
+Old staging script (replace its staging):
+{text.split('[vocab]')[0]}
+Spoken lines:
+""" + "\n".join(f"{i}: {s}" for i, s in enumerate(lines))
+    for attempt in range(3):
+        res = ask(prompt)
+        try:
+            new = assemble(head, lines, tail, {int(p["before"]): p["directions"] for p in res["plan"]})
+            if len({l for l in new.split("\n") if l.startswith("@scene")}) < 2 or "\n@phone " not in new:
+                raise ValueError("too flat: need at least 2 different @scene places and at least 1 @phone close-up")
+            with tempfile.TemporaryDirectory() as tmp:
+                f = os.path.join(tmp, "s.txt")
+                open(f, "w", encoding="utf-8").write(new)
+                L.build(f, "-12%", True, tmp)
+            return new
+        except (Exception, SystemExit) as e:
+            print(f"attempt {attempt + 1} rejected: {e}")
+            prompt += f"\n\nYour previous answer {json.dumps(res, ensure_ascii=False)} failed with: {e}. Fix it."
+    raise RuntimeError("no valid staging after 3 attempts")
+
+
+if __name__ == "__main__":
+    a = argparse.ArgumentParser(); a.add_argument("script"); a.add_argument("-o", "--out", required=True); o = a.parse_args()
+    text = open(o.script, encoding="utf-8").read()
+    try:
+        if "\n@pose " in text:
+            raise RuntimeError("hand-staged story (@pose)")
+        new = direct(text)
+        print("directed by Gemini")
+    except Exception as e:
+        print(f"keeping the original script: {e}")
+        new = text
+    os.makedirs(os.path.dirname(o.out) or ".", exist_ok=True)
+    open(o.out, "w", encoding="utf-8").write(new)
