@@ -43,6 +43,14 @@ def fix(text, chars):
             if held:
                 out.append(pose_line())
                 continue
+        t = re.match(r"^[>&]\s*(\w+)\s+(?:holds|carries|brings)\s+(?:a |the )?(?:tea )?tray", s, re.I)
+        if t and t[1].capitalize() in chars:
+            held[t[1].capitalize()] = ["tray"]
+            present.add(t[1].capitalize())
+            out.append(pose_line())
+            continue
+        if s.startswith("@camera") and any("bed" in w for w in held.values()):
+            continue                             # stay wide so the bed and cast are never cropped
         d = DIR.match(s)
         if d:
             names = [n for n in chars if re.search(rf"\b{n}\b", d[2], re.I)]
