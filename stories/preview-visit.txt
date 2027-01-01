@@ -1,0 +1,14 @@
+# directed
+title: Visitors test
+scene: home
+
+[story]
+@camera wide
+@pose Mika doorbell
+Mika: こんにちは。 | Hello.
+@pose Mika door
+Mika: いらっしゃい。 | Welcome.
+@pose Mika shoes
+Mika: おじゃまします。 | Excuse me.
+@pose Mika table
+Mika: ごはんですよ。 | Dinner is ready.
