@@ -76,7 +76,7 @@ def fix(text, chars):
             names = [n for n in chars if re.search(rf"\b{n}\b", d[2], re.I)]
             if re.match(r"(both|everyone|all)\b", d[2], re.I):
                 names = sorted(present)
-            free = [n for n in names if n not in hurt or "crutches" in held.get(n, [])]
+            free = [n for n in names if n not in hurt or {"crutches", "wheelchair"} & set(held.get(n, []))]
             if names and not free:
                 continue                         # an injured character cannot walk
             if names and free != names:
