@@ -56,6 +56,29 @@ hands and matters of taste. "for 5" means 5 seconds, not 5 people. Return JSON {
 """ + script.split("[vocab]")[0]).get("problems", [])
 
 
+def build_pruned(script):
+    """Build the story; a direction the engine rejects is dropped instead of losing the whole staging."""
+    lines = script.split("\n")
+    for _ in range(25):
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                f = os.path.join(tmp, "s.txt")
+                open(f, "w", encoding="utf-8").write("\n".join(lines))
+                L.build(f, "-12%", True, tmp)
+            return "\n".join(lines)
+        except (Exception, SystemExit) as e:
+            msg = str(e)
+            num, word = re.search(r"line (\d+)", msg), re.search(r"'([^']+)'", msg.replace("don't", "do not"))
+            staged = [i for i, l in enumerate(lines) if l.lstrip().startswith((">", "&", "@"))]
+            bad = [int(num[1]) - 1] if num and int(num[1]) - 1 in staged else []
+            bad = bad or [i for i in staged if word and word[1].lower() in lines[i].lower()][:1]
+            if not bad:
+                raise
+            print(f"dropped direction '{lines[bad[0]]}': {msg}")
+            del lines[bad[0]]
+    raise ValueError("too many invalid directions")
+
+
 def direct(text):
     head, lines, tail = split(text)
     guide = open(os.path.join(HERE, "DIRECTING.md"), encoding="utf-8").read()
@@ -97,10 +120,7 @@ Spoken lines:
             for p in res["plan"]:
                 plan.setdefault(int(p["before"]), []).extend(p["directions"])
             new, _ = continuity.fix(assemble(head, lines, tail, plan), L.CHARS)
-            with tempfile.TemporaryDirectory() as tmp:
-                f = os.path.join(tmp, "s.txt")
-                open(f, "w", encoding="utf-8").write(new)
-                L.build(f, "-12%", True, tmp)
+            new = continuity.fix(build_pruned(new), L.CHARS)[0]
             best = new
             problems = review(new)
             if not problems:
