@@ -1,3 +1,4 @@
 https://youtu.be/VEpDnzC0BPY
 at: 2026-12-14T19:45:54Z
 privacy: public
+thumbnail: set
