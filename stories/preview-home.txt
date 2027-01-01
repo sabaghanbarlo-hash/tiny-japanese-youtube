@@ -1,0 +1,18 @@
+# directed
+title: Home actions test
+scene: home
+
+[story]
+@camera wide
+@pose Mika book
+Mika: ほんを よみます。 | I read a book.
+@pose Mika broom
+Mika: そうじします。 | I clean.
+@pose Mika laundry
+Mika: せんたくします。 | I do laundry.
+@pose Mika dishes
+Mika: おさらを あらいます。 | I wash dishes.
+@pose Mika tv
+Mika: テレビを みます。 | I watch TV.
+@pose Mika box
+Mika: はこを はこびます。 | I carry a box.
