@@ -41,7 +41,7 @@ def fix(text, chars):
                 else:
                     held[name] = words
                     present.add(name)
-                    if "cast" in words or "bed" in words:
+                    if "cast" in words:
                         hurt[name] = words
             if held:
                 out.append(pose_line())
