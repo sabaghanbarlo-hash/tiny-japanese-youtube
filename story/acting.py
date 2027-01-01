@@ -1451,7 +1451,7 @@ def draw_characters(R, fr, seg, i, tt, who, mouth):
     if sitters:
         L.poses.sofa(ImageDraw.Draw(fr), [e["cx"] for e in sitters], max(e["y"] + e["s"].getbbox()[3] for e in sitters))
     for e in lay:
-        if e["nm"] in held and (not e["st"]["walking"] or {"crutches", "tray", "wheelchair"} & set(held[e["nm"]])):
+        if e["nm"] in held and (not e["st"]["walking"] or {"crutches", "tray", "wheelchair", "umbrella", "bike", "car"} & set(held[e["nm"]])):
             new = L.poses.draw(e["s"], held[e["nm"]])
             bottom = e["y"] + e["s"].getbbox()[3]
             e.update(s=new, x=int(e["cx"] - new.width // 2), y=int(bottom - new.height))

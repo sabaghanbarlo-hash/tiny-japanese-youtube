@@ -1,0 +1,18 @@
+# directed
+title: Out and about test
+scene: japan_street
+
+[story]
+@camera wide
+@pose Mika pay
+Mika: カードで おねがいします。 | By card, please.
+@pose Mika umbrella
+Mika: あめですね。 | It is raining.
+@pose Mika bike
+Mika: じてんしゃで いきます。 | I go by bike.
+@pose Mika car
+Mika: くるまで いきます。 | I go by car.
+@pose Mika search
+Mika: かぎが ありません。 | My key is gone.
+@pose Mika directions
+Mika: えきは どこですか。 | Where is the station?

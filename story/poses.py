@@ -1,7 +1,7 @@
 """Held body poses. Script line before dialogue: @pose Alex bed cast | Mika sit   (lasts until changed, '@pose Alex stand', or a new scene)."""
 from PIL import Image, ImageDraw, ImageFont
 
-WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray", "cup", "wheelchair", "fever", "medicine", "sleep", "fallen", "book", "broom", "laundry", "dishes", "tv", "box", "doorbell", "door", "shoes", "table")
+WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray", "cup", "wheelchair", "fever", "medicine", "sleep", "fallen", "book", "broom", "laundry", "dishes", "tv", "box", "doorbell", "door", "shoes", "table", "pay", "umbrella", "bike", "car", "search", "directions")
 CAST, EDGE = (250, 250, 246), (170, 170, 176)
 
 
@@ -71,7 +71,7 @@ def draw(sprite, words):
             d.rounded_rectangle((W * .44, H * .52, W * .5, H * .66), 12, fill=(240, 150, 60), outline=(90, 55, 35), width=5)
             d.rectangle((W * .455, H * .48, W * .485, H * .52), fill=(255, 255, 255), outline=(90, 55, 35), width=4)
         return out
-    out = Image.new("RGBA", (int(w * (2.2 if {"tv", "door", "doorbell"} & set(words) else 1.6)), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
+    out = Image.new("RGBA", (int(w * (1.9 if {"bike", "car"} & set(words) else 2.2 if {"tv", "door", "doorbell"} & set(words) else 1.6)), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
     ox = int(w * .3)
 
     def cast(a, b):
@@ -95,6 +95,33 @@ def draw(sprite, words):
             d.rounded_rectangle((x, h * .76, x + w * .18, h * .94), 26, fill=(96, 112, 150))
             d.rounded_rectangle((x - w * .03, h * .92, x + w * .21, h * .97), 10, fill=(96, 66, 60))
         d.line((ox + w * .2, h * .98, ox + w * .8, h * .98), fill=metal, width=12)                                 # footrest
+        return out
+    if "bike" in words:                                            # seated on the saddle, knees bent to the pedals
+        r, metal, blue = h * .15, (60, 60, 70), (40, 120, 190)
+        a, b, crank = (ox - w * .04, h - r - 4), (ox + w * 1.06, h - r - 4), (ox + w * .52, h - r)
+        for x, y in (a, b):
+            d.ellipse((x - r, y - r, x + r, y + r), outline=metal, width=18)
+        d.line((a, (ox + w * .34, h * .68), crank, a), fill=blue, width=18)
+        d.line(((ox + w * .34, h * .68), (ox + w * .88, h * .66), crank), fill=blue, width=18)
+        d.line((b, (ox + w * .86, h * .56), (ox + w * .72, h * .56)), fill=metal, width=18)
+        out.alpha_composite(s.crop((0, 0, w, int(h * .66))), (ox, int(h * .03)))
+        d.line((ox + w * .45, h * .68, ox + w * .76, h * .72, ox + w * .56, h * .86), fill=(96, 112, 150), width=int(w * .14), joint="curve")
+        d.rounded_rectangle((ox + w * .48, h * .85, ox + w * .68, h * .9), 10, fill=(96, 66, 60))
+        d.line((ox + w * .22, h * .69, ox + w * .48, h * .69), fill=metal, width=26)
+        raised = Image.new("RGBA", (out.width, int(h * 1.2)), (0, 0, 0, 0))   # lift it clear of the caption card
+        raised.alpha_composite(out, (0, 0))
+        return raised
+    if "car" in words:                                             # side view: head and shoulders in the window
+        red, metal = (220, 90, 80), (60, 60, 70)
+        d.polygon([(ox - w * .12, h * .6), (ox + w * .06, h * .04), (ox + w * .92, h * .04), (ox + w * 1.18, h * .6)], fill=red, outline=metal)
+        d.polygon([(ox, h * .58), (ox + w * .13, h * .1), (ox + w * .86, h * .1), (ox + w * 1.05, h * .58)], fill=(200, 230, 250))
+        out.alpha_composite(s.crop((0, 0, w, int(h * .58))), (ox, int(h * .08)))
+        d.arc((ox + w * .66, h * .46, ox + w * .98, h * .68), 150, 390, fill=metal, width=18)
+        d.rounded_rectangle((ox - w * .29, h * .58, ox + w * 1.29, h * .88), 60, fill=red, outline=metal, width=8)
+        d.rounded_rectangle((ox + w * .42, h * .64, ox + w * .58, h * .67), 8, fill=metal)
+        for x in (ox, ox + w):
+            d.ellipse((x - h * .12, h * .76, x + h * .12, h - 2), fill=metal)
+            d.ellipse((x - 24, h * .88 - 24, x + 24, h * .88 + 24), fill=(190, 190, 200))
         return out
     if "sit" in words:
         out.alpha_composite(s.crop((0, 0, w, int(h * .68))), (ox, int(h * .12)))
@@ -170,6 +197,23 @@ def draw(sprite, words):
         d.rectangle((x + 12, h * .44, out.width - 16, h * .68), fill=(120, 190, 235))
         d.rectangle((x + 20, h * .7, out.width - 20, h * .86), fill=(150, 105, 70))
         d.rounded_rectangle((ox + w * .7, h * .62, ox + w * .8, h * .72), 8, fill=(60, 60, 70))
+    dark, mid = (60, 60, 70), ox + w / 2
+    if "pay" in words:                                            # card in hand over a pay terminal
+        d.rounded_rectangle((mid + w * .14, h * .66, mid + w * .46, h * .86), 14, fill=dark)
+        d.rectangle((mid + w * .18, h * .69, mid + w * .42, h * .74), fill=(150, 220, 170))
+        d.rounded_rectangle((mid + w * .02, h * .6, mid + w * .26, h * .67), 10, fill=(80, 130, 210), outline=dark, width=5)
+    if "umbrella" in words:
+        d.line((mid + w * .54, h * .14, mid + w * .54, h * .66), fill=dark, width=14)
+        d.pieslice((mid - w * .2, -h * .02, mid + w * 1.1, h * .24), 180, 360, fill=(220, 80, 90), outline=dark, width=6)
+    if "search" in words:                                          # question mark + magnifier
+        d.text((ox + w * .92, 0), "?", font=ImageFont.load_default(size=130), fill=(240, 150, 40), stroke_width=5, stroke_fill=(255, 255, 255))
+        d.ellipse((mid + w * .16, h * .56, mid + w * .5, h * .72), fill=(200, 230, 250), outline=dark, width=14)
+        d.line((mid + w * .2, h * .71, mid + w * .04, h * .8), fill=(120, 80, 50), width=24)
+    if "directions" in words:                                      # open paper map held out
+        for k, c in enumerate(((240, 234, 214), (228, 220, 196), (240, 234, 214))):
+            x = mid - w * .36 + k * w * .24
+            d.rectangle((x, h * .6, x + w * .24, h * .76), fill=c, outline=dark, width=5)
+        d.line((mid - w * .28, h * .72, mid - w * .06, h * .65, mid + w * .1, h * .71, mid + w * .26, h * .64), fill=(220, 80, 70), width=10)
     if "medicine" in words:
         x, y = ox + w * .2, h * .7
         d.rounded_rectangle((x - 34, y - 76, x + 34, y), 12, fill=(240, 150, 60), outline=(90, 55, 35), width=5)
