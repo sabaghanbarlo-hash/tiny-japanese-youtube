@@ -71,6 +71,8 @@ tv (watching, remote in hand), box (carrying or unpacking), doorbell (ringing it
 table (setting the table).
 Out and about: pay (paying at a till), umbrella (use with "@weather rain"), bike (cycling), car (driving), search (looking for a lost
 item), directions (holding a map, asking the way). bike and car only in outdoor scenes.
+School, work, events and feelings: write, hand (raising a hand), laptop (typing), present (presenting a chart), cake (birthday),
+gift (giving a present), cry, angry, surprised, sorry (apologising), love (hearts for a warm moment).
 Places matter: doorbell only in "@scene front_door" (the person arriving); door and shoes only in "@scene genkan" (door = host greeting). Use "cast" ONLY for a broken bone. Combine people with "|", e.g. "@pose Alex bed cast | Mika sit".
 Whenever the dialogue says or implies someone is sitting, resting, in bed, injured or on crutches, you MUST show it with @pose
 (repeat it after every @scene where it still applies). Never use these poses when the dialogue does not call for them.

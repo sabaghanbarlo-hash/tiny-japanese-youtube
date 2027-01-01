@@ -1,0 +1,28 @@
+# directed
+title: School and events test
+scene: home
+
+[story]
+@camera wide
+@pose Mika write
+Mika: はい。 | write
+@pose Mika hand
+Mika: はい。 | hand
+@pose Mika laptop
+Mika: はい。 | laptop
+@pose Mika present
+Mika: はい。 | present
+@pose Mika cake
+Mika: はい。 | cake
+@pose Mika gift
+Mika: はい。 | gift
+@pose Mika cry
+Mika: はい。 | cry
+@pose Mika angry
+Mika: はい。 | angry
+@pose Mika surprised
+Mika: はい。 | surprised
+@pose Mika sorry
+Mika: はい。 | sorry
+@pose Mika love
+Mika: はい。 | love
