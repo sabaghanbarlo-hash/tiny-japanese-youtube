@@ -4,11 +4,15 @@ scene: home
 
 [story]
 @camera wide
+@scene front_door
 @pose Mika doorbell
 Mika: こんにちは。 | Hello.
+@scene genkan
 @pose Mika door
 Mika: いらっしゃい。 | Welcome.
+@scene genkan
 @pose Mika shoes
 Mika: おじゃまします。 | Excuse me.
+@scene home
 @pose Mika table
 Mika: ごはんですよ。 | Dinner is ready.

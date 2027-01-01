@@ -131,11 +131,11 @@ def draw(sprite, words):
             d.ellipse((x + w * .03, h * .89, x + w * .11, h * .915), fill=(50, 35, 30))
     if "table" in words:                                         # low table laid with bowls and chopsticks
         cx, y = ox + w / 2, h * .74
-        d.rounded_rectangle((cx - w * .62, y, cx + w * .62, y + h * .05), 12, fill=(170, 112, 70), outline=(80, 50, 35), width=6)
-        for x in (cx - w * .54, cx + w * .48):
+        d.rounded_rectangle((cx - w * .8, y, cx + w * .8, y + h * .05), 12, fill=(170, 112, 70), outline=(80, 50, 35), width=6)
+        for x in (cx - w * .72, cx + w * .66):
             d.rectangle((x, y + h * .05, x + w * .06, h - 2), fill=(120, 78, 50))
-        for x in (cx - w * .32, cx + w * .32):
-            d.chord((x - 55, y - 60, x + 55, y + 20), 0, 180, fill=(255, 255, 255), outline=(70, 90, 130), width=6)
+        for x in (cx - w * .4, cx + w * .4):
+            d.chord((x - 85, y - 95, x + 85, y + 30), 0, 180, fill=(255, 255, 255), outline=(70, 90, 130), width=6)
             d.line((x + 70, y - 8, x + 150, y - 14), fill=(90, 55, 35), width=7)
         d.ellipse((cx - 60, y - 26, cx + 60, y + 6), fill=(240, 240, 235), outline=(70, 90, 130), width=5)
     if "cup" in words:

@@ -68,7 +68,8 @@ Extra command: "@pose NAME words" holds a body pose until changed or until the n
 cast (broken leg in a cast), crutches, wheelchair, fever (looks ill), medicine (holding medicine), sleep (Zzz), fallen (on the floor
 after a fall; switch to another pose once helped up), stand (back to normal), and home activities while standing: book (reading), broom (sweeping), laundry, dishes (washing up),
 tv (watching, remote in hand), box (carrying or unpacking), doorbell (ringing it), door (opening it to greet a guest), shoes (just taken off),
-table (setting the table). Use "cast" ONLY for a broken bone. Combine people with "|", e.g. "@pose Alex bed cast | Mika sit".
+table (setting the table).
+Places matter: doorbell only in "@scene front_door" (the person arriving); door and shoes only in "@scene genkan" (door = host greeting). Use "cast" ONLY for a broken bone. Combine people with "|", e.g. "@pose Alex bed cast | Mika sit".
 Whenever the dialogue says or implies someone is sitting, resting, in bed, injured or on crutches, you MUST show it with @pose
 (repeat it after every @scene where it still applies). Never use these poses when the dialogue does not call for them.
 Scenes available: {', '.join(L.SCENES)}.
