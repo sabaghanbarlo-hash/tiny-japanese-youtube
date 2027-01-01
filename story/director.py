@@ -72,6 +72,8 @@ table (setting the table).
 Places matter: doorbell only in "@scene front_door" (the person arriving); door and shoes only in "@scene genkan" (door = host greeting). Use "cast" ONLY for a broken bone. Combine people with "|", e.g. "@pose Alex bed cast | Mika sit".
 Whenever the dialogue says or implies someone is sitting, resting, in bed, injured or on crutches, you MUST show it with @pose
 (repeat it after every @scene where it still applies). Never use these poses when the dialogue does not call for them.
+Special phone screens: "@phone NAME | [call]" (incoming call), "[video]" (video call), "[map]", "[photo]", "[alarm]", "[shop]"
+(online shopping). Use the one that matches what the line says; put it before that line.
 Scenes available: {', '.join(L.SCENES)}.
 LOGIC COMES FIRST. Change place only when the dialogue gives a reason; staying in one place is correct if the talk stays there.
 A patient in hospital stays in the hospital scene. An injured person never walks, exits or leaves without crutches.

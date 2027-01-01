@@ -1,0 +1,17 @@
+# directed
+title: Phone screens test
+scene: home
+
+[story]
+@phone Mika | [call]
+Mika: でんわです。 | A call.
+@phone Mika | [video]
+Mika: みえる？ | Can you see me?
+@phone Mika | [map]
+Mika: えきは どこ？ | Where is the station?
+@phone Mika | [photo]
+Mika: しゃしんです。 | It's a photo.
+@phone Mika | [alarm]
+Mika: おはよう。 | Good morning.
+@phone Mika | [shop]
+Mika: これを かいます。 | I'll buy this.
