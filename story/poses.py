@@ -1,7 +1,7 @@
 """Held body poses. Script line before dialogue: @pose Alex bed cast | Mika sit   (lasts until changed, '@pose Alex stand', or a new scene)."""
 from PIL import Image, ImageDraw, ImageFont
 
-WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray", "cup", "wheelchair", "fever", "medicine", "sleep", "fallen")
+WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray", "cup", "wheelchair", "fever", "medicine", "sleep", "fallen", "book", "broom", "laundry", "dishes", "tv", "box")
 CAST, EDGE = (250, 250, 246), (170, 170, 176)
 
 
@@ -71,7 +71,7 @@ def draw(sprite, words):
             d.rounded_rectangle((W * .44, H * .52, W * .5, H * .66), 12, fill=(240, 150, 60), outline=(90, 55, 35), width=5)
             d.rectangle((W * .455, H * .48, W * .485, H * .52), fill=(255, 255, 255), outline=(90, 55, 35), width=4)
         return out
-    out = Image.new("RGBA", (int(w * 1.6), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
+    out = Image.new("RGBA", (int(w * (2.2 if "tv" in words else 1.6)), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
     ox = int(w * .3)
 
     def cast(a, b):
@@ -110,6 +110,36 @@ def draw(sprite, words):
     out.alpha_composite(s, (ox, 0))
     if "cup" in words:
         cup(d, ox + w * .76, h * .7)
+    ink, cx = (80, 55, 40), ox + w / 2
+    if "book" in words:
+        for a, b in ((-.3, 0), (0, .3)):
+            d.rounded_rectangle((cx + w * a, h * .6, cx + w * b, h * .74), 8, fill=(255, 250, 235), outline=ink, width=6)
+            for k in range(3):
+                d.line((cx + w * a + 20, h * (.635 + .03 * k), cx + w * b - 20, h * (.635 + .03 * k)), fill=(150, 150, 160), width=5)
+    if "broom" in words:
+        d.line((ox + w * .72, h * .45, ox + w * 1.18, h * .88), fill=(150, 105, 60), width=18)
+        d.polygon([(ox + w * 1.14, h * .84), (ox + w * 1.24, h * .88), (ox + w * 1.28, h - 4), (ox + w * .98, h - 4)], fill=(230, 185, 80), outline=ink)
+    if "laundry" in words:
+        for k, c in enumerate(((235, 110, 110), (110, 170, 230), (250, 250, 250))):
+            d.ellipse((cx - w * .3 + k * w * .18, h * .56, cx - w * .04 + k * w * .18, h * .68), fill=c, outline=ink, width=4)
+        d.polygon([(cx - w * .36, h * .63), (cx + w * .36, h * .63), (cx + w * .28, h * .8), (cx - w * .28, h * .8)], fill=(205, 160, 105), outline=ink)
+    if "box" in words:
+        d.rounded_rectangle((cx - w * .34, h * .6, cx + w * .34, h * .82), 10, fill=(200, 155, 100), outline=ink, width=6)
+        d.rectangle((cx - w * .06, h * .6, cx + w * .06, h * .82), fill=(225, 200, 150))
+    if "dishes" in words:                                      # sink, tap, plate, bubbles
+        d.line((cx + w * .34, h * .72, cx + w * .34, h * .52, cx + w * .14, h * .52, cx + w * .14, h * .57), fill=(130, 140, 155), width=18)
+        d.ellipse((cx - w * .24, h * .56, cx + w * .16, h * .74), fill=(255, 255, 255), outline=(70, 90, 130), width=7)
+        d.ellipse((cx - w * .15, h * .6, cx + w * .07, h * .7), outline=(160, 180, 210), width=5)
+        d.rounded_rectangle((cx - w * .5, h * .7, cx + w * .5, h * .86), 18, fill=(190, 200, 212), outline=(90, 100, 120), width=7)
+        d.rectangle((cx - w * .44, h * .7, cx + w * .44, h * .74), fill=(120, 190, 235))
+        for x, y, r in ((-.34, .68, 24), (-.22, .7, 18), (.2, .68, 26), (.32, .7, 16)):
+            d.ellipse((cx + w * x - r, h * y - r, cx + w * x + r, h * y + r), fill=(255, 255, 255), outline=(110, 180, 235), width=4)
+    if "tv" in words:                                          # a set beside them, remote in hand
+        x = ox + w * .98
+        d.rounded_rectangle((x, h * .42, out.width - 4, h * .7), 14, fill=(45, 45, 55))
+        d.rectangle((x + 12, h * .44, out.width - 16, h * .68), fill=(120, 190, 235))
+        d.rectangle((x + 20, h * .7, out.width - 20, h * .86), fill=(150, 105, 70))
+        d.rounded_rectangle((ox + w * .7, h * .62, ox + w * .8, h * .72), 8, fill=(60, 60, 70))
     if "medicine" in words:
         x, y = ox + w * .2, h * .7
         d.rounded_rectangle((x - 34, y - 76, x + 34, y), 12, fill=(240, 150, 60), outline=(90, 55, 35), width=5)
