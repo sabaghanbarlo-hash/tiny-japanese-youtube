@@ -10,58 +10,45 @@ scene: hospital
 > Mika looks worried
 > Mika waves
 Mika: アレックスさん、こんにちは。 だいじょうぶですか。 | Hello, Alex. Are you okay? | Arekkusu-san, konnichiwa. Daijoubu desu ka.
-@camera medium on Alex
 > Alex looks happy
 > Alex nods
 Alex: ミカさん、きてくれて ありがとう。 | Mika, thank you for coming. | Mika-san, kite kurete arigatou.
-@camera two shot
 > Mika points right
 > Mika looks curious
 Mika: あしを どうしましたか。 | What happened to your leg? | Ashi o doushimashita ka.
-@camera close on Alex
 > Alex looks embarrassed
 > Alex shrugs
 Alex: サッカーで あしを おって しまいました。 | I broke my leg playing soccer. | Sakkaa de ashi o otte shimaimashita.
-@camera medium on Mika
 > Mika looks surprised
 > Mika covers mouth
 Mika: それは たいへんでしたね。 いたみますか。 | That must have been tough. Does it hurt? | Sore wa taihen deshita ne. Itamimasu ka.
-@camera medium on Alex
 > Alex looks happy
 > Alex nods
 Alex: いまは もう いたくないですよ。 | It doesn't hurt anymore now. | Ima wa mou itakunai desu yo.
-@camera wide
 > Hana enters right
-> Hana holds a tray
+@pose Alex bed cast | Hana tray
 > Hana walks to center
 > Hana looks happy
 Hana: しつれいします。 あたたかい おちゃを どうぞ。 | Excuse me. Here is some warm tea. | Shitsurei shimasu. Atatakai ocha o douzo.
-@camera medium on Alex
 > Alex looks happy
 Alex: かんごしさん、ありがとうございます。 | Nurse, thank you very much. | Kangoshi-san, arigatou gozaimasu.
-@camera medium on Hana
 > Hana bows
 > Hana looks happy
 Hana: きょうは ゆっくり やすんで くださいね。 | Please rest well today. | Kyou wa yukkuri yasunde kudasai ne.
 > Hana exits right
-@camera two shot
 > Mika holds a mug
 > Mika looks happy
 Mika: わたしも おちゃを いただきます。 | I will have some tea too. | Watashi mo ocha o itadakimasu.
 > Mika drinks
 > Alex holds a mug
 > Alex drinks
-@camera medium on Alex
 > Alex looks joyful
 Alex: あたたかい おちゃは おちつきますね。 | Warm tea is calming, isn't it? | Atatakai ocha wa ochitsukimasu ne.
-@camera medium on Mika
 > Mika clasps hands
 > Mika looks determined
 Mika: はやく よくなって くださいね。 | Please get well soon. | Hayaku yoku natte kudasai ne.
-@camera close on Alex
 > Alex looks excited
 Alex: ありがとう、がんばります！ | Thank you, I'll do my best! | Arigatou, gambarimasu!
-@camera wide
 > Mika waves
 > Mika looks happy
 > wait 1.5

@@ -1,7 +1,7 @@
 """Held body poses. Script line before dialogue: @pose Alex bed cast | Mika sit   (lasts until changed, '@pose Alex stand', or a new scene)."""
 from PIL import Image, ImageDraw
 
-WORDS = ("stand", "sit", "bed", "cast", "crutches")
+WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray")
 CAST, EDGE = (250, 250, 246), (170, 170, 176)
 
 
@@ -34,10 +34,12 @@ def draw(sprite, words):
         top = s.crop((0, 0, w, int(h * .62)))
         out.alpha_composite(top, (int(W * .04), int(H * .7 - top.height)))                           # head and chest, propped up
         d.rounded_rectangle((W * .3, H * .55, W * (.7 if "cast" in words else .97), H * .72), 40, fill=(150, 196, 220))
-        if "cast" in words:
-            d.line((W * .66, H * .63, W * .9, H * .45), fill=CAST, width=int(h * .11))
-            d.line((W * .86, H * .48, W * .86, H * .05), fill=EDGE, width=6)                        # sling
-            d.ellipse((W * .88, H * .39, W * .95, H * .49), fill=(250, 214, 190))                   # toes
+        if "cast" in words:                                   # big, outlined, raised in a sling
+            a, b = (W * .6, H * .6), (W * .88, H * .36)
+            d.line((b[0] - W * .04, H * .42, b[0] - W * .04, 0), fill=(90, 90, 100), width=8)
+            d.line((*a, *b), fill=(70, 70, 82), width=int(h * .17))
+            d.line((*a, *b), fill=CAST, width=int(h * .17) - 14)
+            d.ellipse((b[0] - 10, b[1] - 38, b[0] + 52, b[1] + 22), fill=(250, 214, 190), outline=(70, 70, 82), width=5)
         return out
     out = Image.new("RGBA", (int(w * 1.6), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
     ox = int(w * .3)
@@ -56,6 +58,12 @@ def draw(sprite, words):
             d.ellipse((x - w * .02, h * .94, x + w * .23, h), fill=(96, 66, 60))
         return out
     out.alpha_composite(s, (ox, 0))
+    if "tray" in words:
+        cx, y = ox + w / 2, h * .66
+        d.rounded_rectangle((cx - w * .42, y, cx + w * .42, y + h * .05), 10, fill=(150, 98, 62), outline=(80, 50, 35), width=5)
+        for x in (cx - w * .2, cx + w * .2):
+            d.rounded_rectangle((x - 34, y - 58, x + 34, y), 14, fill=(255, 255, 255), outline=(80, 60, 60), width=5)
+            d.ellipse((x - 26, y - 56, x + 26, y - 40), fill=(150, 180, 90))
     if "cast" in words:
         cast((ox + w * .64, h * .72), (ox + w * .68, h * .95))
     if "crutches" in words:
