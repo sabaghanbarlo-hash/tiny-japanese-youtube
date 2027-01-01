@@ -40,11 +40,7 @@ Return JSON {{"script": "<the whole file>", "cannot_show": ["..."]}}"""
             prompt += f"\n\nYour last script failed with: {e}. Fix it."
     else:
         raise SystemExit("could not write a valid story")
-    try:
-        staged, mark = D.direct(script), "# directed\n"
-    except Exception as e:
-        print(f"STAGING FAILED, saving the script without it: {e}")
-        staged, mark = script, ""
+    staged, mark = D.direct(script), "# directed\n"   # fail loudly: never render an unstaged story
     name = time.strftime("%Y%m%d%H%M") + "-" + (re.sub(r"[^a-z0-9]+", "-", idea.lower()).strip("-")[:40] or "story") + ".txt"
     os.makedirs("drafts", exist_ok=True)
     open(os.path.join("drafts", name), "w", encoding="utf-8").write(mark + staged)

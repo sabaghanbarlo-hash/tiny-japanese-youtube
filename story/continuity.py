@@ -11,7 +11,7 @@ def fix(text, chars):
     m = re.search(r"^\[(vocab|grammar|quiz|ending)\]", rest, re.M)
     body, tail = (rest[:m.start()], rest[m.start():]) if m else (rest, "")
     present = {n for n, c in chars.items() if not c.get("extra")}
-    held, hurt, out, problems = {}, {}, [], []
+    held, hurt, out, problems, left = {}, {}, [], [], {}
 
     def pose_line():
         return "@pose " + " | ".join(f"{n} {' '.join(w)}" for n, w in held.items())
@@ -58,10 +58,19 @@ def fix(text, chars):
                 present.update(free)
             elif verb.startswith(("exit", "leave")):
                 present.difference_update(free)
+                for n in free:
+                    left[n] = (len(out), list(free))      # where they walked out, in case they still have lines
         said = SAY.match(s)
         if said:
             for n in re.split(r"\s+(?:and|&)\s+", said[1]):
                 if n.capitalize() in chars and n.capitalize() not in present:
-                    problems.append(f"{n} speaks but is not in the room: '{s.split('|')[0].strip()}'")
+                    who = n.capitalize()                 # repair: they never left, or they walk in now
+                    if who in left:
+                        i, group = left.pop(who)
+                        out[i] = None
+                        present.update(group)
+                    else:
+                        out.append(f"> {who} enters right")
+                        present.add(who)
         out.append(s)
-    return head + "[story]\n" + "\n".join(out).strip("\n") + "\n\n" + tail, problems
+    return head + "[story]\n" + "\n".join(x for x in out if x is not None).strip("\n") + "\n\n" + tail, problems

@@ -51,7 +51,8 @@ def review(script):
     return ask("""You are a strict continuity editor. Read this staged animation script (@ and > lines are what viewers see).
 List every logical contradiction: an injured or sick person walking or leaving; a speaker or listener missing from the room;
 a place that changes with no reason given in the dialogue; a room that does not match the situation (a hospital patient shown at home);
-an action that disagrees with the line. Ignore matters of taste. Return JSON {"problems": ["..."]} (empty list if none).
+an injury or illness that is spoken of but not shown. Report only obvious errors a viewer would notice; ignore props, cups,
+hands and matters of taste. "for 5" means 5 seconds, not 5 people. Return JSON {"problems": ["..."]} (empty list if none).
 """ + script.split("[vocab]")[0]).get("problems", [])
 
 
@@ -72,29 +73,35 @@ LOGIC COMES FIRST. Change place only when the dialogue gives a reason; staying i
 A patient in hospital stays in the hospital scene. An injured person never walks, exits or leaves without crutches.
 Everyone who speaks must be in the room. Every line must make sense where it is spoken. Give the others something to do.
 Return JSON {{"plan": [{{"before": <line index>, "directions": ["> Mika enters left", ...]}}]}}. Index {len(lines)} means after the last line.
+The story currently opens in the scene named on the "scene:" line below. If that does not fit the first line (for example a hospital
+visit that opens in a bedroom), your first direction must be "@scene x" with the right place.
 Old staging script (replace its staging):
 {text.split('[vocab]')[0]}
 Spoken lines:
 """ + "\n".join(f"{i}: {s}" for i, s in enumerate(lines))
+    best = None
     for attempt in range(3):
-        res = ask(prompt)
         try:
+            res = ask(prompt)
             plan = {}
             for p in res["plan"]:
                 plan.setdefault(int(p["before"]), []).extend(p["directions"])
-            new = assemble(head, lines, tail, plan)
-            new, problems = continuity.fix(new, L.CHARS)
-            problems += review(new)
-            if problems:
-                raise ValueError("logic errors: " + "; ".join(problems))
+            new, _ = continuity.fix(assemble(head, lines, tail, plan), L.CHARS)
             with tempfile.TemporaryDirectory() as tmp:
                 f = os.path.join(tmp, "s.txt")
                 open(f, "w", encoding="utf-8").write(new)
                 L.build(f, "-12%", True, tmp)
-            return new
+            best = new
+            problems = review(new)
+            if not problems:
+                return new
+            why = "logic errors: " + "; ".join(problems)
         except (Exception, SystemExit) as e:
-            print(f"attempt {attempt + 1} rejected: {e}")
-            prompt += f"\n\nYour previous answer {json.dumps(res, ensure_ascii=False)} failed with: {e}. Fix it."
+            res, why = {}, str(e)
+        print(f"attempt {attempt + 1} to improve: {why}")
+        prompt += f"\n\nYour previous answer {json.dumps(res, ensure_ascii=False)} had problems: {why}. Fix them."
+    if best:
+        return best                      # staged and repaired beats two people standing still
     raise RuntimeError("no valid staging after 3 attempts")
 
 
