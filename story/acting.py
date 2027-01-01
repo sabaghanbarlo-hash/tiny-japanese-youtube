@@ -1418,7 +1418,9 @@ def draw_characters(R, fr, seg, i, tt, who, mouth):
         if not st["vis"] or st["x"] < -L.SPRITE_W * 1.2 or st["x"] > L.W + L.SPRITE_W * 1.2:
             continue
         speaking = who == nm
-        blink = ((i + (0 if nm == "Mika" else 41)) % 72) < 3
+        blink = ((i + (0 if nm == "Mika" else 41)) % 72) < 3 or "sleep" in next(
+            (x["line"].get("poses", {}).get(nm, ()) for x in reversed(B["segs"]) if x["kind"] == "story" and x["start"] <= tt
+             and x.get("scene") == scene), ())
         sp_k = max(0.6, st["speed"] / SPEED) if st["walking"] else 1.0
         walk = (0, 1, 0, 3)[int(tt * 7 * sp_k) % 4] if st["walking"] else 0
         arm = (1 + int(tt * 5) % 2) if st["wave"] else 0
@@ -1449,7 +1451,7 @@ def draw_characters(R, fr, seg, i, tt, who, mouth):
     if sitters:
         L.poses.sofa(ImageDraw.Draw(fr), [e["cx"] for e in sitters], max(e["y"] + e["s"].getbbox()[3] for e in sitters))
     for e in lay:
-        if e["nm"] in held and (not e["st"]["walking"] or {"crutches", "tray"} & set(held[e["nm"]])):
+        if e["nm"] in held and (not e["st"]["walking"] or {"crutches", "tray", "wheelchair"} & set(held[e["nm"]])):
             new = L.poses.draw(e["s"], held[e["nm"]])
             bottom = e["y"] + e["s"].getbbox()[3]
             e.update(s=new, x=int(e["cx"] - new.width // 2), y=int(bottom - new.height))

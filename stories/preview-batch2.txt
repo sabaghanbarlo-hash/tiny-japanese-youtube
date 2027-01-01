@@ -1,0 +1,16 @@
+# directed
+title: New actions test
+scene: bedroom
+
+[story]
+@camera wide
+@pose Mika fallen
+Mika: いたい！ | Ouch!
+@pose Mika bed fever sleep
+Mika: ねむいです。 | I'm sleepy.
+@pose Mika bed fever medicine
+Mika: くすりを のみます。 | I'll take my medicine.
+@pose Mika fever medicine
+Mika: ねつが あります。 | I have a fever.
+@pose Mika wheelchair cast
+Mika: くるまいすです。 | It's a wheelchair.
