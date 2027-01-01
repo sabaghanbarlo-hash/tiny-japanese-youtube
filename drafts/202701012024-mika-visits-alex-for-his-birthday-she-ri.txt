@@ -1,0 +1,85 @@
+# directed
+title: Japanese Conversation Practice: Alex's Birthday (JLPT N5) | Day 22
+scene: front_door
+
+[story]
+> Mika enters left
+> Mika walks to center
+@pose Mika doorbell
+Mika: アレックスさん、こんにちは！ピンポーン。 | Hello, Alex! Ding-dong. | Arekkusu-san, konnichiwa! Pinpoon.
+@scene genkan
+> Alex enters right to center
+@pose Alex door
+> Mika enters left
+> Alex waves
+Alex: はーい！あ、ミカさん、いらっしゃい！ | Coming! Ah, Mika, welcome! | Haai! A, Mika-san, irasshai!
+@camera medium on Mika
+@pose Alex door | Mika shoes
+> Mika bows
+Mika: おじゃまします。くつをぬぎますね。 | Excuse me for intruding. I will take off my shoes. | Ojamashimasu. Kutsu o nugimasu ne.
+@camera two shot
+@pose Alex door | Mika shoes
+> Alex points right
+> Alex looks happy
+Alex: どうぞ、へやに はいってください。 | Please, come into the room. | Douzo, heya ni haitte kudasai.
+@scene apartment
+> Alex enters left to right
+> Mika enters left to center
+@pose Mika stand
+@pose Alex stand
+> Mika clasps hands
+> Mika looks happy
+Mika: ありがとう。アレックスさん、たんじょうび おめでとう！ | Thank you. Alex, happy birthday! | Arigatou. Arekkusu-san, tanjoubi omedetou!
+@camera medium on Alex
+> Alex looks surprised
+> Alex jumps
+Alex: ええっ、ほんとうに？ありがとう！ | Eh, really? Thank you! | Ee', hontou ni? Arigatou!
+@camera two shot
+> Mika holds box
+@pose Mika gift
+> Mika gives box to Alex
+Mika: これ、プレゼントです。どうぞ！ | Here is a present. Here you go! | Kore, purezento desu. Douzo!
+@camera medium on Alex
+> Alex looks excited
+> Alex holds box
+Alex: わあ、うれしい！あけても いいですか。 | Wow, I am so happy! May I open it? | Waa, ureshii! Akete mo ii desu ka.
+@camera two shot
+> Mika nods
+> Mika holds cake
+Mika: もちろん！ケーキも もってきましたよ。 | Of course! I also brought a cake. | Mochiron! Keeki mo mottekimashita yo.
+@camera medium on Alex
+> Alex looks thrilled
+@pose Mika gift | Alex cake
+Alex: すごい！おいしそうな ケーキですね！ | Amazing! That looks like a delicious cake! | Sugoi! Oishisouna keeki desu ne!
+@camera wide
+@pose Mika sit | Alex sit
+> Mika eats cake
+Mika: いっしょに たべましょう。 | Let's eat it together. | Issho ni tabemashou.
+@camera medium on Alex
+> Alex eats cake
+> Alex cheers
+> Alex looks joyful
+Alex: はい！きょうは さいこうの たんじょうびです。 | Yes! Today is the best birthday. | Hai! Kyou wa saikou no tanjoubi desu.
+@camera two shot
+> Mika laughs
+> Alex laughs
+
+[vocab]
+vocab: たんじょうび | birthday | tanjoubi
+example: たんじょうび おめでとう！ | Happy birthday! | Tanjoubi omedetou!
+vocab: くつ | shoes | kutsu
+example: くつを ぬぎます。 | I take off my shoes. | Kutsu o nugimasu.
+vocab: もってきます | bring | mottekimasu
+example: ケーキを もってきました。 | I brought a cake. | Keeki o mottekimashita.
+
+[grammar]
+grammar: Verb + ても いいですか | Use this to ask for permission: "May I...?"
+example: あけても いいですか。 | May I open it? | Akete mo ii desu ka.
+
+[quiz]
+quiz: What does たんじょうび mean? | birthday | party | present | A | たんじょうび means birthday.
+quiz: What did Mika bring with the gift? | cake | soba | tea | A | Mika brought a cake (ケーキ).
+quiz: What does くつを ぬぎます mean? | take off shoes | wash shoes | buy shoes | A | くつ means shoes and ぬぎます means take off.
+
+[ending]
+Mika and Alex: またね！ | See you again! | Mata ne!
