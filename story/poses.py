@@ -1,7 +1,7 @@
 """Held body poses. Script line before dialogue: @pose Alex bed cast | Mika sit   (lasts until changed, '@pose Alex stand', or a new scene)."""
 from PIL import Image, ImageDraw, ImageFont
 
-WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray", "cup", "wheelchair", "fever", "medicine", "sleep", "fallen", "book", "broom", "laundry", "dishes", "tv", "box", "doorbell", "door", "shoes", "table", "pay", "umbrella", "bike", "car", "search", "directions")
+WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray", "cup", "wheelchair", "fever", "medicine", "sleep", "fallen", "book", "broom", "laundry", "dishes", "tv", "box", "doorbell", "door", "shoes", "table", "pay", "umbrella", "bike", "car", "search", "directions", "write", "hand", "laptop", "present", "cake", "gift", "cry", "angry", "surprised", "sorry", "love")
 CAST, EDGE = (250, 250, 246), (170, 170, 176)
 
 
@@ -71,7 +71,7 @@ def draw(sprite, words):
             d.rounded_rectangle((W * .44, H * .52, W * .5, H * .66), 12, fill=(240, 150, 60), outline=(90, 55, 35), width=5)
             d.rectangle((W * .455, H * .48, W * .485, H * .52), fill=(255, 255, 255), outline=(90, 55, 35), width=4)
         return out
-    out = Image.new("RGBA", (int(w * (1.9 if {"bike", "car"} & set(words) else 2.2 if {"tv", "door", "doorbell"} & set(words) else 1.6)), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
+    out = Image.new("RGBA", (int(w * (1.9 if {"bike", "car"} & set(words) else 2.2 if {"present", "tv", "door", "doorbell"} & set(words) else 1.6)), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
     ox = int(w * .3)
 
     def cast(a, b):
@@ -214,6 +214,58 @@ def draw(sprite, words):
             x = mid - w * .36 + k * w * .24
             d.rectangle((x, h * .6, x + w * .24, h * .76), fill=c, outline=dark, width=5)
         d.line((mid - w * .28, h * .72, mid - w * .06, h * .65, mid + w * .1, h * .71, mid + w * .26, h * .64), fill=(220, 80, 70), width=10)
+    edge, m = (70, 55, 55), ox + w / 2
+    if "write" in words:
+        d.polygon([(m - w * .3, h * .66), (m + w * .22, h * .64), (m + w * .28, h * .8), (m - w * .26, h * .82)], fill=(255, 255, 250), outline=edge)
+        for k in range(3):
+            d.line((m - w * .2, h * (.69 + .035 * k), m + w * .16, h * (.68 + .035 * k)), fill=(120, 130, 170), width=6)
+        d.line((m + w * .12, h * .72, m + w * .34, h * .55), fill=(240, 170, 50), width=18)
+    if "hand" in words:
+        d.line((m + w * .26, h * .58, m + w * .5, h * .14), fill=(90, 60, 60), width=int(w * .13))
+        d.line((m + w * .26, h * .58, m + w * .5, h * .14), fill=(250, 214, 190), width=int(w * .1))
+        d.ellipse((m + w * .42, h * .06, m + w * .58, h * .17), fill=(250, 214, 190), outline=edge, width=4)
+    if "laptop" in words:
+        d.rounded_rectangle((m - w * .32, h * .54, m + w * .32, h * .74), 12, fill=(150, 155, 170), outline=edge, width=6)
+        d.ellipse((m - 22, h * .64 - 22, m + 22, h * .64 + 22), fill=(220, 225, 235))
+        d.rounded_rectangle((m - w * .42, h * .74, m + w * .42, h * .79), 8, fill=(120, 124, 140), outline=edge, width=4)
+    if "present" in words:                                        # chart board beside the speaker
+        x = ox + w * .98
+        d.rectangle((x, h * .18, out.width - 4, h * .6), fill=(255, 255, 255), outline=edge, width=8)
+        bw = (out.width - x - 40) / 3
+        for k, (c, t) in enumerate((((80, 130, 210), .48), ((90, 170, 110), .38), ((220, 90, 80), .28))):
+            d.rectangle((x + 20 + k * bw, h * t, x + 10 + (k + 1) * bw, h * .56), fill=c)
+        d.line((m + w * .3, h * .6, x + 20, h * .45), fill=(120, 80, 50), width=12)
+    if "cake" in words:
+        d.rounded_rectangle((m - w * .34, h * .66, m + w * .34, h * .82), 18, fill=(255, 226, 214), outline=edge, width=6)
+        d.rectangle((m - w * .34, h * .72, m + w * .34, h * .75), fill=(220, 90, 110))
+        for k in (-.2, 0, .2):
+            d.rectangle((m + w * k - 8, h * .58, m + w * k + 8, h * .66), fill=(90, 150, 220))
+            d.ellipse((m + w * k - 13, h * .53, m + w * k + 13, h * .58), fill=(255, 180, 50))
+    if "gift" in words:
+        d.rounded_rectangle((m - w * .26, h * .62, m + w * .26, h * .82), 10, fill=(220, 80, 100), outline=edge, width=6)
+        d.rectangle((m - w * .04, h * .62, m + w * .04, h * .82), fill=(250, 210, 90))
+        for a in (-1, 1):
+            d.ellipse((m + a * w * .09 - 40, h * .56, m + a * w * .09 + 40, h * .62), outline=(250, 210, 90), width=14)
+    if "cry" in words:
+        for x in (m - w * .2, m + w * .2):
+            for k in range(3):
+                d.ellipse((x - 14, h * (.32 + .06 * k), x + 14, h * (.36 + .06 * k)), fill=(110, 185, 240), outline=(60, 120, 180), width=3)
+    if "angry" in words:
+        x, y = m + w * .34, h * .08
+        for a, b in ((-1, -1), (1, -1), (-1, 1), (1, 1)):
+            d.arc((x + a * 38 - 30, y + b * 38 - 30, x + a * 38 + 30, y + b * 38 + 30), {(-1, -1): 0, (1, -1): 90, (1, 1): 180, (-1, 1): 270}[(a, b)],
+                  {(-1, -1): 90, (1, -1): 180, (1, 1): 270, (-1, 1): 360}[(a, b)], fill=(220, 60, 50), width=14)
+    if "surprised" in words:
+        d.text((m + w * .36, 0), "!", font=ImageFont.load_default(size=150), fill=(240, 150, 40), stroke_width=6, stroke_fill=(255, 255, 255))
+    if "sorry" in words:                                          # palms together, sweat drop
+        d.polygon([(m - w * .1, h * .68), (m, h * .54), (m + w * .1, h * .68)], fill=(250, 214, 190), outline=edge)
+        d.line((m, h * .55, m, h * .68), fill=edge, width=4)
+        d.ellipse((m + w * .34, h * .16, m + w * .42, h * .25), fill=(120, 190, 240))
+    if "love" in words:                                           # hearts: affection, thanks, a warm moment
+        for x, y, r in ((m + w * .36, h * .14, 32), (m - w * .42, h * .2, 24), (m + w * .48, h * .02, 20)):
+            d.ellipse((x - r, y - r / 2, x, y + r / 2), fill=(235, 90, 120))
+            d.ellipse((x, y - r / 2, x + r, y + r / 2), fill=(235, 90, 120))
+            d.polygon([(x - r, y), (x + r, y), (x, y + r)], fill=(235, 90, 120))
     if "medicine" in words:
         x, y = ox + w * .2, h * .7
         d.rounded_rectangle((x - 34, y - 76, x + 34, y), 12, fill=(240, 150, 60), outline=(90, 55, 35), width=5)
