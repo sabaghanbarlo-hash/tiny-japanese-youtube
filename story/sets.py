@@ -511,6 +511,10 @@ _sets_more4.install()
 import sets_more5 as _sets_more5
 _sets_more5.install()
 
+# ---- front door + genkan: story/sets_entry.py
+import sets_entry as _sets_entry
+_sets_entry.install()
+
 # ---- dining tables (coffee shop, restaurant, sushi bar): story/sets_tables.py
 import sets_tables as _sets_tables
 _sets_tables.install()

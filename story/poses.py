@@ -1,7 +1,7 @@
 """Held body poses. Script line before dialogue: @pose Alex bed cast | Mika sit   (lasts until changed, '@pose Alex stand', or a new scene)."""
 from PIL import Image, ImageDraw, ImageFont
 
-WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray", "cup", "wheelchair", "fever", "medicine", "sleep", "fallen", "book", "broom", "laundry", "dishes", "tv", "box")
+WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray", "cup", "wheelchair", "fever", "medicine", "sleep", "fallen", "book", "broom", "laundry", "dishes", "tv", "box", "doorbell", "door", "shoes", "table")
 CAST, EDGE = (250, 250, 246), (170, 170, 176)
 
 
@@ -71,7 +71,7 @@ def draw(sprite, words):
             d.rounded_rectangle((W * .44, H * .52, W * .5, H * .66), 12, fill=(240, 150, 60), outline=(90, 55, 35), width=5)
             d.rectangle((W * .455, H * .48, W * .485, H * .52), fill=(255, 255, 255), outline=(90, 55, 35), width=4)
         return out
-    out = Image.new("RGBA", (int(w * (2.2 if "tv" in words else 1.6)), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
+    out = Image.new("RGBA", (int(w * (2.2 if {"tv", "door", "doorbell"} & set(words) else 1.6)), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
     ox = int(w * .3)
 
     def cast(a, b):
@@ -107,7 +107,37 @@ def draw(sprite, words):
         if "cup" in words:
             cup(d, ox + w * .72, h * .74)
         return out
+    if {"door", "doorbell"} & set(words):                        # doorway behind, beside them
+        x0, x1, wood = ox + w * 1.02, out.width - 6, (150, 98, 62)
+        d.rectangle((x0, h * .05, x1, h - 2), fill=(90, 58, 40))
+        if "door" in words:                                      # open: light outside
+            d.rectangle((x0 + 14, h * .07, x1 - 14, h - 2), fill=(255, 238, 190))
+            d.polygon([(x1 - 14, h * .07), (x1 - 60, h * .11), (x1 - 60, h * .96), (x1 - 14, h - 2)], fill=wood)
+        else:
+            d.rectangle((x0 + 14, h * .07, x1 - 14, h - 2), fill=wood)
+            d.ellipse((x0 + 28, h * .52, x0 + 58, h * .55), fill=(245, 200, 80))
     out.alpha_composite(s, (ox, 0))
+    if "doorbell" in words:
+        x, y = ox + w * .98, h * .5
+        d.rounded_rectangle((x - 30, y - 45, x + 30, y + 45), 12, fill=(245, 245, 240), outline=(70, 60, 60), width=5)
+        d.ellipse((x - 14, y - 14, x + 14, y + 14), fill=(220, 80, 70))
+        d.line((ox + w * .76, h * .58, x - 16, y), fill=(250, 214, 190), width=26)
+        for r in (60, 90):
+            d.arc((x - r, y - 110 - r / 2, x + r, y - 110 + r * 1.5), 225, 315, fill=(245, 180, 40), width=9)
+    if "shoes" in words:                                         # a pair neatly on a mat, in front
+        d.rounded_rectangle((ox + w * .9, h * .93, ox + w * 1.28, h - 2), 10, fill=(170, 140, 110))
+        for x in (ox + w * .94, ox + w * 1.1):
+            d.rounded_rectangle((x, h * .89, x + w * .14, h * .95), 20, fill=(96, 66, 60), outline=(50, 35, 30), width=5)
+            d.ellipse((x + w * .03, h * .89, x + w * .11, h * .915), fill=(50, 35, 30))
+    if "table" in words:                                         # low table laid with bowls and chopsticks
+        cx, y = ox + w / 2, h * .74
+        d.rounded_rectangle((cx - w * .8, y, cx + w * .8, y + h * .05), 12, fill=(170, 112, 70), outline=(80, 50, 35), width=6)
+        for x in (cx - w * .72, cx + w * .66):
+            d.rectangle((x, y + h * .05, x + w * .06, h - 2), fill=(120, 78, 50))
+        for x in (cx - w * .4, cx + w * .4):
+            d.chord((x - 85, y - 95, x + 85, y + 30), 0, 180, fill=(255, 255, 255), outline=(70, 90, 130), width=6)
+            d.line((x + 70, y - 8, x + 150, y - 14), fill=(90, 55, 35), width=7)
+        d.ellipse((cx - 60, y - 26, cx + 60, y + 6), fill=(240, 240, 235), outline=(70, 90, 130), width=5)
     if "cup" in words:
         cup(d, ox + w * .76, h * .7)
     ink, cx = (80, 55, 40), ox + w / 2
