@@ -11,7 +11,7 @@ def fix(text, chars):
     m = re.search(r"^\[(vocab|grammar|quiz|ending)\]", rest, re.M)
     body, tail = (rest[:m.start()], rest[m.start():]) if m else (rest, "")
     present = {n for n, c in chars.items() if not c.get("extra")}
-    held, hurt, out, problems, left = {}, {}, [], [], {}
+    held, hurt, out, problems, left, cups = {}, {}, [], [], {}, set()
 
     def pose_line():
         return "@pose " + " | ".join(f"{n} {' '.join(w)}" for n, w in held.items())
@@ -21,6 +21,7 @@ def fix(text, chars):
         if s.startswith("@scene "):
             out.append(s)
             held = dict(hurt)                    # an injury travels to the next place
+            cups.clear()
             if held:
                 out.append(pose_line())
             continue
@@ -33,6 +34,8 @@ def fix(text, chars):
                         words = ["cast", "crutches"]
                     elif "cast" not in words:
                         words = words + ["cast"]
+                if name in cups and "cup" not in words:
+                    words = [w for w in words if w != "stand"] + ["cup"]
                 if words == ["stand"]:
                     held.pop(name, None)
                 else:
@@ -51,7 +54,24 @@ def fix(text, chars):
             continue
         if s.startswith("@camera") and any("bed" in w for w in held.values()):
             continue                             # stay wide so the bed and cast are never cropped
+        c = re.match(r"^[>&]\s*(\w+)\s+(?:(?:holds|takes)\s+(?:a |the )?(?:mug|cup|tea)\b|(drinks))", s, re.I)
+        if c and c[1].capitalize() in chars:
+            who = c[1].capitalize()
+            if who not in cups:
+                cups.add(who)
+                held[who] = [w for w in held.get(who, []) if w != "tray"] + ["cup"]
+                out.append(pose_line())
+            if not c[2]:
+                continue                         # the pose keeps the cup in their hand
         d = DIR.match(s)
+        if d and d[3].lower().startswith(("exit", "leave")):
+            server = next((n for n in chars if "tray" in held.get(n, []) and re.search(rf"\b{n}\b", d[2], re.I)), None)
+            if server:                           # the tea is handed out before the server leaves
+                for n in sorted(present - {server} - cups):
+                    cups.add(n)
+                    held[n] = held.get(n, []) + ["cup"]
+                held.pop(server)
+                out.append(pose_line() if held else f"@pose {server} stand")
         if d:
             names = [n for n in chars if re.search(rf"\b{n}\b", d[2], re.I)]
             if re.match(r"(both|everyone|all)\b", d[2], re.I):

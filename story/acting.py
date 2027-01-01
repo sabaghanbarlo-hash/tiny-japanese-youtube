@@ -1453,6 +1453,16 @@ def draw_characters(R, fr, seg, i, tt, who, mouth):
             new = L.poses.draw(e["s"], held[e["nm"]])
             bottom = e["y"] + e["s"].getbbox()[3]
             e.update(s=new, x=int(e["cx"] - new.width // 2), y=int(bottom - new.height))
+    told = [s2 for s2 in B["segs"] if s2["kind"] == "story" and s2["start"] <= tt and s2.get("scene") == scene]
+    if len(told) > 1:                                  # a new cup slides over from the tray
+        now, before = told[-1]["line"].get("poses", {}), told[-2]["line"].get("poses", {})
+        server = next((e for e in lay if "tray" in before.get(e["nm"], ())), None)
+        k = (tt - told[-1]["start"]) / 0.9
+        for e in lay:
+            if server and 0 <= k < 1 and "cup" in now.get(e["nm"], ()) and "cup" not in before.get(e["nm"], ()):
+                x = server["cx"] + (e["cx"] - server["cx"]) * k
+                y = server["y"] + server["s"].height * .66 - 220 * k * (1 - k)
+                L.poses.cup(ImageDraw.Draw(fr), x, y)
     lay.sort(key=lambda e: e["y0"])                       # whoever is closer to the camera is drawn last
     R._lay = {e["nm"]: dict(cx=e["cx"], fy=e["y"] + 0.42 * e["s"].height) for e in lay}      # where the camera aims (face / chest)
     shelters = AT.draw_umbrellas(fr, lay) if rainy else []

@@ -35,12 +35,11 @@ Alex: かんごしさん、ありがとうございます。 | Nurse, thank you 
 > Hana bows
 > Hana looks happy
 Hana: きょうは ゆっくり やすんで くださいね。 | Please rest well today. | Kyou wa yukkuri yasunde kudasai ne.
+@pose Alex bed cast cup | Mika cup
 > Hana exits right
-> Mika holds a mug
 > Mika looks happy
 Mika: わたしも おちゃを いただきます。 | I will have some tea too. | Watashi mo ocha o itadakimasu.
 > Mika drinks
-> Alex holds a mug
 > Alex drinks
 > Alex looks joyful
 Alex: あたたかい おちゃは おちつきますね。 | Warm tea is calming, isn't it? | Atatakai ocha wa ochitsukimasu ne.

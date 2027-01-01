@@ -1,7 +1,7 @@
 """Held body poses. Script line before dialogue: @pose Alex bed cast | Mika sit   (lasts until changed, '@pose Alex stand', or a new scene)."""
 from PIL import Image, ImageDraw
 
-WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray")
+WORDS = ("stand", "sit", "bed", "cast", "crutches", "tray", "cup")
 CAST, EDGE = (250, 250, 246), (170, 170, 176)
 
 
@@ -17,6 +17,12 @@ def parse(text, chars, current):
         else:
             new[name] = tuple(words)
     return new
+
+
+def cup(d, x, y):
+    d.rounded_rectangle((x - 30, y - 52, x + 30, y), 12, fill=(255, 255, 255), outline=(80, 60, 60), width=5)
+    d.arc((x + 18, y - 42, x + 52, y - 12), -90, 90, fill=(80, 60, 60), width=6)
+    d.ellipse((x - 22, y - 50, x + 22, y - 36), fill=(150, 180, 90))
 
 
 def draw(sprite, words):
@@ -40,6 +46,8 @@ def draw(sprite, words):
             d.line((*a, *b), fill=(70, 70, 82), width=int(h * .17))
             d.line((*a, *b), fill=CAST, width=int(h * .17) - 14)
             d.ellipse((b[0] - 10, b[1] - 38, b[0] + 52, b[1] + 22), fill=(250, 214, 190), outline=(70, 70, 82), width=5)
+        if "cup" in words:
+            cup(d, W * .36, H * .64)
         return out
     out = Image.new("RGBA", (int(w * 1.6), h), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
     ox = int(w * .3)
@@ -56,8 +64,12 @@ def draw(sprite, words):
                 continue
             d.rounded_rectangle((x, h * .76, x + w * .2, h * .97), 30, fill=(96, 112, 150))
             d.ellipse((x - w * .02, h * .94, x + w * .23, h), fill=(96, 66, 60))
+        if "cup" in words:
+            cup(d, ox + w * .72, h * .74)
         return out
     out.alpha_composite(s, (ox, 0))
+    if "cup" in words:
+        cup(d, ox + w * .76, h * .7)
     if "tray" in words:
         cx, y = ox + w / 2, h * .66
         d.rounded_rectangle((cx - w * .42, y, cx + w * .42, y + h * .05), 10, fill=(150, 98, 62), outline=(80, 50, 35), width=5)
